@@ -1,7 +1,7 @@
-<!-- Gov-Shutdown | Version 1.0.0 -->
+<!-- Gov-Shutdown | Version 1.0.1 -->
 # US Gov Shutdown Sentiment (Gov-Shutdown)
 
-**Version 1.0.0**. This GitHub Page updates every day with the chance of a US federal government shutdown in the **next 4 weeks**. It shows a consensus figure first, then up to 10 individual source estimates.
+**Version 1.0.1**. This GitHub Page updates every day with the chance of a US federal government shutdown in the **next 4 weeks**. It shows a consensus figure first, then up to 10 individual source estimates.
 
 ## How it works
 
@@ -10,13 +10,14 @@
 3. **Weighting**: `BaseWeight x VolumeFactor`. VolumeFactor is `log10(volume+1) / log10(RefVolume+1)`, clamped to 0.25 - 1.
 4. **Consensus**: a weighted average in log-odds space, with each input clamped to 1% - 99%. The JSON also records the median, the mean, the spread and a confidence label (High needs 3+ sources within 15 points).
 5. **KPI**: a green/yellow/red badge at the top of the page. Under 25% shows **Unlikely**, 25% to under 60% shows **Possible**, and 60% or more shows **Likely**. Change the cut-offs in `Kpi.PossibleFrom` / `Kpi.LikelyFrom` in `config/settings.json`.
-6. The collector writes `docs/data/latest.json` and `docs/data/history.json` (one point per day, 180 days kept). The Action commits them, and Pages republishes.
+6. **Breaking news**: up to 5 headlines from the last 48 hours, pulled from a Google News RSS search and shown as title, outlet and link. They are for display only and do not feed the consensus. Turn this off with `News.Enabled`.
+7. The collector writes `docs/data/latest.json` and `docs/data/history.json` (one point per day, 180 days kept). The Action commits them, and Pages republishes.
 
 ## Sources
 
 | Source | Auth | Default weight | Notes |
 |---|---|---|---|
-| Kalshi | none | 1.0 | Series `KXGOVSHUT` plus a keyword scan of open events |
+| Kalshi | none | 1.0 | Series `KXGOVTSHUTDOWN` (2026+) and `KXGOVSHUT` (older), plus a keyword scan of open events |
 | Polymarket | none | 1.0 | Gamma `public-search` |
 | PredictIt | none | 0.7 | Single-contract markets only; the feed has no volume, so the factor is fixed |
 | Metaculus | **token** | 0.8 | Set repo secret `METACULUS_TOKEN`; skipped when it is not set |

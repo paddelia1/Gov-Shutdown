@@ -3,9 +3,9 @@ Script            : Report writer
 FileName          : Export-ShutdownReport.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 14:30 EST
+Modified          : 2026-12-02 16:10 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Public
-Version           : 1.0.0
+Version           : 1.0.1
 Purpose           : Writes docs/data/latest.json and upserts today into docs/data/history.json for the GitHub Page
 #>
 
@@ -57,6 +57,14 @@ function Export-ShutdownReport {
                 volume      = if ($null -ne $src.Volume) { [math]::Round([double]$src.Volume, 0) } else { $null }
                 volumeUnit  = $src.VolumeUnit
                 weight      = $src.Weight
+            }
+        })
+        headlines   = @(foreach ($n in @($Result.Headlines)) {
+            [ordered]@{
+                title     = $n.Title
+                url       = $n.Url
+                source    = $n.Source
+                published = Format-LocalTime -Value $n.Published -TimeZoneId $tzId
             }
         })
         skipped     = @(foreach ($sk in $Result.Skipped) { [ordered]@{ source = $sk.Source; reason = $sk.Reason } })

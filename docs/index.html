@@ -1,10 +1,10 @@
-<!-- Gov-Shutdown | Version 1.0.0 | Created 2026-12-02 14:30 EST | Author Philippe Addelia -->
+<!-- Gov-Shutdown | Version 1.0.1 | Created 2026-12-02 14:30 EST | Modified 2026-12-02 16:10 EST | Author Philippe Addelia -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="app-version" content="1.0.0">
+  <meta name="app-version" content="1.0.1">
   <title>US Gov Shutdown Sentiment</title>
   <meta name="description" content="Daily consensus probability of a US federal government shutdown in the next four weeks, pooled from prediction markets.">
   <link rel="stylesheet" href="assets/css/site.css">
@@ -13,7 +13,7 @@
   <header class="top">
     <div class="wrap">
       <span class="brand">US Gov Shutdown Sentiment</span>
-      <span class="version" id="appVersion">v1.0.0</span>
+      <span class="version" id="appVersion">v1.0.1</span>
     </div>
   </header>
 
@@ -41,6 +41,11 @@
         <div><dt>Next deadline</dt><dd id="deadline">--</dd></div>
       </dl>
       <p class="updated" id="updated">Loading...</p>
+    </section>
+
+    <section aria-labelledby="newsTitle" id="newsSection" hidden>
+      <h2 id="newsTitle">Breaking news <span class="sub">last 48 hours</span></h2>
+      <ul class="news" id="newsList"></ul>
     </section>
 
     <section aria-labelledby="trendTitle">

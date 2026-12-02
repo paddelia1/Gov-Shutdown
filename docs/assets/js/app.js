@@ -3,7 +3,7 @@ Script   : Gov-Shutdown page renderer
 FileName : app.js
 Author   : Philippe Addelia
 Created  : 2026-12-02 14:30 EST
-Version  : 1.0.0
+Version  : 1.0.1
 Purpose  : Loads data/latest.json and data/history.json and renders the page. ASCII only.
 */
 (function () {
@@ -71,7 +71,8 @@ Purpose  : Loads data/latest.json and data/history.json and renders the page. AS
   function renderLatest(d) {
     var c = d.consensus || {};
     renderKpi(d);
-    $("appVersion").textContent = "v" + (d.version || "1.0.0");
+    renderNews(d);
+    $("appVersion").textContent = "v" + (d.version || "1.0.1");
     $("horizon").textContent = d.horizonDays || 28;
     $("consensusPct").textContent = pct(c.probability);
     $("meterFill").style.width = c.probability ? (c.probability * 100).toFixed(1) + "%" : "0";
@@ -141,6 +142,36 @@ Purpose  : Loads data/latest.json and data/history.json and renders the page. AS
       });
       $("skippedBox").hidden = false;
     }
+  }
+
+  function ago(iso) {
+    var mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (isNaN(mins)) { return ""; }
+    if (mins < 60) { return mins + " min ago"; }
+    if (mins < 1440) { return Math.round(mins / 60) + " h ago"; }
+    return Math.round(mins / 1440) + " d ago";
+  }
+
+  function renderNews(d) {
+    var items = d.headlines || [];
+    if (!items.length) { return; }
+    var ul = $("newsList");
+    ul.textContent = "";
+    items.forEach(function (n) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = n.url;
+      a.rel = "noopener";
+      a.target = "_blank";
+      a.textContent = n.title;
+      var meta = document.createElement("span");
+      meta.className = "meta";
+      meta.textContent = (n.source || "") + (n.published ? " - " + ago(n.published) : "");
+      li.appendChild(a);
+      li.appendChild(meta);
+      ul.appendChild(li);
+    });
+    $("newsSection").hidden = false;
   }
 
   function el(name, attrs, text) {

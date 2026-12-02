@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "TimeZoneId": "America/New_York",
   "HorizonDays": 28,
   "WindowGraceDays": 3,
@@ -20,7 +20,7 @@
   "Http": {
     "TimeoutSec": 30,
     "MaxRetries": 3,
-    "UserAgent": "Gov-Shutdown/1.0.0 (PowerShell collector)"
+    "UserAgent": "Gov-Shutdown/1.0.1 (PowerShell collector)"
   },
   "Matching": {
     "Include": [ "shut ?down" ],
@@ -40,6 +40,12 @@
       "homeland"
     ]
   },
+  "News": {
+    "Enabled": true,
+    "MaxItems": 5,
+    "MaxAgeHours": 48,
+    "Url": "https://news.google.com/rss/search?q=%22government+shutdown%22+when:2d&hl=en-US&gl=US&ceid=US:en"
+  },
   "Sources": {
     "Kalshi": {
       "Enabled": true,
@@ -48,10 +54,10 @@
       "MinVolume": 500,
       "MaxSpread": 0.15,
       "BaseUrl": "https://api.elections.kalshi.com/trade-api/v2",
-      "SeriesTickers": [ "KXGOVSHUT" ],
+      "SeriesTickers": [ "KXGOVTSHUTDOWN", "KXGOVSHUT" ],
       "KeywordScan": true,
       "KeywordScanMaxPages": 10,
-      "Keywords": [ "shutdown" ]
+      "Keywords": [ "shut ?down" ]
     },
     "Polymarket": {
       "Enabled": true,

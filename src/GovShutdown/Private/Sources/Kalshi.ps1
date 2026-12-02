@@ -3,9 +3,9 @@ Script            : Kalshi source
 FileName          : Kalshi.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 14:30 EST
+Modified          : 2026-12-02 16:10 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Private\Sources
-Version           : 1.0.0
+Version           : 1.0.1
 Purpose           : Pulls open shutdown markets from the public Kalshi trade API (no auth)
 #>
 
@@ -21,6 +21,8 @@ function ConvertFrom-KalshiMarkets {
         if ($m.status -and $m.status -notin @('open', 'active')) { continue }
 
         $title = @($EventTitle, $m.title, $m.yes_sub_title) | Where-Object { -not [string]::IsNullOrWhiteSpace($_) } | Select-Object -First 1
+        # Series markets can carry only a date label (e.g. "Dec 12, 2026") - make the title self-describing
+        if ([string]$title -notmatch 'shut ?down') { $title = "Government shutdown: $($title)" }
         $series = ([string]$m.event_ticker).Split('-')[0].ToLowerInvariant()
         $volume = $m.volume_fp ?? $m.volume
 
@@ -66,7 +68,7 @@ function Get-KalshiMarkets {
             foreach ($evt in @($resp.events)) {
                 $hit = $false
                 foreach ($kw in @($Config.Keywords)) {
-                    if ([string]$evt.title -match [regex]::Escape($kw)) { $hit = $true; break }
+                    if ([string]$evt.title -match $kw) { $hit = $true; break }
                 }
                 if (-not $hit) { continue }
                 $fresh = @($evt.markets) | Where-Object { $_.ticker -and -not $seen.Contains([string]$_.ticker) }

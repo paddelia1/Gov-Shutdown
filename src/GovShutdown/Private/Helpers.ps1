@@ -3,9 +3,9 @@ Script            : Shared helper functions
 FileName          : Helpers.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 14:30 EST
+Modified          : 2026-12-02 16:10 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Private
-Version           : 1.0.0
+Version           : 1.0.1
 Purpose           : HTTP with retry, fixture loading, safe type conversion, local time, market object factory
 #>
 
@@ -154,6 +154,27 @@ function Invoke-JsonRequest {
             return Invoke-RestMethod -Uri $Uri -Method Get -Headers $Headers `
                 -TimeoutSec ([int]$Settings.Http.TimeoutSec) `
                 -UserAgent ([string]$Settings.Http.UserAgent) -ErrorAction Stop
+        }
+        catch {
+            if ($attempt -ge $maxRetries) {
+                throw "Request failed after $($attempt) attempt(s): $($Uri) - $($_.Exception.Message)"
+            }
+            Start-Sleep -Seconds ([math]::Pow(2, $attempt))
+        }
+    }
+}
+
+function Invoke-TextRequest {
+    [CmdletBinding()]
+    param(
+        [Parameter(Mandatory)][string]$Uri,
+        [Parameter(Mandatory)]$Settings
+    )
+    $maxRetries = [math]::Max(1, [int]$Settings.Http.MaxRetries)
+    for ($attempt = 1; ; $attempt++) {
+        try {
+            return (Invoke-WebRequest -Uri $Uri -Method Get -TimeoutSec ([int]$Settings.Http.TimeoutSec) `
+                    -UserAgent ([string]$Settings.Http.UserAgent) -ErrorAction Stop).Content
         }
         catch {
             if ($attempt -ge $maxRetries) {

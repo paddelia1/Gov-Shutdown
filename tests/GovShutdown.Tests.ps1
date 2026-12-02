@@ -3,9 +3,9 @@ Script            : GovShutdown Pester tests
 FileName          : GovShutdown.Tests.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 14:30 EST
+Modified          : 2026-12-02 16:10 EST
 Preferred Location: Gov-Shutdown\tests
-Version           : 1.0.0
+Version           : 1.0.1
 Purpose           : Unit tests for helpers, matching, consensus, and an offline end-to-end run on fixtures
 Run               : Invoke-Pester ./tests -Output Detailed   (Pester 5.5+)
 #>
@@ -176,6 +176,30 @@ Describe 'Manual entries' {
             $rows = @(Get-ManualMarkets -Config $cfg -Now $N)
             $rows.Count | Should -Be 1
             $rows[0].Source | Should -Be 'Manual - Fresh note'
+        }
+    }
+}
+
+Describe 'Kalshi title normalization' {
+    It 'prefixes a date-only series market title' {
+        InModuleScope GovShutdown {
+            $m = [pscustomobject]@{ ticker = 'KXGOVTSHUTDOWN-26DEC12'; event_ticker = 'KXGOVTSHUTDOWN-26DEC12'; status = 'active'
+                yes_sub_title = 'Dec 12, 2026'; close_time = '2026-12-12T15:00:00Z'; yes_bid_dollars = '0.15'; yes_ask_dollars = '0.17'; volume_fp = '900000' }
+            $est = @(ConvertFrom-KalshiMarkets -Markets @($m))
+            $est[0].Title | Should -Be 'Government shutdown: Dec 12, 2026'
+            $est[0].Url   | Should -Be 'https://kalshi.com/markets/kxgovtshutdown'
+            $est[0].Probability | Should -Be 0.16
+        }
+    }
+}
+
+Describe 'News headlines' {
+    It 'keeps headlines from the last 48 hours, newest first, with the outlet suffix removed' {
+        InModuleScope GovShutdown -Parameters @{ X = (Get-Content (Join-Path $FixtureDir 'news.xml') -Raw); N = $FixedNow } {
+            $h = @(ConvertFrom-NewsRss -Xml $X -Now $N -MaxItems 5 -MaxAgeHours 48)
+            $h.Count | Should -Be 2
+            $h[0].Title  | Should -Be 'Senate Democrats weigh stopgap terms ahead of Dec. 11 deadline'
+            $h[0].Source | Should -Be 'Example Wire'
         }
     }
 }

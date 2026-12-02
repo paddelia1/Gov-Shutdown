@@ -1,4 +1,4 @@
-/* Gov-Shutdown | Version 1.0.0 | site.css */
+/* Gov-Shutdown | Version 1.0.1 | site.css */
 :root {
   --bg: #f7f7f5;
   --panel: #ffffff;
@@ -88,3 +88,12 @@ td a { color: inherit; }
 .method p { max-width: 70ch; }
 .fine { color: var(--muted); font-size: 13px; }
 .foot { color: var(--muted); font-size: 13px; padding-bottom: 32px; }
+
+/* Breaking news */
+h2 .sub { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 6px; }
+.news { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.news li { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.news li:last-child { border-bottom: 0; }
+.news a { color: inherit; font-weight: 600; text-decoration: none; }
+.news a:hover { text-decoration: underline; }
+.news .meta { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
