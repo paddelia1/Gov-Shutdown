@@ -1,10 +1,10 @@
-<!-- Gov-Shutdown | Version 1.0.1 | Created 2026-12-02 14:30 EST | Modified 2026-12-02 16:10 EST | Author Philippe Addelia -->
+<!-- Gov-Shutdown | Version 1.0.2 | Created 2026-12-02 14:30 EST | Modified 2026-12-02 16:40 EST | Author Philippe Addelia -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="app-version" content="1.0.1">
+  <meta name="app-version" content="1.0.2">
   <title>US Gov Shutdown Sentiment</title>
   <meta name="description" content="Daily consensus probability of a US federal government shutdown in the next four weeks, pooled from prediction markets.">
   <link rel="stylesheet" href="assets/css/site.css">
@@ -13,7 +13,7 @@
   <header class="top">
     <div class="wrap">
       <span class="brand">US Gov Shutdown Sentiment</span>
-      <span class="version" id="appVersion">v1.0.1</span>
+      <span class="version" id="appVersion">v1.0.2</span>
     </div>
   </header>
 
@@ -86,7 +86,17 @@
   </main>
 
   <footer class="wrap foot">
-    <span>Data: Kalshi, Polymarket, PredictIt, Metaculus, Manifold</span>
+    <div class="fiscal" id="fiscal" hidden>
+      <dl class="fiscal-grid">
+        <div><dt>Federal debt</dt><dd id="fDebt">--</dd></div>
+        <div><dt>Debt limit</dt><dd id="fLimit">--</dd></div>
+        <div><dt>Room under the limit</dt><dd id="fHeadroom">--</dd></div>
+        <div><dt>Treasury cash (TGA)</dt><dd id="fCash">--</dd></div>
+      </dl>
+      <p class="fine" id="fNote">Debt-limit context only. A shutdown is a lapse in appropriations, not a cash shortage - these figures do not feed the odds above.
+        Source: U.S. Treasury Fiscal Data (<span id="fDates"></span>).</p>
+    </div>
+    <span>Odds data: Kalshi, Polymarket, PredictIt, Metaculus, Manifold</span>
   </footer>
 
   <script src="assets/js/app.js"></script>

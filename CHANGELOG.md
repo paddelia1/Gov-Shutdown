@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 - 2026-12-02
+- New: Fiscal footer (Treasury Fiscal Data API) - total debt, debt limit, room under the limit, TGA cash. Display only.
+
 ## 1.0.1 - 2026-12-02
 - Fix: Kalshi series renamed to KXGOVTSHUTDOWN; the keyword scan now matches "shut down" as well as "shutdown"; date-only Kalshi titles get a "Government shutdown:" prefix.
 - Fix: the -Now parameter (Nullable unwrap) in Invoke-ShutdownScan.

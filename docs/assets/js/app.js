@@ -3,7 +3,7 @@ Script   : Gov-Shutdown page renderer
 FileName : app.js
 Author   : Philippe Addelia
 Created  : 2026-12-02 14:30 EST
-Version  : 1.0.1
+Version  : 1.0.2
 Purpose  : Loads data/latest.json and data/history.json and renders the page. ASCII only.
 */
 (function () {
@@ -72,7 +72,8 @@ Purpose  : Loads data/latest.json and data/history.json and renders the page. AS
     var c = d.consensus || {};
     renderKpi(d);
     renderNews(d);
-    $("appVersion").textContent = "v" + (d.version || "1.0.1");
+    renderFiscal(d);
+    $("appVersion").textContent = "v" + (d.version || "1.0.2");
     $("horizon").textContent = d.horizonDays || 28;
     $("consensusPct").textContent = pct(c.probability);
     $("meterFill").style.width = c.probability ? (c.probability * 100).toFixed(1) + "%" : "0";
@@ -172,6 +173,29 @@ Purpose  : Loads data/latest.json and data/history.json and renders the page. AS
       ul.appendChild(li);
     });
     $("newsSection").hidden = false;
+  }
+
+  function money(n) {
+    if (n === null || n === undefined || isNaN(n)) { return "--"; }
+    var a = Math.abs(n);
+    if (a >= 1e12) { return "$" + (n / 1e12).toFixed(2) + "T"; }
+    if (a >= 1e9) { return "$" + (n / 1e9).toFixed(0) + "B"; }
+    return "$" + (n / 1e6).toFixed(0) + "M";
+  }
+
+  function renderFiscal(d) {
+    var f = d.fiscal;
+    if (!f) { return; }
+    $("fDebt").textContent = money(f.debtTotal);
+    $("fLimit").textContent = money(f.debtLimit);
+    $("fHeadroom").textContent = money(f.headroom);
+    $("fCash").textContent = money(f.cash);
+    var dates = [];
+    if (f.debtDate) { dates.push("debt as of " + f.debtDate); }
+    if (f.limitDate) { dates.push("limit as of " + f.limitDate); }
+    if (f.cashDate) { dates.push("cash as of " + f.cashDate); }
+    $("fDates").textContent = dates.join(", ");
+    $("fiscal").hidden = false;
   }
 
   function el(name, attrs, text) {

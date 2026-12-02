@@ -3,9 +3,9 @@ Script            : Shutdown scan orchestrator
 FileName          : Invoke-ShutdownScan.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 16:10 EST
+Modified          : 2026-12-02 16:40 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Public
-Version           : 1.0.1
+Version           : 1.0.2
 Purpose           : Runs every enabled source, selects one in-window market per source, weights it and builds the consensus
 #>
 
@@ -78,9 +78,16 @@ function Invoke-ShutdownScan {
         catch { $skipped.Add([pscustomobject]@{ Source = 'News'; Reason = $_.Exception.Message }) }
     }
 
+    $fiscal = $null
+    if ($settings.Fiscal.Enabled) {
+        try { $fiscal = Get-FiscalSnapshot -Settings $settings -FixtureDirectory $FixtureDirectory }
+        catch { $skipped.Add([pscustomobject]@{ Source = 'Fiscal'; Reason = $_.Exception.Message }) }
+    }
+
     [pscustomobject]@{
         Settings    = $settings
         Headlines   = $headlines
+        Fiscal      = $fiscal
         GeneratedAt = $nowValue
         WindowEnd   = $nowValue.AddDays([int]$settings.HorizonDays)
         Consensus   = Get-ShutdownConsensus -Estimates $top

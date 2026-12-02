@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "TimeZoneId": "America/New_York",
   "HorizonDays": 28,
   "WindowGraceDays": 3,
@@ -20,7 +20,7 @@
   "Http": {
     "TimeoutSec": 30,
     "MaxRetries": 3,
-    "UserAgent": "Gov-Shutdown/1.0.1 (PowerShell collector)"
+    "UserAgent": "Gov-Shutdown/1.0.2 (PowerShell collector)"
   },
   "Matching": {
     "Include": [ "shut ?down" ],
@@ -45,6 +45,10 @@
     "MaxItems": 5,
     "MaxAgeHours": 48,
     "Url": "https://news.google.com/rss/search?q=%22government+shutdown%22+when:2d&hl=en-US&gl=US&ceid=US:en"
+  },
+  "Fiscal": {
+    "Enabled": true,
+    "BaseUrl": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service"
   },
   "Sources": {
     "Kalshi": {

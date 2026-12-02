@@ -1,7 +1,7 @@
-<!-- Gov-Shutdown | Version 1.0.1 -->
+<!-- Gov-Shutdown | Version 1.0.2 -->
 # US Gov Shutdown Sentiment (Gov-Shutdown)
 
-**Version 1.0.1**. This GitHub Page updates every day with the chance of a US federal government shutdown in the **next 4 weeks**. It shows a consensus figure first, then up to 10 individual source estimates.
+**Version 1.0.2**. This GitHub Page updates every day with the chance of a US federal government shutdown in the **next 4 weeks**. It shows a consensus figure first, then up to 10 individual source estimates.
 
 ## How it works
 
@@ -11,7 +11,8 @@
 4. **Consensus**: a weighted average in log-odds space, with each input clamped to 1% - 99%. The JSON also records the median, the mean, the spread and a confidence label (High needs 3+ sources within 15 points).
 5. **KPI**: a green/yellow/red badge at the top of the page. Under 25% shows **Unlikely**, 25% to under 60% shows **Possible**, and 60% or more shows **Likely**. Change the cut-offs in `Kpi.PossibleFrom` / `Kpi.LikelyFrom` in `config/settings.json`.
 6. **Breaking news**: up to 5 headlines from the last 48 hours, pulled from a Google News RSS search and shown as title, outlet and link. They are for display only and do not feed the consensus. Turn this off with `News.Enabled`.
-7. The collector writes `docs/data/latest.json` and `docs/data/history.json` (one point per day, 180 days kept). The Action commits them, and Pages republishes.
+7. **Fiscal footer**: total federal debt, the statutory debt limit, room left under it, and Treasury cash (the Treasury General Account). The figures come from the public U.S. Treasury Fiscal Data API, which needs no key. They are context only: a shutdown is a lapse in appropriations, not a cash shortage, so they do not feed the odds. Turn this off with `Fiscal.Enabled`.
+8. The collector writes `docs/data/latest.json` and `docs/data/history.json` (one point per day, 180 days kept). The Action commits them, and Pages republishes.
 
 ## Sources
 

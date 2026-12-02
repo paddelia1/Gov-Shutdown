@@ -3,9 +3,9 @@ Script            : GovShutdown Pester tests
 FileName          : GovShutdown.Tests.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 16:10 EST
+Modified          : 2026-12-02 16:40 EST
 Preferred Location: Gov-Shutdown\tests
-Version           : 1.0.1
+Version           : 1.0.2
 Purpose           : Unit tests for helpers, matching, consensus, and an offline end-to-end run on fixtures
 Run               : Invoke-Pester ./tests -Output Detailed   (Pester 5.5+)
 #>
@@ -201,5 +201,26 @@ Describe 'News headlines' {
             $h[0].Title  | Should -Be 'Senate Democrats weigh stopgap terms ahead of Dec. 11 deadline'
             $h[0].Source | Should -Be 'Example Wire'
         }
+    }
+}
+
+Describe 'Fiscal snapshot' {
+    BeforeAll {
+        $script:Fiscal = InModuleScope GovShutdown -Parameters @{ S = (Get-Content $SettingsPath -Raw | ConvertFrom-Json); F = $FixtureDir } {
+            Get-FiscalSnapshot -Settings $S -FixtureDirectory $F
+        }
+    }
+    It 'reads total debt from Debt to the Penny' {
+        $Fiscal.DebtTotal | Should -Be 40906043927527.08
+        $Fiscal.DebtDate  | Should -Be '2026-11-30'
+    }
+    It 'computes debt-limit headroom from the latest day only' {
+        $Fiscal.DebtLimit | Should -Be 41103996e6
+        $Fiscal.Headroom  | Should -Be 457282e6
+        $Fiscal.LimitDate | Should -Be '2026-12-01'
+    }
+    It 'reads TGA cash from open_today_bal when close_today_bal is null' {
+        $Fiscal.Cash     | Should -Be 1031763e6
+        $Fiscal.CashDate | Should -Be '2026-11-30'
     }
 }

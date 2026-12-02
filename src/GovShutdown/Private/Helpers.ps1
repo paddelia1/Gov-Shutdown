@@ -3,9 +3,9 @@ Script            : Shared helper functions
 FileName          : Helpers.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 16:10 EST
+Modified          : 2026-12-02 16:40 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Private
-Version           : 1.0.1
+Version           : 1.0.2
 Purpose           : HTTP with retry, fixture loading, safe type conversion, local time, market object factory
 #>
 
@@ -183,4 +183,13 @@ function Invoke-TextRequest {
             Start-Sleep -Seconds ([math]::Pow(2, $attempt))
         }
     }
+}
+
+function ConvertTo-IsoDate {
+    # ConvertFrom-Json may turn "2026-11-30" into [datetime]; always hand back yyyy-MM-dd
+    [CmdletBinding()]
+    param($Value)
+    if ($null -eq $Value) { return $null }
+    if ($Value -is [datetime]) { return $Value.ToString('yyyy-MM-dd', [cultureinfo]::InvariantCulture) }
+    return ([string]$Value).Substring(0, [math]::Min(10, ([string]$Value).Length))
 }

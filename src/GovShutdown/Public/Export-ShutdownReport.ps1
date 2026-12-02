@@ -3,9 +3,9 @@ Script            : Report writer
 FileName          : Export-ShutdownReport.ps1
 Author            : Philippe Addelia
 Created           : 2026-12-02 14:30 EST
-Modified          : 2026-12-02 16:10 EST
+Modified          : 2026-12-02 16:40 EST
 Preferred Location: Gov-Shutdown\src\GovShutdown\Public
-Version           : 1.0.1
+Version           : 1.0.2
 Purpose           : Writes docs/data/latest.json and upserts today into docs/data/history.json for the GitHub Page
 #>
 
@@ -67,6 +67,18 @@ function Export-ShutdownReport {
                 published = Format-LocalTime -Value $n.Published -TimeZoneId $tzId
             }
         })
+        fiscal      = if ($null -ne $Result.Fiscal) {
+            [ordered]@{
+                debtTotal          = $Result.Fiscal.DebtTotal
+                debtDate           = $Result.Fiscal.DebtDate
+                debtLimit          = $Result.Fiscal.DebtLimit
+                debtSubjectToLimit = $Result.Fiscal.DebtSubjectToLimit
+                headroom           = $Result.Fiscal.Headroom
+                limitDate          = $Result.Fiscal.LimitDate
+                cash               = $Result.Fiscal.Cash
+                cashDate           = $Result.Fiscal.CashDate
+            }
+        } else { $null }
         skipped     = @(foreach ($sk in $Result.Skipped) { [ordered]@{ source = $sk.Source; reason = $sk.Reason } })
     }
 
