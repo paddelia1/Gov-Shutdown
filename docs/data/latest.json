@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-02T15:35:47-05:00",
+  "generatedAt": "2026-12-02T15:46:41-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2026-12-30T15:35:47-05:00",
+  "windowEnd": "2026-12-30T15:46:41-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.1567,
-    "median": 0.155,
-    "mean": 0.155,
-    "spread": 0.05,
+    "probability": 0.1592,
+    "median": 0.1575,
+    "mean": 0.1575,
+    "spread": 0.055,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,7 +28,7 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.18,
+      "probability": 0.185,
       "endDate": "2026-12-31T23:59:00-05:00",
       "volume": 86322.0,
       "volumeUnit": "USD",
@@ -52,7 +52,7 @@
     },
     {
       "source": "Metaculus",
-      "reason": "Skipped - no API token in env var METACULUS_TOKEN"
+      "reason": "No open market inside the 28-day window (20 scanned)"
     },
     {
       "source": "Manifold",
