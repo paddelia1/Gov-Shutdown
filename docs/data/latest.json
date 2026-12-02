@@ -1,12 +1,62 @@
 {
   "version": "1.0.0",
-  "generatedAt": null,
+  "generatedAt": "2026-12-02T15:35:02-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": null,
-  "nextDeadline": { "date": "2026-12-12", "label": "Current continuing resolution lapses" },
-  "kpi": { "label": "No data", "color": "grey", "possibleFrom": 0.25, "likelyFrom": 0.6 },
-  "consensus": { "probability": null, "median": null, "mean": null, "spread": null, "sourceCount": 0, "confidence": "None", "method": "Weighted log-odds pool" },
-  "sources": [],
-  "skipped": []
+  "windowEnd": "2026-12-30T15:35:02-05:00",
+  "nextDeadline": {
+    "date": "2026-12-12",
+    "label": "Current continuing resolution lapses"
+  },
+  "kpi": {
+    "label": "Unlikely",
+    "color": "green",
+    "possibleFrom": 0.25,
+    "likelyFrom": 0.6
+  },
+  "consensus": {
+    "probability": 0.1567,
+    "median": 0.155,
+    "mean": 0.155,
+    "spread": 0.05,
+    "sourceCount": 2,
+    "confidence": "Medium",
+    "method": "Weighted log-odds pool"
+  },
+  "sources": [
+    {
+      "source": "Polymarket",
+      "market": "Government shutdown by December 31?",
+      "url": "https://polymarket.com/event/government-shutdown-by",
+      "probability": 0.18,
+      "endDate": "2026-12-31T23:59:00-05:00",
+      "volume": 86322.0,
+      "volumeUnit": "USD",
+      "weight": 0.9144
+    },
+    {
+      "source": "PredictIt",
+      "market": "Will the government shut down by Dec.12?",
+      "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
+      "probability": 0.13,
+      "endDate": "2026-12-12T18:59:00-05:00",
+      "volume": null,
+      "volumeUnit": "USD",
+      "weight": 0.7
+    }
+  ],
+  "skipped": [
+    {
+      "source": "Kalshi",
+      "reason": "No open market inside the 28-day window (0 scanned)"
+    },
+    {
+      "source": "Metaculus",
+      "reason": "Skipped - no API token in env var METACULUS_TOKEN"
+    },
+    {
+      "source": "Manifold",
+      "reason": "No open market inside the 28-day window (22 scanned)"
+    }
+  ]
 }
