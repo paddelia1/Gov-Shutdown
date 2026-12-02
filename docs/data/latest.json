@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-02T16:46:57-05:00",
+  "generatedAt": "2026-12-02T18:33:51-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2026-12-30T16:46:57-05:00",
+  "windowEnd": "2026-12-30T18:33:51-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.179,
+    "probability": 0.1663,
     "median": 0.195,
-    "mean": 0.1767,
-    "spread": 0.075,
+    "mean": 0.165,
+    "spread": 0.09,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.205,
+      "probability": 0.195,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 887344.0,
+      "volume": 897632.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -48,7 +48,7 @@
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.13,
+      "probability": 0.105,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
+      "title": "More Dems Balking at Pushing a Shutdown to Cut Iran War Funds",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmU5UWpIcnh1Sm9hZVh1RldIbWNFaEZoN1gtTzRZV3NNdnZHNTA4Ty1JWG41d0EyTjdvaEFkLTEtMVI1b2lhSzJ6T0x2bHZfaEdyWm5ISTNQdUF1N1NZelgxbkwyVDlRWmE4elU3T2Z4YThmdE10TU9jYk81NHI1akRVeFdvUTQ0UWFRTHA0VDFZTkdITG12R2VOcXRudGY2bDM4d1V1dGFzbE5pdTVRcg?oc=5",
+      "source": "Newsmax",
+      "published": "2026-12-02T17:59:17-05:00"
+    },
+    {
+      "title": "Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjc0NUIzRU4ydFJud2V2WV85UkktMV9fbjJObnNxRzdKd1R4d2dDcG9OTTdybGcwYmRMakkxRlN1cHVGRnYyTUtWRGoweTNMQ2trT01qNXJ0RHo3WjFUbmtQcG9pdWQ2SE1sNk1ydGI2MGF0VmpLLVJIZEIxeHZtekRySU9PY3hwSzdCb2Q2TkpkM1I0bm5rQ3BrQXU0ekRyNElKQnpQQmJnX2dIdE5VajdzUkxYdXVFZ2lKSjRkVjZmSUJrRUtocklR?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-02T17:35:00-05:00"
+    },
+    {
+      "title": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1U4d05HQXk4ZFgxYzNFbjRuWGJkUml1WVFOM2lXc1JBYXRYSFFXT2VUSGlya1pMY20ycHQwbjNNWWFmbjdHcEFQa2RPSGxmaEgzaFVUem9DRUxsTnFZS1llVWE4TWhiOGE3WXQtVnRuRVJEaUtkdkJLeUE1YlNEbTI0VXdJUUdld1pSV3hfTDg3SDBLc05SUE1ZM1RsQWhnRmhjLXh6SFVtYi1uUXJVdHN6MXVjc3RhNVY1YTQ1X1RLNExBZG5QY3A3Wml6ZFBvajA0U1VDdUd0cWYtMFVCVXpvaWtZMUs5ZHI1VlF1X3VtdTNEb2c?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-02T17:25:28-05:00"
+    },
+    {
+      "title": "US Government Shutdown on Dec. 12, 2026? Prediction & Odds - Politics",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4TTRDQVNMREhjMFc1UjUyZTVTbk9VdkkzOWRWWXNEQ0NzandKeVV2UEhWRGU2azF1a1R1VVJxVmU5WG9iQVRvRVlndHlsTmxYQmtPMlRJYVFrYU9CRDI5aFJaUFZ4Xy1lak1aTHlybWR0eUtITmc?oc=5",
+      "source": "OG Prediction Markets",
+      "published": "2026-12-02T16:49:28-05:00"
+    },
+    {
       "title": "Congress Having Attendance Issues Ahead of Government Shutdown Deadline",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczRkVzhqQUM4ZXMwOV9tZ285ZUlsOWgxRE5EQndoUG1OOVdjUzBkTGRwODlIeUdtMDlfaV8yNHl4c0EzWXFOVW9SNE5QV2dROTljdllFV0std0dkRnlETFBJNjZUUTRnOXRMeEc1SUZyWnBtSC1PaVFIYVVxWlZCbDk3NXNkMHhwVnVxcWNPSFNsYlFFMzBPN1JaSHVfeElGZW5BR3RWamJJTG5oaDdEQXNScnU4dkk5WVE?oc=5",
       "source": "Breitbart",
       "published": "2026-12-02T16:40:39-05:00"
-    },
-    {
-      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-02T16:18:01-05:00"
-    },
-    {
-      "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-02T16:07:49-05:00"
-    },
-    {
-      "title": "Clyde Urges Senate to Avert December 11 Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYXhuaTd1cVlweUhLZGJmWnhYVm9sQkFSZ1F3NVNnTnhxRzdtcXJpOUg1My1WYUMtXzNjNDl0dUIyUG1BVlhHNE42ZEZTVW52b1pNNTNmQ1ZYeWVPek1udjBucHplQXQtQWIwaHNvTDQ4b0JlS3o1SjhIYTRZX1VxYjNjekZLclp6NzdkV01wbm4?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-02T15:59:44-05:00"
-    },
-    {
-      "title": "Grassley Warns Against a Democrat Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcG5SSUxmNFhOR1lzODNFSFpxYUttclNCLUdXZjdIQWVmUzh3X0g2MHE1dGlqMV9telY5dU4xR3hiWk5HcTh5VUZZT2kyWjF0N1pPUE11YnFrZzFXQnJtOWFtT0FWbzJzUUZmV2drdWNNZHo2LV9EY0JEMmtacnZKYUdUZEZDZUJvd0ZqcWpEQkY3UDRUUjBoVkp0d1ZGRmM?oc=5",
-      "source": "Grassley.senate.gov",
-      "published": "2026-12-02T15:13:44-05:00"
     }
   ],
   "fiscal": {
