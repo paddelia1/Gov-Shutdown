@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-12-02T15:46:41-05:00",
+  "version": "1.0.1",
+  "generatedAt": "2026-12-02T16:43:04-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2026-12-30T15:46:41-05:00",
+  "windowEnd": "2026-12-30T16:43:04-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,24 +15,34 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.1592,
-    "median": 0.1575,
-    "mean": 0.1575,
-    "spread": 0.055,
-    "sourceCount": 2,
-    "confidence": "Medium",
+    "probability": 0.1773,
+    "median": 0.19,
+    "mean": 0.175,
+    "spread": 0.075,
+    "sourceCount": 3,
+    "confidence": "High",
     "method": "Weighted log-odds pool"
   },
   "sources": [
     {
+      "source": "Kalshi",
+      "market": "Will the US government be shut down on Dec 12, 2026?",
+      "url": "https://kalshi.com/markets/kxgovtshutdown",
+      "probability": 0.205,
+      "endDate": "2026-12-12T10:00:00-05:00",
+      "volume": 887344.0,
+      "volumeUnit": "contracts",
+      "weight": 1.0
+    },
+    {
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.185,
+      "probability": 0.19,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 86322.0,
+      "volume": 86558.0,
       "volumeUnit": "USD",
-      "weight": 0.9144
+      "weight": 0.9147
     },
     {
       "source": "PredictIt",
@@ -45,18 +55,46 @@
       "weight": 0.7
     }
   ],
-  "skipped": [
+  "headlines": [
     {
-      "source": "Kalshi",
-      "reason": "No open market inside the 28-day window (0 scanned)"
+      "title": "Congress Having Attendance Issues Ahead of Government Shutdown Deadline",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczRkVzhqQUM4ZXMwOV9tZ285ZUlsOWgxRE5EQndoUG1OOVdjUzBkTGRwODlIeUdtMDlfaV8yNHl4c0EzWXFOVW9SNE5QV2dROTljdllFV0std0dkRnlETFBJNjZUUTRnOXRMeEc1SUZyWnBtSC1PaVFIYVVxWlZCbDk3NXNkMHhwVnVxcWNPSFNsYlFFMzBPN1JaSHVfeElGZW5BR3RWamJJTG5oaDdEQXNScnU4dkk5WVE?oc=5",
+      "source": "Breitbart",
+      "published": "2026-12-02T16:40:39-05:00"
     },
     {
+      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-02T16:18:01-05:00"
+    },
+    {
+      "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-02T16:07:49-05:00"
+    },
+    {
+      "title": "Clyde Urges Senate to Avert December 11 Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYXhuaTd1cVlweUhLZGJmWnhYVm9sQkFSZ1F3NVNnTnhxRzdtcXJpOUg1My1WYUMtXzNjNDl0dUIyUG1BVlhHNE42ZEZTVW52b1pNNTNmQ1ZYeWVPek1udjBucHplQXQtQWIwaHNvTDQ4b0JlS3o1SjhIYTRZX1VxYjNjekZLclp6NzdkV01wbm4?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-02T15:59:44-05:00"
+    },
+    {
+      "title": "Grassley Warns Against a Democrat Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcG5SSUxmNFhOR1lzODNFSFpxYUttclNCLUdXZjdIQWVmUzh3X0g2MHE1dGlqMV9telY5dU4xR3hiWk5HcTh5VUZZT2kyWjF0N1pPUE11YnFrZzFXQnJtOWFtT0FWbzJzUUZmV2drdWNNZHo2LV9EY0JEMmtacnZKYUdUZEZDZUJvd0ZqcWpEQkY3UDRUUjBoVkp0d1ZGRmM?oc=5",
+      "source": "Grassley.senate.gov",
+      "published": "2026-12-02T15:13:44-05:00"
+    }
+  ],
+  "skipped": [
+    {
       "source": "Metaculus",
-      "reason": "No open market inside the 28-day window (20 scanned)"
+      "reason": "No open market inside the 28-day window (20 scanned; nearest match ends 2027-02-02: Will the US federal government enter a shutdown before February 1, 2027?)"
     },
     {
       "source": "Manifold",
-      "reason": "No open market inside the 28-day window (22 scanned)"
+      "reason": "No open market inside the 28-day window (22 scanned; nearest match ends 2026-12-12: Will the US federal government be shut down at 10:00 AM ET on Saturday, December 12, 2026?)"
     }
   ]
 }
