@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 - 2026-12-02
+- New: Open Graph and Twitter card meta tags plus docs/assets/img/og-card.png (1200x627) so LinkedIn and other sites show a preview image.
+
 ## 1.0.2 - 2026-12-02
 - New: Fiscal footer (Treasury Fiscal Data API) - total debt, debt limit, room under the limit, TGA cash. Display only.
 
