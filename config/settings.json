@@ -1,0 +1,98 @@
+{
+  "Version": "1.0.0",
+  "TimeZoneId": "America/New_York",
+  "HorizonDays": 28,
+  "WindowGraceDays": 3,
+  "MaxSources": 10,
+  "Kpi": {
+    "PossibleFrom": 0.25,
+    "LikelyFrom": 0.60
+  },
+  "NextFundingDeadline": {
+    "Date": "2026-12-12",
+    "Label": "Current continuing resolution lapses"
+  },
+  "Output": {
+    "LatestPath": "docs/data/latest.json",
+    "HistoryPath": "docs/data/history.json",
+    "HistoryMaxDays": 180
+  },
+  "Http": {
+    "TimeoutSec": 30,
+    "MaxRetries": 3,
+    "UserAgent": "Gov-Shutdown/1.0.0 (PowerShell collector)"
+  },
+  "Matching": {
+    "Include": [ "shut ?down" ],
+    "Exclude": [
+      "how long",
+      "duration",
+      "how many",
+      "exactly",
+      "or more",
+      "\\bno government shutdown\\b",
+      "shutdown end",
+      "reopen",
+      "\\blast\\b",
+      "\\bdays\\b",
+      "furlough",
+      "\\bDHS\\b",
+      "homeland"
+    ]
+  },
+  "Sources": {
+    "Kalshi": {
+      "Enabled": true,
+      "BaseWeight": 1.0,
+      "RefVolume": 100000,
+      "MinVolume": 500,
+      "MaxSpread": 0.15,
+      "BaseUrl": "https://api.elections.kalshi.com/trade-api/v2",
+      "SeriesTickers": [ "KXGOVSHUT" ],
+      "KeywordScan": true,
+      "KeywordScanMaxPages": 10,
+      "Keywords": [ "shutdown" ]
+    },
+    "Polymarket": {
+      "Enabled": true,
+      "BaseWeight": 1.0,
+      "RefVolume": 250000,
+      "MinVolume": 1000,
+      "MaxSpread": 0.15,
+      "BaseUrl": "https://gamma-api.polymarket.com",
+      "Query": "government shutdown"
+    },
+    "PredictIt": {
+      "Enabled": true,
+      "BaseWeight": 0.7,
+      "RefVolume": 0,
+      "MinVolume": 0,
+      "MaxSpread": 0.15,
+      "Url": "https://www.predictit.org/api/marketdata/all/"
+    },
+    "Metaculus": {
+      "Enabled": true,
+      "BaseWeight": 0.8,
+      "RefVolume": 200,
+      "MinVolume": 10,
+      "BaseUrl": "https://www.metaculus.com/api",
+      "Query": "government shutdown",
+      "TokenEnvVar": "METACULUS_TOKEN"
+    },
+    "Manifold": {
+      "Enabled": true,
+      "BaseWeight": 0.5,
+      "RefVolume": 50000,
+      "MinVolume": 1000,
+      "BaseUrl": "https://api.manifold.markets/v0",
+      "Query": "government shutdown"
+    },
+    "Manual": {
+      "Enabled": true,
+      "BaseWeight": 0.5,
+      "RefVolume": 0,
+      "MaxAgeDays": 7,
+      "Entries": []
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "markets": [
+    {
+      "id": 9001,
+      "name": "Will the federal government shut down before January 1, 2027?",
+      "url": "https://www.predictit.org/markets/detail/9001",
+      "timeStamp": "2026-12-02T14:00:00",
+      "status": "Open",
+      "contracts": [
+        {
+          "name": "Yes",
+          "lastTradePrice": 0.30,
+          "bestBuyYesCost": 0.31,
+          "bestSellYesCost": 0.28,
+          "dateEnd": "2026-12-31T23:59:00"
+        }
+      ]
+    },
+    {
+      "id": 9002,
+      "name": "How long will the next government shutdown last?",
+      "url": "https://www.predictit.org/markets/detail/9002",
+      "status": "Open",
+      "contracts": [
+        { "name": "1-7 days", "lastTradePrice": 0.40, "bestBuyYesCost": 0.41, "bestSellYesCost": 0.39, "dateEnd": "N/A" },
+        { "name": "8+ days", "lastTradePrice": 0.60, "bestBuyYesCost": 0.61, "bestSellYesCost": 0.59, "dateEnd": "N/A" }
+      ]
+    },
+    {
+      "id": 9003,
+      "name": "Will Trump meet with Pope Leo in 2026?",
+      "url": "https://www.predictit.org/markets/detail/9003",
+      "status": "Open",
+      "contracts": [
+        { "name": "Yes", "lastTradePrice": 0.10, "bestBuyYesCost": 0.11, "bestSellYesCost": 0.09, "dateEnd": "2026-12-31T23:59:00" }
+      ]
+    }
+  ]
+}

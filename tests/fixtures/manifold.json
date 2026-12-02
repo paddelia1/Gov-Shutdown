@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Will the US government shut down by Dec 15, 2026?",
+    "probability": 0.30,
+    "closeTime": 1797310800000,
+    "url": "https://manifold.markets/example/us-gov-shutdown-dec-15-2026",
+    "isResolved": false,
+    "outcomeType": "BINARY",
+    "volume": 12000,
+    "uniqueBettorCount": 41
+  },
+  {
+    "question": "Will there be a US government shutdown in 2027?",
+    "probability": 0.62,
+    "closeTime": 1814331600000,
+    "url": "https://manifold.markets/example/shutdown-2027",
+    "isResolved": false,
+    "outcomeType": "BINARY",
+    "volume": 30000,
+    "uniqueBettorCount": 90
+  },
+  {
+    "question": "How long will the next shutdown last?",
+    "closeTime": 1797310800000,
+    "url": "https://manifold.markets/example/shutdown-length",
+    "isResolved": false,
+    "outcomeType": "MULTIPLE_CHOICE",
+    "volume": 5000
+  }
+]

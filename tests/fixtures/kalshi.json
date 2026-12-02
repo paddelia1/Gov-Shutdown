@@ -1,0 +1,28 @@
+{
+  "cursor": "",
+  "markets": [
+    {
+      "ticker": "KXGOVSHUT-26DEC12",
+      "event_ticker": "KXGOVSHUT-26DEC12",
+      "status": "active",
+      "title": "Government shutdown on Dec 12, 2026?",
+      "yes_sub_title": "On Dec 12, 2026",
+      "close_time": "2026-12-12T15:00:00Z",
+      "yes_bid_dollars": "0.3400",
+      "yes_ask_dollars": "0.3600",
+      "last_price_dollars": "0.3500",
+      "volume_fp": "64472.00"
+    },
+    {
+      "ticker": "KXGOVSHUT-26OCT01",
+      "event_ticker": "KXGOVSHUT-26OCT01",
+      "status": "settled",
+      "title": "Government shutdown on Oct 1, 2026?",
+      "close_time": "2026-10-01T14:00:00Z",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0000",
+      "last_price_dollars": "0.0100",
+      "volume_fp": "939600.00"
+    }
+  ]
+}

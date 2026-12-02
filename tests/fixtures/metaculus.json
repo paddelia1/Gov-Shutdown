@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "id": 12345,
+      "title": "Will the US federal government shut down before 2027?",
+      "nr_forecasters": 85,
+      "question": {
+        "type": "binary",
+        "scheduled_close_time": "2026-12-31T00:00:00Z",
+        "scheduled_resolve_time": "2027-01-01T05:00:00Z",
+        "aggregations": { "recency_weighted": { "latest": { "centers": [ 0.27 ] } } }
+      }
+    }
+  ]
+}

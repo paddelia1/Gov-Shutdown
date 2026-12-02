@@ -1,0 +1,89 @@
+<!-- Gov-Shutdown | Version 1.0.0 | Created 2026-12-02 14:30 EST | Author Philippe Addelia -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-version" content="1.0.0">
+  <title>US Gov Shutdown Sentiment</title>
+  <meta name="description" content="Daily consensus probability of a US federal government shutdown in the next four weeks, pooled from prediction markets.">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <span class="brand">US Gov Shutdown Sentiment</span>
+      <span class="version" id="appVersion">v1.0.0</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="kpi kpi-grey" id="kpi" role="status" aria-live="polite">
+        <span class="kpi-dot" aria-hidden="true"></span>
+        <span class="kpi-label" id="kpiLabel">No data</span>
+      </div>
+      <ul class="kpi-scale" id="kpiScale" aria-label="KPI scale">
+        <li class="s-green">Unlikely &lt; <span id="kpiPossible">25</span>%</li>
+        <li class="s-yellow">Possible</li>
+        <li class="s-red">Likely &gt;= <span id="kpiLikely">60</span>%</li>
+      </ul>
+      <p class="eyebrow" id="heroTitle">Chance of a US government shutdown in the next <span id="horizon">28</span> days</p>
+      <p class="big" id="consensusPct" aria-live="polite">--</p>
+      <div class="meter" role="img" id="meter" aria-label="Consensus probability">
+        <div class="meter-fill" id="meterFill"></div>
+      </div>
+      <dl class="facts">
+        <div><dt>Confidence</dt><dd id="confidence">--</dd></div>
+        <div><dt>Sources</dt><dd id="sourceCount">--</dd></div>
+        <div><dt>Median</dt><dd id="median">--</dd></div>
+        <div><dt>Range</dt><dd id="spread">--</dd></div>
+        <div><dt>Next deadline</dt><dd id="deadline">--</dd></div>
+      </dl>
+      <p class="updated" id="updated">Loading...</p>
+    </section>
+
+    <section aria-labelledby="trendTitle">
+      <h2 id="trendTitle">Trend</h2>
+      <div id="trend" class="trend"></div>
+    </section>
+
+    <section aria-labelledby="sourcesTitle">
+      <h2 id="sourcesTitle">Source estimates</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col" class="num">Estimate</th>
+              <th scope="col">Market</th>
+              <th scope="col">Resolves</th>
+              <th scope="col" class="num">Volume</th>
+              <th scope="col" class="num">Weight</th>
+            </tr>
+          </thead>
+          <tbody id="sourceRows"></tbody>
+        </table>
+      </div>
+      <details class="skipped" id="skippedBox" hidden>
+        <summary>Sources not used today</summary>
+        <ul id="skippedList"></ul>
+      </details>
+    </section>
+
+    <section class="method" aria-labelledby="methodTitle">
+      <h2 id="methodTitle">Method</h2>
+      <p>Every morning a GitHub Action queries the public APIs of the prediction markets below. For each source it keeps one open
+        market asking whether a shutdown happens by a date inside the next four weeks. If several qualify, it takes the one with the latest date.
+        Each estimate is weighted by source quality and trading volume. The consensus is a weighted average in log-odds space.</p>
+      <p class="fine">Not financial or political advice. Market prices reflect trader beliefs, not certainty.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Data: Kalshi, Polymarket, PredictIt, Metaculus, Manifold</span>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

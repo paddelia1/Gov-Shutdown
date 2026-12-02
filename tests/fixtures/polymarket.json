@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "title": "Government shutdown by...?",
+      "slug": "government-shutdown-by",
+      "closed": false,
+      "markets": [
+        {
+          "question": "Government shutdown by December 12?",
+          "endDate": "2026-12-13T04:59:00Z",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcomePrices": "[\"0.185\", \"0.815\"]",
+          "volumeNum": 186233.79,
+          "closed": false,
+          "lastTradePrice": 0.18,
+          "bestBid": 0.18,
+          "bestAsk": 0.19
+        },
+        {
+          "question": "Government shutdown by December 31?",
+          "endDate": "2027-01-01T04:59:00Z",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcomePrices": "[\"0.225\", \"0.775\"]",
+          "volumeNum": 79615.08,
+          "closed": false,
+          "lastTradePrice": 0.22,
+          "bestBid": 0.22,
+          "bestAsk": 0.23
+        }
+      ]
+    },
+    {
+      "title": "How many government shutdowns by December 31, 2027?",
+      "slug": "how-many-government-shutdowns-by-december-31-2027",
+      "closed": false,
+      "markets": [
+        {
+          "question": "Will there be exactly 1 government shutdown by December 31, 2027?",
+          "endDate": "2028-01-01T04:59:00Z",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcomePrices": "[\"0.28\", \"0.72\"]",
+          "volumeNum": 6174.45,
+          "closed": false,
+          "lastTradePrice": 0.36,
+          "bestBid": 0.19,
+          "bestAsk": 0.37
+        }
+      ]
+    },
+    {
+      "title": "Will there be a US government shutdown by Jan 20?",
+      "slug": "will-there-be-a-us-government-shutdown-by-jan-20",
+      "closed": true,
+      "markets": []
+    }
+  ]
+}

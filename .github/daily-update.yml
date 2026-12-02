@@ -1,0 +1,55 @@
+# Gov-Shutdown | Version 1.0.0 | daily-update.yml
+# Runs the Pester suite, scans the sources, and commits docs/data back to main.
+# GitHub Pages serves docs/ from main, so the commit is the publish step.
+name: Daily shutdown odds update
+
+on:
+  schedule:
+    # Cron runs in UTC - 11:17 UTC = 6:17 AM Eastern (EST)
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run Pester tests
+        shell: pwsh
+        run: |
+          Install-Module Pester -MinimumVersion 5.5.0 -Force -Scope CurrentUser -SkipPublisherCheck
+          Import-Module Pester -MinimumVersion 5.5.0
+          $cfg = New-PesterConfiguration
+          $cfg.Run.Path = './tests'
+          $cfg.Run.Exit = $true
+          $cfg.Output.Verbosity = 'Detailed'
+          Invoke-Pester -Configuration $cfg
+
+      - name: Scan sources and write docs/data
+        shell: pwsh
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+        run: ./scripts/Update-ShutdownData.ps1
+
+      - name: Commit data
+        shell: bash
+        run: |
+          git config user.name  "gov-shutdown-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "No data change."
+          else
+            git commit -m "data: daily update $(TZ=America/New_York date +%Y-%m-%d)"
+            git push
+          fi
