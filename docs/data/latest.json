@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-02T15:35:02-05:00",
+  "generatedAt": "2026-12-02T15:35:47-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2026-12-30T15:35:02-05:00",
+  "windowEnd": "2026-12-30T15:35:47-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
