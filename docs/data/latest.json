@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-02T16:46:57-05:00",
+  "generatedAt": "2026-12-04T06:19:31-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2026-12-30T16:46:57-05:00",
+  "windowEnd": "2027-01-01T06:19:31-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.179,
-    "median": 0.195,
-    "mean": 0.1767,
-    "spread": 0.075,
+    "probability": 0.1456,
+    "median": 0.135,
+    "mean": 0.1483,
+    "spread": 0.13,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.205,
+      "probability": 0.135,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 887344.0,
+      "volume": 1079167.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.195,
+      "probability": 0.22,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 86558.0,
+      "volume": 106555.0,
       "volumeUnit": "USD",
-      "weight": 0.9147
+      "weight": 0.9314
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.13,
+      "probability": 0.09,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,45 +57,45 @@
   ],
   "headlines": [
     {
-      "title": "Congress Having Attendance Issues Ahead of Government Shutdown Deadline",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczRkVzhqQUM4ZXMwOV9tZ285ZUlsOWgxRE5EQndoUG1OOVdjUzBkTGRwODlIeUdtMDlfaV8yNHl4c0EzWXFOVW9SNE5QV2dROTljdllFV0std0dkRnlETFBJNjZUUTRnOXRMeEc1SUZyWnBtSC1PaVFIYVVxWlZCbDk3NXNkMHhwVnVxcWNPSFNsYlFFMzBPN1JaSHVfeElGZW5BR3RWamJJTG5oaDdEQXNScnU4dkk5WVE?oc=5",
-      "source": "Breitbart",
-      "published": "2026-12-02T16:40:39-05:00"
+      "title": "Stock trading ban, Epstein files occupy Congress as shutdown looms",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjQwMVI1SXdkYy1tam1tTl9kMkJxOWdJTnNKaVg4b1B0TnhQX21IbF9ub0pCWnV2S3VYTHQ5LU9KX3RfdTRvYUlMWUFucGNGVGJqdmg0dUJEX0o3QUs2QVo1X0lCQXBVZFZTUVBsVWdZMnFsNEtQS0tmUUZ6cHFEUlJEYTNRakVya3hBaEJoanhzdzZLNEpfQ3pTeFc3UFBGOEVpQ1c1QnVSQkFhUm8wTHEzdExCQ2dzMGs1VlR4R2F6OUxSOXFEZjdEMjdrSms?oc=5",
+      "source": "Milwaukee Journal Sentinel",
+      "published": "2026-12-04T06:03:00-05:00"
     },
     {
-      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-02T16:18:01-05:00"
+      "title": "Thune: Congress Needs Funding Deal by Weekend to Avoid Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVWNDUzIwLVVwYlNVVlcwbkVmTnNuMjdrMF91Y0tfaDlVeEFHYnY3QUY3Xy01eGk3ZUMzcm9wMzVmdFk3cy1vaW5FcUIwbHVwdmJfRVRVWUc4ZHR3NGdVZGFuNWhsbUx6dzEwWjlRZ0ZPeDFnT1B4bFVweGlUdVFXR0VobjVtaFNBeVBzZHk5dTFaV2VTOXhSRThwcGFUZXVsOU5vWGpoTFY3dzRweDhkZnVlMlpudFBBZGJJNkFnWk0zZG9CY2NVT1AxS1NUUDZaNFVvdWhlZkx6SVlvRmfSAcABQVVfeXFMT3RzSDZKQktqT0hlSmxnd3djMThtRDJzNTlJYjYyeERzS2hrQ1Nxc0xFQk1wTGZlLVZGeGU5dmtEU3JYZXRMUGFZb0l5UmRsdFZrNmVEa2czRkhiU2VIS0UzQWh4M2dET1FRbUxVX0M5YWRER1RKXzBIRl9vcWVjVGhaa3o3c3RSVTBGeW9jWEhJaUxHX0twdzYyS0Q4OWM4VGpIWTZsQ3ZIb1FZQk82aTJJWDEwb21UbVNMTHZPSVgx?oc=5",
+      "source": "NewsRadio 740 KTRH",
+      "published": "2026-12-04T05:07:12-05:00"
     },
     {
-      "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-02T16:07:49-05:00"
+      "title": "Clock ticking, US senators see path to deal to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-04T03:06:55-05:00"
     },
     {
-      "title": "Clyde Urges Senate to Avert December 11 Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYXhuaTd1cVlweUhLZGJmWnhYVm9sQkFSZ1F3NVNnTnhxRzdtcXJpOUg1My1WYUMtXzNjNDl0dUIyUG1BVlhHNE42ZEZTVW52b1pNNTNmQ1ZYeWVPek1udjBucHplQXQtQWIwaHNvTDQ4b0JlS3o1SjhIYTRZX1VxYjNjekZLclp6NzdkV01wbm4?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-02T15:59:44-05:00"
+      "title": "Fetterman defends Iran war as shutdown deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzVOdUQtbW5lcmVwMGQ5MElqcE84Q01maXBTVHFVcU1hYUZTOURMME5xcXdwbFM0c2xtbWtkYjRfWW1KQXhnNTNTcE94bHJmTWtyWGh4bUVRR3BjemRsdXluZy05YkpHekc2WU1Gc1RSdVI2VFlua1FuTGlTTkRfbkI5YXJyalJ4ZjdkVzRnMlV6RnAzeUhuc1VkaVRTVlVDMEdycVhFZlhTVlE4ZTB3aGV2QQ?oc=5",
+      "source": "Morning Honey",
+      "published": "2026-12-04T01:15:00-05:00"
     },
     {
-      "title": "Grassley Warns Against a Democrat Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcG5SSUxmNFhOR1lzODNFSFpxYUttclNCLUdXZjdIQWVmUzh3X0g2MHE1dGlqMV9telY5dU4xR3hiWk5HcTh5VUZZT2kyWjF0N1pPUE11YnFrZzFXQnJtOWFtT0FWbzJzUUZmV2drdWNNZHo2LV9EY0JEMmtacnZKYUdUZEZDZUJvd0ZqcWpEQkY3UDRUUjBoVkp0d1ZGRmM?oc=5",
-      "source": "Grassley.senate.gov",
-      "published": "2026-12-02T15:13:44-05:00"
+      "title": "How a government shutdown could affect holiday travel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOay02SGVZOEtWdW53WTd6aWxraTU1NFk1anJ3SEM3SGk4SHRSaUQ1NW9iaW5XUGJWRGNZLWR1ZkdaZWFKNkFWNExoWjJJUFhTbkJDdXVTSkgwZl9PWnM2ZlRDU0xhVV9nNjhWMG1xaWdFWFdSaEVpUzVsR3ltNXlaRy1GdkU4Vk9oM1hQajBEUTNYOFVaMEZwbGx1TkRWajQyckc0VkdLR0ctYWhP?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-03T22:33:00-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40849591170710.37,
-    "debtDate": "2026-12-01",
+    "debtTotal": 40850688793544.69,
+    "debtDate": "2026-12-02",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40646714000000.0,
-    "headroom": 457282000000.0,
-    "limitDate": "2026-12-01",
-    "cash": 942107000000.0,
-    "cashDate": "2026-12-01"
+    "debtSubjectToLimit": 40648671000000.0,
+    "headroom": 455325000000.0,
+    "limitDate": "2026-12-02",
+    "cash": 944665000000.0,
+    "cashDate": "2026-12-02"
   },
   "skipped": [
     {
