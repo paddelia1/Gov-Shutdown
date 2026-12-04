@@ -5,8 +5,8 @@ name: Daily shutdown odds update
 
 on:
   schedule:
-    # Cron runs in UTC - 11:17 UTC = 6:17 AM Eastern (EST)
-    - cron: "17 11 * * *"
+    # Cron runs in UTC - 11:17, 17:17, 23:17 UTC = 6:17 AM, 12:17 PM, 6:17 PM Eastern (EST)
+    - cron: "17 11,17,23 * * *"
   workflow_dispatch:
 
 permissions:
