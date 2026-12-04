@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-04T12:21:32-05:00",
+  "generatedAt": "2026-12-04T18:21:31-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-01T12:21:32-05:00",
+  "windowEnd": "2027-01-01T18:21:31-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,12 +15,12 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.1645,
-    "median": 0.19,
-    "mean": 0.165,
-    "spread": 0.125,
+    "probability": 0.1906,
+    "median": 0.215,
+    "mean": 0.1917,
+    "spread": 0.16,
     "sourceCount": 3,
-    "confidence": "High",
+    "confidence": "Medium",
     "method": "Weighted log-odds pool"
   },
   "sources": [
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.19,
+      "probability": 0.215,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1229228.0,
+      "volume": 1315557.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.215,
+      "probability": 0.26,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 107955.0,
+      "volume": 111367.0,
       "volumeUnit": "USD",
-      "weight": 0.9324
+      "weight": 0.9349
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.09,
+      "probability": 0.1,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,45 +57,45 @@
   ],
   "headlines": [
     {
-      "title": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1U4d05HQXk4ZFgxYzNFbjRuWGJkUml1WVFOM2lXc1JBYXRYSFFXT2VUSGlya1pMY20ycHQwbjNNWWFmbjdHcEFQa2RPSGxmaEgzaFVUem9DRUxsTnFZS1llVWE4TWhiOGE3WXQtVnRuRVJEaUtkdkJLeUE1YlNEbTI0VXdJUUdld1pSV3hfTDg3SDBLc05SUE1ZM1RsQWhnRmhjLXh6SFVtYi1uUXJVdHN6MXVjc3RhNVY1YTQ1X1RLNExBZG5QY3A3Wml6ZFBvajA0U1VDdUd0cWYtMFVCVXpvaWtZMUs5ZHI1VlF1X3VtdTNEb2c?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-04T11:53:38-05:00"
+      "title": "U.s. Travel Association Government Shutdown Warning: C-SPAN posts aviation warning",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDOG5BZFJHUHNRS3FSZFlmM0wwekltTDNiNDJ6RGlUYWtmU19CQTRPa2FMeW1maDdSb1lqclI4VW1KZVZkM0V5RUxNSnp3SXJVNFhN?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published": "2026-12-04T17:06:01-05:00"
     },
     {
-      "title": "Massachusetts Sen. Warren Pushes To Block Iran War Funds Ahead Of Next Week's Government Shutdown Deadline",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWZiZmZ3N19pZ2x4YVlYRWQ0X0pGcGduMEIyck9pMnBlbEZ4aU56OFRyZGsyWUZfTGpvVU5NSkZKQmhSUjU4T25VRWhPRmU3cGRHNFhxM1lrb0k2WEYzS0o1M1QyNkZlM3VMVm1VRnFRQzlQNzRzUUp5M0Nib2JLc2taeGhsV2R5Z1JRNkFXN1lTOWVaaVJobmpaYWEzYXJqem1OSEJQeEtLRjFNWV82TzBWMmVWSnQ0R2VNZks0NWRuM1BBUUNEZw?oc=5",
-      "source": "Tampa Free Press",
-      "published": "2026-12-04T11:44:47-05:00"
+      "title": "Government Shutdown 2026 Odds: Kalshi Shutdown Prices for Dec. 12 & Full Year",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmhqN1VtOWYxQ1o3c2QyQmFDc3d4T3ZoYWRySEJaYnhBYkhXUTVZVGN6SE5UVDBRMjB3aHZodnBBUXUzUURlWEhwRHREWjl4MEl1RGVOY1AzcndDNnYxdHZtb0YwV1ZsRjlLQi1ELU5wREtoeElfd3Rvd1hlNDc0R090YzJTb2V4cFo4R05vbFU4YW93NTBvNDhxRktqU0p3RTF5VE1mbUhCU2ds?oc=5",
+      "source": "Action Network",
+      "published": "2026-12-04T16:06:00-05:00"
     },
     {
-      "title": "McLaughlin, Shannon to Newsmax: GOP Risks Blame If Government Shuts Down",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlNVVDhtc045YzNKOFF4c2UzZ1VjTm1yTEI0QTNGcE1jRzNxSXFuM0Q1ZkZxaGEzZlN0V3ZqODEwVG9mYWV2WTBzeEZVV1JfNndTMG40T1VYaTU2V2FSUlJiVW5QbDRocjFLOFFqUFdkcXprVEFEeGhuSzU1YzhUcmxEekJiV2x5UEZHeXpRaU15ZzJOOVJiVUgxTTE3SU5GY2h6aG1n?oc=5",
-      "source": "Newsmax",
-      "published": "2026-12-04T10:58:42-05:00"
+      "title": "Risk of US government shutdown brings the financing of the war on Iran… · Near East News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSndGU1ZXQzhVeURjbVpxTjNzS28xUHVrRlplazRXQTk0emVlMUYtSmxXN2pja3ZCZ0xSdWhPdjBXODBtZXE2UnVabFdsOUdZTHhBMFQ5WVItdkpqblZjbVZ0LUNETWZha1V1OGhQbWc0NWpjWVllNW9MNDl6eGZxMV9JZVM1ZUFnODE2WkpvUm03YmFTUzNTdEdWaFl6YTNrLUE?oc=5",
+      "source": "Yakın Doğu Haber",
+      "published": "2026-12-04T15:47:12-05:00"
     },
     {
-      "title": "GOVERNMENT SHUTDOWN | D.C. Daily",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNHhpMmdvdnZNeHQ3NE1BQ0l1LVVvaG1LSkdZUjRhdERZd3RzSVIxcGw0cHNCM0RRT1NKUWF5LUpFOWVlZnJ0VHdsc3k1MVV5NTd3bjZ6LTBmdkJYbVhtT09LOEtfZ9IBa0FVX3lxTE9ZQUhIRmRFd1dzaXJUVWlPVVhxZW03bEhDOXdvSVZ6Tjh4SGlWM091UWRRSnJGOVM4cHZrSk94dUJ5Qkt6ZUpQc3NHc2ZPaXBPSUtvRzlBMVJ1a0JnTUhBaEEyQXlHa2hPSlhF?oc=5",
-      "source": "FOX 26 Houston",
-      "published": "2026-12-04T10:22:14-05:00"
+      "title": "With Christmas And Military Payday Looming, CUs Prepare To Step In If Congress Fails To Act",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjNYcWRCMnphUER4R08tVzBkbjByWXBER1NvQm5MUlMzN29XZVh5ZGdWSHRkSjlKczRGdG5DQkxCYzJOdFVEbmdnSW0xTlRfdEU4R2tJT1ZfdWNGNmdmMTBMRFhyNGphaGRycC1NSUxUZkh5dy1Sb3NqZmFMLUxCSzcxTEZuSE5VMXRWVDBCNlhNUzJOVndlV3RJODlkcWFiY0c2R1QyUjFldDRfXzJrZGpxS1pzSTMxeWNpVkZHRUptNm41S2c?oc=5",
+      "source": "CU Today",
+      "published": "2026-12-04T15:30:54-05:00"
     },
     {
-      "title": "Senators See Path to Deal to Avoid Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQXJIQ0VVdWpRNEVZWnAxVmVHblkwTTNoVHQyZ1JXMnhDVTdmRExsc3BnQ21FYk93djJoeEZNeUtESTV2WkVCZ3pKYTdqYm9BRzU5WmgxeEg1NzJqcXdmNjM1bU52T1prMDA0UkVtS2Z4RFFWbjFybWl6M251ZktzRDVBblAzMzhS?oc=5",
-      "source": "Political Wire",
-      "published": "2026-12-04T10:18:00-05:00"
+      "title": "Chris Sununu warns of possible implications government shutdown could bring",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLVpfMzZJeExuaEhOWGNaSUVpWDd6NENwQks4bVlYVldSajZvb2xLdEQxLTNrMmlqUlVNa2wwcGxyZHUwRTNsWXZERE15dmpFeW04U044OUhEUDcwSDU4aS1pSDlfWVloUnBVblZ3NV9COEx3dElyVDgwVWVFcm5zVVVYVQ?oc=5",
+      "source": "WMUR",
+      "published": "2026-12-04T14:17:00-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40850688793544.69,
-    "debtDate": "2026-12-02",
+    "debtTotal": 40809295870885.48,
+    "debtDate": "2026-12-03",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40648671000000.0,
-    "headroom": 455325000000.0,
-    "limitDate": "2026-12-02",
-    "cash": 944665000000.0,
-    "cashDate": "2026-12-02"
+    "debtSubjectToLimit": 40604669000000.0,
+    "headroom": 499327000000.0,
+    "limitDate": "2026-12-03",
+    "cash": 888126000000.0,
+    "cashDate": "2026-12-03"
   },
   "skipped": [
     {
