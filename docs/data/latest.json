@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-05T12:21:40-05:00",
+  "generatedAt": "2026-12-05T18:21:43-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-02T12:21:40-05:00",
+  "windowEnd": "2027-01-02T18:21:43-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2408,
-    "median": 0.25,
-    "mean": 0.2467,
-    "spread": 0.08,
+    "probability": 0.2309,
+    "median": 0.245,
+    "mean": 0.2333,
+    "spread": 0.045,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -30,7 +30,7 @@
       "url": "https://kalshi.com/markets/kxgovtshutdown",
       "probability": 0.205,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1374014.0,
+      "volume": 1391916.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -40,7 +40,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.25,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 112019.0,
+      "volume": 112025.0,
       "volumeUnit": "USD",
       "weight": 0.9354
     },
@@ -48,7 +48,7 @@
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.285,
+      "probability": 0.245,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
+      "title": "Rep. Van Duyne to Newsmax: Dems Might Pull Plug on Military Funding",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVR5dGkwVGlVTW5MR19jM200RmpHVGEwOExqRTBNYlF5RGhZMnlmS1F5NTJ3MHlvT3hqOXpuNVNyVmxYalVCazg4aXJmQzVaRWE5N1NoNENhS083bVdLZ2tsTS1EREkzaE1VejBBX1FpSU1NNVAyb0I4d0ZfOVFVVTMzX0dnby00bUMwd2FTM3M2b2NUWmVKWUtxUWFpWWxXelZLOFl4OWFGbWtNbEE?oc=5",
+      "source": "Newsmax",
+      "published": "2026-12-05T14:29:54-05:00"
+    },
+    {
+      "title": "How The Potential Government Shutdown Could Impact Your Holiday Travels",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNDTGc3Z1BlRlAzTzduWWlFdnNhSUh1UkxkS3EzY0ZScTdpUUZnZGpwTXVHckNDWklwMjRBNDNLVWZrcE1ZbGwwT2prN0hBTlFMM1BhLUJVeThpVlRIblJtZEROdmptdHZBeG16a1hKbGdRSkdtYTFGOU1BMzh4TEFHUHZyeUt6cnI5cG5Hc1NSTGVMNW9GNUpIc2VLREg2T09BdmZJS0ZMTFVyS1NIYWpZSU8?oc=5",
+      "source": "Disney Food Blog",
+      "published": "2026-12-05T12:25:19-05:00"
+    },
+    {
+      "title": "Senators Push to Block Funding for Trump’s Iran War Amid Near‑Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BVnBSMnNYenBhbDRoTzNsS0lZTEg0c1BjWEpGV3RpelQtLWVBUE1NWFVlLUZiOGJNR2piZElWYXNyWkU1c1VETGZTMVBOREF3SXFwdkg2cUJ3T3NIakJDbDdn?oc=5",
+      "source": "Forth.News",
+      "published": "2026-12-05T11:28:20-05:00"
+    },
+    {
       "title": "Start on Plan B! Christmas travel at risk with Congress on 6-day deadline to avoid government shutdown & TSA closure",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUhfNjNFQzVzanAwLUhkMTVMVGRfZENMV1ppd3cxU0ttVHhPelkzM0t0ZFBWdWFiVnBUUEpwV1lrNkM4WHFLR0VCTG1IRVctaU82dWJPRTdpRjNnTXNGRFBfaXB2YUNSRm5xLXFuQnRlTXN1aVhsRGN1OEtadzZmeWhGS0dQYU1wSGJWYVloUDdtdGhwb015LQ?oc=5",
       "source": "The Sun",
-      "published": "2026-12-05T11:01:11-05:00"
+      "published": "2026-12-05T11:01:17-05:00"
     },
     {
       "title": "US Democrats seek curbs on Trump's Iran war funding as shutdown deadline gives them fresh leverage",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbS1jcWc3UUFJWDFvb2U4c09QLXh5MTFuaFdTZ0VmOEFVT3FYejhYNUtiQU9lN09mZTE3ZGp4aUQtV0tNUkh4am9wdzVVM19hbzJXNk55QjRMb3dIOW8tZlZBUDFMZjRmdklBWGYwZl9zOU9Rck1sQ3JzZ25vcFFlU1otNEd0Wnh5cG1fZ05lU3RnUkw1MkItdERzcVBMOTlNOUxLRU4yX0plRm1SdzFxSzlTVklMZnpiU3dCeWotWVlzZjRWWXdVUGdyWFVTZlVlVGQwcnlJcHU5dEExeGNaTnFDbjFTYk1EeFk5dG1R0gHzAUFVX3lxTE5BZi1pbnlmOTYzWEhjTEVoSG5ObVpnbFlSU0dPLU9OVlZXMU1LRTNVbnFucy1zYVBfMDY2ekpqcEVNOW1pMnlBODZDUTZtMFJPNHVwVWt2aEFRQ0o4NmVkV2lfWUlRT21iZEVZVkdYekxlenZEZmN2VzZKTHVTeGtlQldWaUFoUS1tQkZDdWEtVnZoLVc2X3A4ZWxJWlAyUVVjNmRHcHlyWXBVcjdTdk9HN0I1eFRZel8wSVVzNEJQbi0zeTNtVTh2TEMtemRTcFA2QzJocGtCOERvVFFvOHVPd1RtbFpWT1kzeGQ4VWV2OTlRaw?oc=5",
       "source": "Firstpost",
       "published": "2026-12-05T10:50:38-05:00"
-    },
-    {
-      "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFl3QmVUa1c0aDhYMHNUeDI1VFM2SlZDWjZFSk1ydDM3ZGtLdEV4YUVsV1dRSExMRzBUcm8tV0EwX2VkUlRWQXBTMXdoNFV2a2dkVlBGdU9IblhJblBXeEdXZ3puaDVVLWJJbHR6enNKeXJzQXYzQ0JCdUxvcHFMalI0LWd3SDNjcm9hdFpIUGhVS1ZvNDBhVFFiQVYzTDVKVGhfa2xCYVU4ZWlKYzdmdThva2V2RWVvVjNGWFpKRTZxdw?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-05T10:47:00-05:00"
-    },
-    {
-      "title": "Scalise Says GOP Has Limited Time Before Democrats Take Over",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVBCbi1SeDhILThDQUJibkhtbjRpQ3ktTDlkdzh0QnExNXlISmxlWHVZc3hRbUhDMHE0UnQtNnVjQ1d4Vk50SDRzbFRJMjBCX29rUThIRUUxT1JzR3RQelJ2eVROOVd1cEhPTktaNWdRR0xVb1FsM0dENjEtUmJYQWpmZko1OXV1X3JtX01TYVJOOWlBREd3bjdEMkNKSVhCOUE?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-05T09:38:00-05:00"
-    },
-    {
-      "title": "Democrats use shutdown threat to push restrictions on Trump's Iran war",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0hOXzB3YnV0V082eGtqWnJ4MG1sTnZ6aFZnbXZ2UUZxQW14T2JYbG5MUTFTZ056QzJlNFNmYmpXNmFHWGMxVk45TnJxVFBuRmxXaGxGT0tDUVowaXR2WW1xckVyM2xnZlpHZWxXOXgzZUJMZDROWjExRmlkSUFMMjNGUlJIQ1BrU18tMUl1bEJuWTQtaF8yMUxfR3ZXcHdMZ2dNRHJIRWhyc2sxYzRnSEc5TdIBswFBVV95cUxNc0hOXzB3YnV0V082eGtqWnJ4MG1sTnZ6aFZnbXZ2UUZxQW14T2JYbG5MUTFTZ056QzJlNFNmYmpXNmFHWGMxVk45TnJxVFBuRmxXaGxGT0tDUVowaXR2WW1xckVyM2xnZlpHZWxXOXgzZUJMZDROWjExRmlkSUFMMjNGUlJIQ1BrU18tMUl1bEJuWTQtaF8yMUxfR3ZXcHdMZ2dNRHJIRWhyc2sxYzRnSEc5TQ?oc=5",
-      "source": "Mathrubhumi English",
-      "published": "2026-12-05T09:32:24-05:00"
     }
   ],
   "fiscal": {
