@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-06T12:21:32-05:00",
+  "generatedAt": "2026-12-06T18:21:16-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-03T12:21:32-05:00",
+  "windowEnd": "2027-01-03T18:21:16-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2531,
-    "median": 0.265,
-    "mean": 0.2567,
-    "spread": 0.055,
+    "probability": 0.2504,
+    "median": 0.255,
+    "mean": 0.2533,
+    "spread": 0.045,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.225,
+      "probability": 0.23,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1431247.0,
+      "volume": 1439818.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.265,
+      "probability": 0.255,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 117784.0,
+      "volume": 119504.0,
       "volumeUnit": "USD",
-      "weight": 0.9394
+      "weight": 0.9406
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.28,
+      "probability": 0.275,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Congress Faces Gov't Shutdown Deadline On Dec 11th",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmxSNWFmWURwejd1VVVZbm56Q3g0YzRod2Z0TjA1MDZNTmNDOGNmLW1ES3ltN0dEa3d1TEhUdTEzRktmRkhqMFQwRzVKUjFiWWVjSGhqN3JDcnNkR1h2MC1hTng1UDFKYkhpajN1amM5WURVVGt5Z1B5RC1JTU9ucnhiWk0tMFU2Ujhnb2RzekNHNkVNYkprR0h1aw?oc=5",
-      "source": "700WLW",
-      "published": "2026-12-06T12:01:00-05:00"
+      "title": "Government Shutdown Military Pay: Do Service Members Get Paid During a Lapse in Appropriations, and When Does Back Pay Arrive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS256aFlGSDQ1U09qUzJUWWZWMEIzcUdIcXVtZzYyUVBwakRBdW0ybTFVVTNLWkgyZDVab2Jic3cycXpUMmFrNDJKX3U2WXRBazNhVnJJazFTM254X0t2ZXlraE9IR1F0RFgzM01zZDhabVoyQVBHeVprVnNkMVhVTS1VV1lfT1BaMzNUS3ZXNGM4TEhhTFNJTU9kaEg4WjhVbE9IQ25aWQ?oc=5",
+      "source": "Hassan KOHEN",
+      "published": "2026-12-06T17:40:42-05:00"
     },
     {
-      "title": "Republicans could blow up the government in shock new feud with Trump",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TSkVjNVZGRUZWVW01NDNsLVVNbHVGVDJfN1hpWm5DcUZFYVVyRzd4ZjVxM3ZDU3NLOVNYRnNGaEpFRjNRT2lLZHVfcWtGUXpqTXZWcEk3UEJZTFItT2c?oc=5",
-      "source": "AlterNet",
-      "published": "2026-12-06T11:42:00-05:00"
+      "title": "Biggs Urges GOP to Pass Long-Term Budget",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHlNeHIzWU5EcEMtczAwbEc4QUIyY1BqMXY1Q21JRnV6ZGRsNG5OdmdURmtEVF8tenpON2p1SmxMSU1EZGxrWXNaWVZLU051ODctS1pfUEV2U2RxaWdjczNXeFo2QU1XX09pVUg4MHJXREx3bnNONVFhdnlmQmxCd1psOU8?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-06T17:15:00-05:00"
     },
     {
-      "title": "Congress Faces Gov’t Shutdown Deadline On Dec 11th",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdDBaTk5xRmVqeUhNLWlaRHZBM2JkMjBQTXdId1Y0aHRhT3NoQ0l1VV8yMXRLUDV4RWlGaWdvZ0k5ajBOQlYtcE51My12SWQ0TXg1VnRZT2FBYk5XMHJZaVRQblpDQUxqZ2d0X1dDZkowaEZueGdUTUU0RjdLV3BPYVF5M0tWZ3I0YUpCTnRfVFpjdVlzN0E?oc=5",
-      "source": "KSLM Radio",
-      "published": "2026-12-06T10:35:05-05:00"
+      "title": "Abdul El-Sayed Says Trump Would Be Responsible for Government Shutdown Over Iran War Funding — “It Would Be His Shutdown”",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOTZ4SUFDQ3FCLVo5WFhUUG9nVWs5UUU2MWctaUw3VlhqbVVBSWY4RHFwdVlBNFdDYnFOWm1MemVJSE8xMDhlRDZueHpfMWRPbzA1a0RSbkN4cHpYZUhqTXJZV3AxNWJXUGNzSjZrYUh2Z3NYY0Y3V3RHUk9wTXdzR1N2WFVRTGpRc0gzYVVrLXo4bVU2X1c4LVJXNGpRMmJWaUhTM29tYkNVZndWX2VySkU5TkU1UFQ5cHRCWHpzVUQ0MnNEbjdIUW5SVDNKZ0czVThIVzR6RmQ0OFhUWXdtMXFXcjBONC1uZVBUV2gyZDdMXzc1ZVlRaTR0aFRaUUJfa3pHOXZZYXdTb1dw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-06T17:06:41-05:00"
     },
     {
-      "title": "Chuck Schumer announces he won’t seek reelection in 2028",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHJJM2ZTa2NYMlF0TjM3eU9wWmp0Y3pjN2VBNXFBRTZ4MTRFeV90NHFyWHA3TGJRRHUyRWc4V1hOMk1rYjA2Y2JPTTd1ZVUwUF9iS19oYVVvTkNNcE5sMmIwaWQzMjJvVU5BS1ZsbUxqc1F1eTlMaWJZUXZhRDFwUUxlS3ByX1lCZkp3WTAwOV8?oc=5",
-      "source": "TheGrio",
-      "published": "2026-12-06T09:38:17-05:00"
+      "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkV3Y0Jsa3hTUGRNNHI0QXdqSnFCZWc2MU00YTNHZE5sZF9UX2wxUkE1TTBuZ3VmdjNoRmhaOFY5a3NGc1BwUWVrTzU4NUR4c1JQX0R3cFdydHlLcVU2YlU2S1NSc2ZpSVlrQjUteWhQZ0ZSVjE0S0xfVk9teXo5cEUzSmJxNTVyb2RzTjV4U2x5WDhiaW1MQlpCTnVwMXV5N2VjWUNjLTFmeDg?oc=5",
+      "source": "The Hill",
+      "published": "2026-12-06T17:00:00-05:00"
     },
     {
-      "title": "US Senate Democrats Push to Curb Iran War Funding Ahead of Dec. 11 Shutdown Deadline",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02RFBjY21TS0N2Rm01R2FDQkNUUUZLSlJxQWMxOXhlandwejI4ajFNc3dqNHRiUGJpclp6U2stR2VRVkg3SnR2eF9XQQ?oc=5",
-      "source": "Kyiv Post",
-      "published": "2026-12-06T07:21:41-05:00"
+      "title": "US Government Shutdown Looms as December 11 Deadline Nears",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlVCYU8wWk1oU04xeTBkQk9aUXY4S0xJUWdKV0FlaG1QX3FsMVFONVV3UU9jNlV2MV9UckxWd2tqQjU3TE8wYWMtY1VzcnNxTU11SGc1U3R6RzJkUVJLd0liOEc0X2Q2dFZsa0VRUHVLN243WkswTmxpVXAtbkZaRFlkOThEUGFLeGx6c0NETUd2QlF5?oc=5",
+      "source": "JournalArta",
+      "published": "2026-12-06T16:32:17-05:00"
     }
   ],
   "fiscal": {
