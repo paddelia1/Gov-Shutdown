@@ -1,24 +1,24 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-05T18:21:43-05:00",
+  "generatedAt": "2026-12-06T06:21:30-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-02T18:21:43-05:00",
+  "windowEnd": "2027-01-03T06:21:30-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
   },
   "kpi": {
-    "label": "Unlikely",
-    "color": "green",
+    "label": "Possible",
+    "color": "yellow",
     "possibleFrom": 0.25,
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2309,
-    "median": 0.245,
-    "mean": 0.2333,
-    "spread": 0.045,
+    "probability": 0.2534,
+    "median": 0.26,
+    "mean": 0.2567,
+    "spread": 0.05,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.205,
+      "probability": 0.23,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1391916.0,
+      "volume": 1420425.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.25,
+      "probability": 0.26,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 112025.0,
+      "volume": 117595.0,
       "volumeUnit": "USD",
-      "weight": 0.9354
+      "weight": 0.9393
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.245,
+      "probability": 0.28,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Rep. Van Duyne to Newsmax: Dems Might Pull Plug on Military Funding",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVR5dGkwVGlVTW5MR19jM200RmpHVGEwOExqRTBNYlF5RGhZMnlmS1F5NTJ3MHlvT3hqOXpuNVNyVmxYalVCazg4aXJmQzVaRWE5N1NoNENhS083bVdLZ2tsTS1EREkzaE1VejBBX1FpSU1NNVAyb0I4d0ZfOVFVVTMzX0dnby00bUMwd2FTM3M2b2NUWmVKWUtxUWFpWWxXelZLOFl4OWFGbWtNbEE?oc=5",
-      "source": "Newsmax",
-      "published": "2026-12-05T14:29:54-05:00"
+      "title": "Patty Murray at center of government funding talks as Congress aims to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEo1cDJRQk5LZzVUVHZDbDNpTWwtbjdVTE10cUdxN2gzbjF6V0haMDVCM05fRTJVM2hvVmNFMW1TYm5VUWduYl9tUFg4VUpGMWczQk9DOUJJMFdDQlpSMVJSZkVHVzVKZVZqYmctQzJ3N1RvbW9XVkVfeGFoSUhzWlZLbVZqazBTWURFZEJ2eG5nMVZmM2k2OUZhZ0JCdw?oc=5",
+      "source": "The Spokesman-Review",
+      "published": "2026-12-06T05:00:00-05:00"
     },
     {
-      "title": "How The Potential Government Shutdown Could Impact Your Holiday Travels",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNDTGc3Z1BlRlAzTzduWWlFdnNhSUh1UkxkS3EzY0ZScTdpUUZnZGpwTXVHckNDWklwMjRBNDNLVWZrcE1ZbGwwT2prN0hBTlFMM1BhLUJVeThpVlRIblJtZEROdmptdHZBeG16a1hKbGdRSkdtYTFGOU1BMzh4TEFHUHZyeUt6cnI5cG5Hc1NSTGVMNW9GNUpIc2VLREg2T09BdmZJS0ZMTFVyS1NIYWpZSU8?oc=5",
-      "source": "Disney Food Blog",
-      "published": "2026-12-05T12:25:19-05:00"
+      "title": "US Democrats push for Iran war funding limits as shutdown deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWtCb3BUb0hoV3JaZWZJTDNGRU5vV3M4eXRGcXQxZ0NKeW9NYXlNYk1SaU1NQ2pkUkdVYTRPRGxPN2hQdWJaXzZHcDFIcEF5RXktT052MFRkLXpfX1UzYXUwRW1DVHBxMWxHeHZvRWZZaEtsQTd3TzYyVlROSGpwOHJ6RURSbjFqd2Q5bzc4YUF3dw?oc=5",
+      "source": "Antigua News",
+      "published": "2026-12-06T04:51:18-05:00"
     },
     {
-      "title": "Senators Push to Block Funding for Trump’s Iran War Amid Near‑Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BVnBSMnNYenBhbDRoTzNsS0lZTEg0c1BjWEpGV3RpelQtLWVBUE1NWFVlLUZiOGJNR2piZElWYXNyWkU1c1VETGZTMVBOREF3SXFwdkg2cUJ3T3NIakJDbDdn?oc=5",
-      "source": "Forth.News",
-      "published": "2026-12-05T11:28:20-05:00"
+      "title": "US lawmakers weigh limits on Iran war funding amid government shutdown risk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXlxYVRrREZTMWxvTFR1VXlmT2VNS2hZNzdqRHQzV181NFY2TExaeFg0LTdfeGFYclROYzFZSVpqTEt0LUNjcThoVEVKeEppSmszUE9aQlVHdUpzSi01R1ViT0xtVTBTWDl4aGx0cmhOYjdjUGd5LVdINThDTjljOTdlWE9kamxPOEdFQUlaVHU4d2xxR3VKR2pKRmJiNDhxdGdhUExWNUY4YzJGV3FDY0xsbw?oc=5",
+      "source": "VOV World",
+      "published": "2026-12-06T03:15:00-05:00"
     },
     {
-      "title": "Start on Plan B! Christmas travel at risk with Congress on 6-day deadline to avoid government shutdown & TSA closure",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUhfNjNFQzVzanAwLUhkMTVMVGRfZENMV1ppd3cxU0ttVHhPelkzM0t0ZFBWdWFiVnBUUEpwV1lrNkM4WHFLR0VCTG1IRVctaU82dWJPRTdpRjNnTXNGRFBfaXB2YUNSRm5xLXFuQnRlTXN1aVhsRGN1OEtadzZmeWhGS0dQYU1wSGJWYVloUDdtdGhwb015LQ?oc=5",
-      "source": "The Sun",
-      "published": "2026-12-05T11:01:17-05:00"
+      "title": "US lawmakers hopeful about avoiding government shutdown before Dec 11 deadline",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LVFRnSE9mWk51NGs4SEE2amJscEo5YnRnOGFRMVlUc19lU2FPQVRqTkdMUEZPa2pySEtSZDJ4cUtiUmVWTVlrVTBFNlJ5YVNENUhKeWxfWDdPYVdsa3VLWEFJTW0?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-06T01:13:00-05:00"
     },
     {
-      "title": "US Democrats seek curbs on Trump's Iran war funding as shutdown deadline gives them fresh leverage",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbS1jcWc3UUFJWDFvb2U4c09QLXh5MTFuaFdTZ0VmOEFVT3FYejhYNUtiQU9lN09mZTE3ZGp4aUQtV0tNUkh4am9wdzVVM19hbzJXNk55QjRMb3dIOW8tZlZBUDFMZjRmdklBWGYwZl9zOU9Rck1sQ3JzZ25vcFFlU1otNEd0Wnh5cG1fZ05lU3RnUkw1MkItdERzcVBMOTlNOUxLRU4yX0plRm1SdzFxSzlTVklMZnpiU3dCeWotWVlzZjRWWXdVUGdyWFVTZlVlVGQwcnlJcHU5dEExeGNaTnFDbjFTYk1EeFk5dG1R0gHzAUFVX3lxTE5BZi1pbnlmOTYzWEhjTEVoSG5ObVpnbFlSU0dPLU9OVlZXMU1LRTNVbnFucy1zYVBfMDY2ekpqcEVNOW1pMnlBODZDUTZtMFJPNHVwVWt2aEFRQ0o4NmVkV2lfWUlRT21iZEVZVkdYekxlenZEZmN2VzZKTHVTeGtlQldWaUFoUS1tQkZDdWEtVnZoLVc2X3A4ZWxJWlAyUVVjNmRHcHlyWXBVcjdTdk9HN0I1eFRZel8wSVVzNEJQbi0zeTNtVTh2TEMtemRTcFA2QzJocGtCOERvVFFvOHVPd1RtbFpWT1kzeGQ4VWV2OTlRaw?oc=5",
-      "source": "Firstpost",
-      "published": "2026-12-05T10:50:38-05:00"
+      "title": "🇺🇸🇮🇷 What does a government shutdown have to do with the price of oil? Washington's money runs out December 11, and the Iran war is tangled up in the funding fight Every big Wall Street bank is telling you next year looks great. David Woo, a former Wall S",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pX25VcjJCOEFwQmM3TTl5U0Q1SzN3N3hyUnFmdXViNHJxNGNxejhNRGpZbWV0ZWxvcTFFS3J0aGEwbm9IN3R2ek1WcjZNOHdwcDdiQlJETGRvb1NnVXN1XzRDRmYyUlR2bVMzag?oc=5",
+      "source": "X",
+      "published": "2026-12-05T18:30:52-05:00"
     }
   ],
   "fiscal": {
