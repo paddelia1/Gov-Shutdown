@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-07T06:22:10-05:00",
+  "generatedAt": "2026-12-07T12:22:00-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-04T06:22:10-05:00",
+  "windowEnd": "2027-01-04T12:22:00-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2217,
-    "median": 0.22,
-    "mean": 0.22,
-    "spread": 0.05,
+    "probability": 0.2269,
+    "median": 0.23,
+    "mean": 0.225,
+    "spread": 0.045,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.22,
+      "probability": 0.23,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1465759.0,
+      "volume": 1489510.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -40,15 +40,15 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.245,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 121488.0,
+      "volume": 123486.0,
       "volumeUnit": "USD",
-      "weight": 0.9419
+      "weight": 0.9433
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.195,
+      "probability": 0.2,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Will There Be a Partial US Government Shutdown This Saturday?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUJUMDRIX21IVFM0MDdaa3RucjlKRnc4c0dTYzYwY2E0S0FHa2RPU3d2S2k5Si05SFRaaGVGM0p4WndIOUZGWW1hTmNqLWhsOWtuclJfaDNaVmt0NkhoSW9Bd2EzVWJlaFJwd3ZWVk1uUFhKSmRUSEZEbjZTWHZ4c2FxbWJoUDB5ZjFZd2YxaGZKNVdoM0VxNy1OQXc5OUVYeTJoYzZqNWVIc2My?oc=5",
-      "source": "Deadspin",
-      "published": "2026-12-07T05:15:00-05:00"
+      "title": "Explained | Why the US government could shut down?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVFmVVd0ZUg2Umk1YURFaWhWb0c2NE9CbWZlYVpaTXdhdlZiNWtfWXFjb3pscnhOLXBacFg0TWxONzhhV0ZMWG9QRWw1aVI5WlR4QTBMUFlNNVg2aWwwbG1RSnpRb1kxallULTRWSlNDSzViWERWV2hOaUEzcGtiOWdGUUl2cUg3Y1hWNVpfajdDa2Q0MHNtOQ?oc=5",
+      "source": "Deccan Herald",
+      "published": "2026-12-07T12:17:34-05:00"
+    },
+    {
+      "title": "Another government shutdown looms on Dec. 11",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOThCVURNWUpDZXU4N3dGX0FjVmJBRHZ3bm1ScjF1VXJrbGRxeV9mVVVFWlZnbW50b2VZRktYbTVRWGUxZUpmUmRqTVk5WXo5LVYwdVo3NXNtcDhHX0lXOTEzTzhIX0VSZC1RNGlrM3lCQy0wcVJfRjFsUGpXOUxMTzluczBEZ1c4ajIxSm9LTU9kQzEzVVJXRlFzTkxhYVZMa2c?oc=5",
+      "source": "Berkshire Eagle",
+      "published": "2026-12-07T12:15:36-05:00"
+    },
+    {
+      "title": "Why a government shutdown could worsen Newark, Philly flight delays",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN2h4STl2Yks1RU43T2F0R3p6TXI2OVNZdklhOG1oWVlGR2VPTTc2QWUycktuUnpwZEhWRDBnSXlKWHpTTWdadWJoVXNqLWYyaVV3MjZiaUJQZkVCd1pmMEJEZ3FWWkRjcUZVbjVvY2Rhc19hbER1XzNtdHBJSTBJV1c4bHJ0Z25hQ2FVX2R3dXZEUnVWSW1kRlpGZ2wyak16aWluSWdlNnhlNFB1d1hCcTIxRkd3WFg5c3NCV2haLWxMZUhlSUZpd1BpUl94NElQSTc4UVpkM3RQSWtFbU5Ca0VMNXc1S2pEUkRWYmhCdw?oc=5",
+      "source": "Delawareonline.com",
+      "published": "2026-12-07T12:07:00-05:00"
+    },
+    {
+      "title": "Congress is running out of time for a deal to avoid a government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0tSUFNOZWlBNHZkd3ZsbEpUTHVWa0F4OVROdmF6Um1QN1NyX2lMNld2NDMtRFNSX3FUbWg2eXJyNndJZUV5dzNNLXUxUjNDYnI2ODFlRHFFTmtHczc2b2VJWHI1V3hPUlpnZU5mdWRSV0pHaFl1MUNMa05DX2RqNTBzbjhURWlXQkhER3RBaEx5TVZKa2FRVEZ6VWZKR3FJcE5KSllpUjRjd1lOV0E5Y2FFRktNSXFGTm5rcnFaS3l2WTNoeElDM24wMXJtbG9m?oc=5",
+      "source": "The Detroit News",
+      "published": "2026-12-07T11:53:00-05:00"
     },
     {
       "title": "Lawmakers race to reach deal on Iran, avoid painful holiday shutdown",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa21QRGNaMF9jR2V5elFhY3BQR1lyekh3YVl5eEpBWWs5Q3NLaWJJU0kxZVkwaWdBR0VmM0hFQW44cGIxSFlObTZSWGdsU2lVLThTUXFwUUlmbkh2clo0am84a1JNWDFPZFEwaVdxZHdLRnlsNmtOcExBTFVpVU9JbEVsNzFyYTFwX0ZTeC1veElCeEJ1OUZTT051RkwtSFVXSVJzbk54OGdVZGZm?oc=5",
       "source": "USA Today",
-      "published": "2026-12-07T05:08:00-05:00"
-    },
-    {
-      "title": "Government Shutdown Could 'Absolutely' Happen Before Christmas: Analyst",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlJhWWpKTXB1aXo3LVZOTHJOYnN5ZnpGeHNhZ0xyRDFwNFBRQnFSN2JRVWhDUW5mQmItQjRCRXNPcllDTXhtYjluejNHaXphZm5ZRms0TE8wSTdGSXZpbTZRUWFjNnpoeGNBZ3NMTHhHd0dUb0paSlV4dUZON0pUd011NUJ6Tk1scW42LUVLeERaZi1rWkFyVWlkeG5IbjRiMXBSZlQ4c2huNjdFaXc?oc=5",
-      "source": "NTD News",
-      "published": "2026-12-06T22:54:34-05:00"
-    },
-    {
-      "title": "Dems Seek Ukraine Aid in Shutdown Talks",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzhLTDBFNjFnQzZ0RDJtS282b3lub0VsUkJuWlNOLUhxeEE4UmhFNkFjbE5laFFUbDB4ZWJHTHA3eU15emI4dFExSW1ZMkg5MzRtNUZDWElQT0tGUUJ6TEhLeklpa1hDY19yQmgxWUNIX1lqd0FWbVhDVGIzeUREYmJHNExfdC1qUWU1R0pfOA?oc=5",
-      "source": "Newsmax",
-      "published": "2026-12-06T22:31:27-05:00"
-    },
-    {
-      "title": "GOP lawmaker warns of potential government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2YzI4T29wdmRYWXk3eDNMemhDdnJPV1dGYXBScFFHUG1tWWpIQWtfMGZmUjM1U3VEVElfQUVuYkMtbldkcS1aZ3dpMHNBRkE0VmtQeWtn?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-06T22:01:13-05:00"
+      "published": "2026-12-07T11:37:00-05:00"
     }
   ],
   "fiscal": {
