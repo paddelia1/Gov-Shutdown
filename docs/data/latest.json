@@ -1,24 +1,24 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-06T18:21:16-05:00",
+  "generatedAt": "2026-12-07T06:22:10-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-03T18:21:16-05:00",
+  "windowEnd": "2027-01-04T06:22:10-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
   },
   "kpi": {
-    "label": "Possible",
-    "color": "yellow",
+    "label": "Unlikely",
+    "color": "green",
     "possibleFrom": 0.25,
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2504,
-    "median": 0.255,
-    "mean": 0.2533,
-    "spread": 0.045,
+    "probability": 0.2217,
+    "median": 0.22,
+    "mean": 0.22,
+    "spread": 0.05,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.23,
+      "probability": 0.22,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1439818.0,
+      "volume": 1465759.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.255,
+      "probability": 0.245,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 119504.0,
+      "volume": 121488.0,
       "volumeUnit": "USD",
-      "weight": 0.9406
+      "weight": 0.9419
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.275,
+      "probability": 0.195,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Government Shutdown Military Pay: Do Service Members Get Paid During a Lapse in Appropriations, and When Does Back Pay Arrive",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS256aFlGSDQ1U09qUzJUWWZWMEIzcUdIcXVtZzYyUVBwakRBdW0ybTFVVTNLWkgyZDVab2Jic3cycXpUMmFrNDJKX3U2WXRBazNhVnJJazFTM254X0t2ZXlraE9IR1F0RFgzM01zZDhabVoyQVBHeVprVnNkMVhVTS1VV1lfT1BaMzNUS3ZXNGM4TEhhTFNJTU9kaEg4WjhVbE9IQ25aWQ?oc=5",
-      "source": "Hassan KOHEN",
-      "published": "2026-12-06T17:40:42-05:00"
+      "title": "Will There Be a Partial US Government Shutdown This Saturday?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUJUMDRIX21IVFM0MDdaa3RucjlKRnc4c0dTYzYwY2E0S0FHa2RPU3d2S2k5Si05SFRaaGVGM0p4WndIOUZGWW1hTmNqLWhsOWtuclJfaDNaVmt0NkhoSW9Bd2EzVWJlaFJwd3ZWVk1uUFhKSmRUSEZEbjZTWHZ4c2FxbWJoUDB5ZjFZd2YxaGZKNVdoM0VxNy1OQXc5OUVYeTJoYzZqNWVIc2My?oc=5",
+      "source": "Deadspin",
+      "published": "2026-12-07T05:15:00-05:00"
     },
     {
-      "title": "Biggs Urges GOP to Pass Long-Term Budget",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHlNeHIzWU5EcEMtczAwbEc4QUIyY1BqMXY1Q21JRnV6ZGRsNG5OdmdURmtEVF8tenpON2p1SmxMSU1EZGxrWXNaWVZLU051ODctS1pfUEV2U2RxaWdjczNXeFo2QU1XX09pVUg4MHJXREx3bnNONVFhdnlmQmxCd1psOU8?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-06T17:15:00-05:00"
+      "title": "Lawmakers race to reach deal on Iran, avoid painful holiday shutdown",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa21QRGNaMF9jR2V5elFhY3BQR1lyekh3YVl5eEpBWWs5Q3NLaWJJU0kxZVkwaWdBR0VmM0hFQW44cGIxSFlObTZSWGdsU2lVLThTUXFwUUlmbkh2clo0am84a1JNWDFPZFEwaVdxZHdLRnlsNmtOcExBTFVpVU9JbEVsNzFyYTFwX0ZTeC1veElCeEJ1OUZTT051RkwtSFVXSVJzbk54OGdVZGZm?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-07T05:08:00-05:00"
     },
     {
-      "title": "Abdul El-Sayed Says Trump Would Be Responsible for Government Shutdown Over Iran War Funding — “It Would Be His Shutdown”",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOTZ4SUFDQ3FCLVo5WFhUUG9nVWs5UUU2MWctaUw3VlhqbVVBSWY4RHFwdVlBNFdDYnFOWm1MemVJSE8xMDhlRDZueHpfMWRPbzA1a0RSbkN4cHpYZUhqTXJZV3AxNWJXUGNzSjZrYUh2Z3NYY0Y3V3RHUk9wTXdzR1N2WFVRTGpRc0gzYVVrLXo4bVU2X1c4LVJXNGpRMmJWaUhTM29tYkNVZndWX2VySkU5TkU1UFQ5cHRCWHpzVUQ0MnNEbjdIUW5SVDNKZ0czVThIVzR6RmQ0OFhUWXdtMXFXcjBONC1uZVBUV2gyZDdMXzc1ZVlRaTR0aFRaUUJfa3pHOXZZYXdTb1dw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-06T17:06:41-05:00"
+      "title": "Government Shutdown Could 'Absolutely' Happen Before Christmas: Analyst",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlJhWWpKTXB1aXo3LVZOTHJOYnN5ZnpGeHNhZ0xyRDFwNFBRQnFSN2JRVWhDUW5mQmItQjRCRXNPcllDTXhtYjluejNHaXphZm5ZRms0TE8wSTdGSXZpbTZRUWFjNnpoeGNBZ3NMTHhHd0dUb0paSlV4dUZON0pUd011NUJ6Tk1scW42LUVLeERaZi1rWkFyVWlkeG5IbjRiMXBSZlQ4c2huNjdFaXc?oc=5",
+      "source": "NTD News",
+      "published": "2026-12-06T22:54:34-05:00"
     },
     {
-      "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkV3Y0Jsa3hTUGRNNHI0QXdqSnFCZWc2MU00YTNHZE5sZF9UX2wxUkE1TTBuZ3VmdjNoRmhaOFY5a3NGc1BwUWVrTzU4NUR4c1JQX0R3cFdydHlLcVU2YlU2S1NSc2ZpSVlrQjUteWhQZ0ZSVjE0S0xfVk9teXo5cEUzSmJxNTVyb2RzTjV4U2x5WDhiaW1MQlpCTnVwMXV5N2VjWUNjLTFmeDg?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-06T17:00:00-05:00"
+      "title": "Dems Seek Ukraine Aid in Shutdown Talks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzhLTDBFNjFnQzZ0RDJtS282b3lub0VsUkJuWlNOLUhxeEE4UmhFNkFjbE5laFFUbDB4ZWJHTHA3eU15emI4dFExSW1ZMkg5MzRtNUZDWElQT0tGUUJ6TEhLeklpa1hDY19yQmgxWUNIX1lqd0FWbVhDVGIzeUREYmJHNExfdC1qUWU1R0pfOA?oc=5",
+      "source": "Newsmax",
+      "published": "2026-12-06T22:31:27-05:00"
     },
     {
-      "title": "US Government Shutdown Looms as December 11 Deadline Nears",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlVCYU8wWk1oU04xeTBkQk9aUXY4S0xJUWdKV0FlaG1QX3FsMVFONVV3UU9jNlV2MV9UckxWd2tqQjU3TE8wYWMtY1VzcnNxTU11SGc1U3R6RzJkUVJLd0liOEc0X2Q2dFZsa0VRUHVLN243WkswTmxpVXAtbkZaRFlkOThEUGFLeGx6c0NETUd2QlF5?oc=5",
-      "source": "JournalArta",
-      "published": "2026-12-06T16:32:17-05:00"
+      "title": "GOP lawmaker warns of potential government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2YzI4T29wdmRYWXk3eDNMemhDdnJPV1dGYXBScFFHUG1tWWpIQWtfMGZmUjM1U3VEVElfQUVuYkMtbldkcS1aZ3dpMHNBRkE0VmtQeWtn?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-06T22:01:13-05:00"
     }
   ],
   "fiscal": {
