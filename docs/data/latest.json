@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-07T18:21:20-05:00",
+  "generatedAt": "2026-12-08T06:21:30-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-04T18:21:20-05:00",
+  "windowEnd": "2027-01-05T06:21:30-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.272,
-    "median": 0.26,
-    "mean": 0.27,
-    "spread": 0.09,
+    "probability": 0.2748,
+    "median": 0.275,
+    "mean": 0.2717,
+    "spread": 0.15,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.26,
+      "probability": 0.275,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 1629957.0,
+      "volume": 1776347.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.32,
+      "probability": 0.345,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 129378.0,
+      "volume": 134167.0,
       "volumeUnit": "USD",
-      "weight": 0.947
+      "weight": 0.9499
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.23,
+      "probability": 0.195,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Congress has until Friday night to avoid a government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOS202VjFweE41OWRXbG10cFAwZldjQy1aWGNvOG81QWJ5Wng4N2VoQVJWc3dDbnYwTmRhV2RNLVV5YlRDMnIzNU9WMTlHOE1PVGFiYzB4NDB1OE1pUHE2cnhDTHltdU9UNXQ4RW02RHU3NVRiS29oanpIWGp3c2FjQ041cl9mQi1ZUTJwLUtnZzExMGd6LXE1WE9EX01iaEVaSDlFUkZIWG9FdkpUTVpNUGVfNEdrVlJLblF1VXV1eWpUSXBEd29Tb2FvbVhiUGRRaHEtaEdvcy15dFlVWjhaYmVfSHk4MVhYSDI4R29sOVZPZmI0?oc=5",
-      "source": "WUSA9",
-      "published": "2026-12-07T18:02:00-05:00"
+      "title": "Government Shutdown: What's at Stake for American Farmers This Friday?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0ZwcExjQzN2WEFUWEx6ZnJzbkU0blo2bC16S2xqVmM3TXhOTll0VFV3RW1DTWNtc0lyd2JZdkFCaHgzaEJpbTBGYWk5bERUbnZkbnREdkQxTGp5azFCdV9ZdFVvY0FhRFlic0RhZ1I2ZktsQ1k4ZURWcEFmd2NZWERTUGZoZUJiZHJES1ltOGotXzRZZzhXMWtRcDl2S0g3cml0bUln?oc=5",
+      "source": "AgroLatam",
+      "published": "2026-12-08T06:05:49-05:00"
     },
     {
-      "title": "Government shutdown odds at 27.3% as funding deadline approaches",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlBsTmQ4SWN6dEh3UUhuSUowLWVsODkzTU9wZjZzd3RGbUZ2VVpyVXhSaTN5alk5RGxEN1ozOEQzX1ZsVUxPUFpxTEkzM1dxNm5LMGlqVDJwVnN5YVQtazBjakxwazVaM3dwTGdMdnZ5VXg4VjNyMno3elBPcHFLQ2FmRjV1T284Snl1V3RiZlQzckU?oc=5",
-      "source": "Kalshi News",
-      "published": "2026-12-07T17:53:45-05:00"
+      "title": "Arnold Air Force Base engineers brace for possible federal shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUhZUUNjRmFTNEdUcExTbk1wbHBsaGNTN3N0THRyTDVRcjhZbUdwRFhrSF9UVUktQTAyYTk1cmRGTGhjOThmSFlPb3o3TDBTMXNEN0JoeWk4RDdPWFVtNVZoc1JXZEcwb19GdV9IRjJXbkJiNFNEczMtRDZhM1pua0JPZ0JoeFBiMUFZZ0lPTUdZS1MxLW1sSHdkdlFPUzdrSDk1bktjbVJyY3QzQXdVM0Q1d0JycjdCLXpB?oc=5",
+      "source": "The Tennessean",
+      "published": "2026-12-08T06:04:00-05:00"
     },
     {
-      "title": "Where does Congress stand on avoiding a government shutdown? What to know",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHRZSHVnZmlIREtUOGZMYUVNbnZVeUw4c2V6S3NDTVNnZ0Frb3ZNZkVfOWVpa0J2QnFSc0gzdXJ3ZGRhbVNLOXQ5Ui0zSnN1WVBtcmZUd3pWMUp6c3EtLVBaNkJRTXZZUm9zOS1qczkxOHBoQ1E0eFZPQUl2Uzl0QnBiUmRoS2g3VGtEM3ZkSWwxb2RlZ2hUUHlIT1R4QTFpZGRJdWpWZXljZVdKT3BnaHRtekhDQVp0UnhpekdhYUhsUQ?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-07T17:45:00-05:00"
+      "title": "Trump threatens troop, Ukraine cuts if US government shuts",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEdwVkRXNF9DVV9sRk9CTmx4UXFHVHRzemdraXFiSUttazFiUTBQbWRTX3p5Q1Vwei1DUGxHeFlKUkYtT1U2d2dnLWVmaWdWSjdhUTBKTnVDRFFfeW1lZS1DMThZRnNzcUdxM0xRMTFaX0ppX08xUUlPTXI1SFViMHN0dXJGdlBWbVYxTlJ4X2NPRzZyU1p3QlFzMlk?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-08T06:03:45-05:00"
     },
     {
-      "title": "El-Sayed on Trump, Iran war funding: ‘It would be his shutdown’ in a government fight",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0dzcENCVzNVQlF4MVA4T0xFVGluRTdudWRTTF9OOUV5X0lPSGZ3SlRYWDRKc3FtX1VaZm1Ud0RRZ2xfLURQazNydnBpT1dCVW9KNU5GazFXcFV4cGpkaFlTUFg2bXBGcG56VnFYNXZhejJVakNRRlMzZHBTeUJtTWpkM1E0eUxjczAwX3BPQUFuaVkzLXdHbTdkeUlrVlhBS3Uyc2ZZNTJsdnFNSjhrQjFLMWhCV2sycHJwOU51NHBTWVU?oc=5",
-      "source": "MLive.com",
-      "published": "2026-12-07T17:43:00-05:00"
+      "title": "The catastrophic impact a US government shutdown could have on Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEgxLTZkZzZleXYtV1FyLUV5X1RfeG5pV0VMaEpPY1k4RVN6V3hnSXMyNHlmVkF0dFJwRGNibkY4MHFIQjhRa1E3YnZLYTNWMmJNdFozV0lQd1RsQUM5V3U3OTYwSlBDampwZEs3Y1g0NWJ1NWh0aUtvYlhTdEEtelRGai12eVRxRi1WZW9Kd3BpV042V2FIT1paOHRSWFU?oc=5",
+      "source": "The Independent",
+      "published": "2026-12-08T05:55:00-05:00"
     },
     {
-      "title": "Here we go again. Another potential government shutdown looms.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2JIOTNQRXhqcnZ1YndQMlYzLWhFR3lFWURUcGdQdkFFNEI3Z29SelM3UXRjY0FEQnVWV21xeVU0Z1BNMDdFN01mQWdQTmNJNFVaLXJZWnJKcXFZSkZtbDZINVRveWt3ZnVkNHlJV1dteUF6ZG41RFgxdXFiYlpEdjRUenZaSDZQeEJSeEZCZzVlSXowZ1hoV01aLS1QVC1JTUo3V2MzSjlVcVhwaXZac3ltNzFCM0NXQlBXWlJRQmY3YzlBV1IyMWptbnRiOTRkVnM4RjV2RzM1OTRkbEQ4?oc=5",
-      "source": "WTHR",
-      "published": "2026-12-07T17:41:00-05:00"
+      "title": "Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlhfRFJQTEUtNGJ3RVRRSmdYWHdZMEpwdlBSVXQxSDRGanBmcW82cGpnT1l2d1R6U3F1dWhRXzd0YVhUdk9ZRVFfOXlJMnQxZEpmZVhmdVVFV0RZQVhIMV9qSjJWanNYNWlMdTlOdEt6OEpPbENHWHN1cW5RZXNWNjdlbnhNOG5iQVowUGktWQ?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-08T05:53:49-05:00"
     }
   ],
   "fiscal": {
