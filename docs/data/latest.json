@@ -1,24 +1,24 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-09T06:25:39-05:00",
+  "generatedAt": "2026-12-09T12:23:25-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-06T06:25:39-05:00",
+  "windowEnd": "2027-01-06T12:23:25-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
   },
   "kpi": {
-    "label": "Unlikely",
-    "color": "green",
+    "label": "Possible",
+    "color": "yellow",
     "possibleFrom": 0.25,
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.2326,
-    "median": 0.23,
-    "mean": 0.2333,
-    "spread": 0.01,
+    "probability": 0.3172,
+    "median": 0.31,
+    "mean": 0.3167,
+    "spread": 0.02,
     "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.23,
+      "probability": 0.31,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 2228733.0,
+      "volume": 2320070.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.23,
+      "probability": 0.33,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 161159.0,
+      "volume": 170602.0,
       "volumeUnit": "USD",
-      "weight": 0.9647
+      "weight": 0.9693
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.24,
+      "probability": 0.31,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -57,34 +57,34 @@
   ],
   "headlines": [
     {
-      "title": "Airport travel, wages and benefits: how another government shutdown would impact Americans just before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVUpkdWhNNmx2Y0RIcUk0ZmE0YWFJc2l3TmZ3QWdZbW4wZnFOeDY4ZHhldG40OXVPOF9xSGkzbnI1NHE0UUREd0pFbUtOazk1TW1TYzJRVWRQbGp1c0NfTnVKNmhBcTdsTWlPY3Zwd0RwUzNSZ2l4T1Bmc0xIZ040MmJ2Vk5VbjNfZlU3X0l4WHQwVWFNR1diaU1IRHNJVU5nZGF2bFE5N2hCcndCb3hQOGRqRWh4eVlKMjFIYzJlZFFJOTdkZmhlcTZZWjJEOEpMcXVnaEQyWUNuSW85Mm1PLTRXaVYxZk1XU0lFVEpn0gGCAkFVX3lxTE5IdGdLMlBBS0dQeW1uMW5VUkx3dXFrUjQtOE5aMWJhamNxX2xtV3gzWng4a2pocnNnWDBUcDUtNHlDU2NvZW44cndTMXFYNnlGYmFxSjBGOVhLcFBEOWVrVEpRV1hDbm5MdDVTWGc4VEEyLTRnN0dDV0FGdnF3aEU5Q3lNMHA3TWdHVnM5bmVjYUtNUGdFNmxOUl9jWnIxd29pNkV1bVFoVXlpOUxSWjFPd2ItZVZqaDY1aW1kRlNybXBSMElYeldmbkx5WUQzX3ZoN0JQaDVWTTkyTDNzSVRlTWhuWHoxZmpVcWxCd1hweVFFdTliSkZobjBiZ1R3UjRCUQ?oc=5",
-      "source": "EL PAÍS English",
-      "published": "2026-12-09T06:15:02-05:00"
+      "title": "Experts warn a government shutdown could jeopardize national security",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV0JHek5pQk1zYkhsa3I4UkNEQkYxNWlEV0NXVFhRdkF3REtEX2hfOW1CaTZDTm81a0IxdWtyR0J5OVJJcTFscm5MczltOVY2eEJuMUdiN2tMN256ZGt6NW1oUFNKYW5mOS1ITXA1MGZMWXNZRGRoU3RkOW42dlNlTWNIbHBPTFFLTmdfV3FMR3NSZ0tYbWc4UlNXZmdURmtRN205WGdiLU5mRlN3MEpzSGhnN1dQaTVzYXE2QVdGSXZSUkVkVDZGcURRVFBqaTJUVWVpZXNwRmRwcHF3eTNCMkl2UzBldw?oc=5",
+      "source": "KSDK",
+      "published": "2026-12-09T12:21:58-05:00"
     },
     {
-      "title": "Senate digs in against House plan to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1VkX2RwTVNIMm1jdFFwbHFiaXNKVFc5N1A1MHhGejl3QVZBU2pVZ09Yc25IcWk0WU1PTTFIRUZzR2luZTdOS19kc2RYU1ZOODY0Y0lQWkIweTI1WHNvR3RvcHZLSnk0Q0hlVk5KcmJVS0tCN2draHJrQTBES1otS25fMm43YVZ3STFURQ?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-09T06:00:00-05:00"
+      "title": "Here are the details about a potential government shutdown as a funding deadline approaches",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTG1Pd0hIaHo3ZkVYbUhWN3dDa2JxMGpfVENYTjdweFNEeEduc2VwU2p1MkQ4QkZoLXhET3JBeHJHbVVoRml6d1UwNENaendzQjlFbDR1elYyVHgzV3VMa2o2Mm9oVDBZcm9YT1JyM2RBRl9xMDBBUmZNbVU4ak1WQVRSMTItRUgyQi1MYnlfQms3OGE0LTkxdXBkcnV3VGNnM1NTenZ6WXRMQWxvXzNMTkJ1TWplblk2TmFSamZFZUYxVmtkekNzd2c2RTFZbmlRREw4T0xFTzBzRDItUE1JUGR6UVdmempWVjlEQUd4bmE3VUFTbWpueXBLTnJRaU5ROGhr?oc=5",
+      "source": "WQAD",
+      "published": "2026-12-09T12:14:50-05:00"
     },
     {
-      "title": "Senate zeroes in on deal to prevent shutdown, limit Iran war",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMTJtM211NkxHSXByNkk5X3NNQ0tTYUU4UzUxay0tQmhCX0IxLTFUdWdBV0VXZWJrN3J5SnpSbXhnTWtHMy1vQXF6RjUyTmVTX09mdHBBYUJ0YVJBTzZremNTQUhwaFdMbUVDM2NzQl9lamNmdG1JUEluOERkcGN0OGF4eUtkalnSAYwBQVVfeXFMTW5FaTlRajNMS3VON1VyQlR6OWJUYS1SS2ZMNlltejB5aGNUa29oamo2MjQydF9pNW9uTkpDOTlyRHRocElmQ3B0MnBJQTlXNmVzUEkzVnZacjJ6ZzdiWnNWNkdxRFYyYUlOblVPLXZxZkxmcnNRSDNyOTNGOFZMTzVwYXNaSmd6T2F6alo?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-09T06:00:00-05:00"
+      "title": "US House tees up vote to avert shutdown, but Senate pursues a different approach",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-09T12:09:41-05:00"
     },
     {
-      "title": "US lawmakers race to avoid government shutdown before Christmas break",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ05ZczItQU9XWnYtUDk5TFR5c1V0THVuLS1QZDgwUE41UG9Qd3haZk9QdGdKbzBZSThpSXhZLW1PMVQzbk1SLXBXSFJrMUJJcnh0Njd5OUZMY3hfdzhIb1k1VnZGVXl6ZlVLR0xvTEJlT040VDhFWlN3MGxwa19zZ0xBUFZFcndlendUOUUtOHBkbHZGZ1duSUFUUVZyLUVBVVRORDRzeEJaMWIyRnRlQ1VxZ1ZLcktpQUdfV3BiOWxkQkJRZG82U21zX0NCVTFoVGJYR2ZTaXh5LWF6T2xxRUxCYmJ1T3B1c1pR?oc=5",
-      "source": "WCNC",
-      "published": "2026-12-09T05:51:00-05:00"
+      "title": "Lawmakers work to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUg0SFJXbVUzWjhiQWhtYU5wOVozSXltYmZybDVFQkRYbzRwZmJkSlE2b3RLOHUtQ2RGV3NyZFFVcFNubUYwcmhKYnhUam9jVVVsU1JHcS1JWVdCUGZBblNXdUFfMDdkc0lzSzNvWWZlY3FQU1dSNTBNMjlNQVZ2cXp5YXZiaEJscFREREpvdWFYMnBIV3JydDBDcHMyZ25lOVRiRG95NDZrM3dJekhSYlNOVWRMXy04Ry01X0VnNWxWQQ?oc=5",
+      "source": "KSDK",
+      "published": "2026-12-09T12:06:27-05:00"
     },
     {
-      "title": "Republicans pursue different paths to avoid a government shutdown: Here's the latest",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSDg3cHN4TmxMNkZFUURRZVo1eVlyQ2hrYU5qdkRzUXZuVzg0cm9SMWstMEg4dnQ3RlVhYjFRdUNBek9qZWF0Tk85YTR6X3V4UnFpaURQX2FvYVZWc1luN0dDTTNVMjVKc2M4S2p6R0lCWW9PeGlKOHdyNXR0U0dFOERiYzlIN1NQaGJSZkdoQ0RGZFJta3ZLUjZ0Sy1UMmZ5QlVzYzZPTXZYMVA0QVVVNi1POUdfOVZXMllqVy1kUllXMU85Z2VCdXBnVGhNUUNYbUZtS2o0M3RXYUhNWUdYYWlxTml6cUR2QzV1Z2U2YTBRVHotZ1JWRzBIdlRBOWswdVIwWk9FWE5ocndkZ1E?oc=5",
-      "source": "WKYC",
-      "published": "2026-12-09T05:48:00-05:00"
+      "title": "The Grinch Goes to Washington? How a Government Shutdown Could Ruin Your Holidays.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd3RBelk2S3d4RHp5aDhXQW5pbDFjbk9NeWJ1SmdrSTB1bVh3ZS1YZ1BQTXV3VWtZcUJBM3o5azRLbk1zNHh0OXJCZG5DQkVzemVGeEtaenJWNXY2LUQtVElJRDFxdTE5RUF5TE85Y1FJdkRNTWJiUTY3eGxBekpkSmlkSnNDQ0c1Mno1Q0VZVGVVSEljTHc?oc=5",
+      "source": "Barron's",
+      "published": "2026-12-09T11:43:00-05:00"
     }
   ],
   "fiscal": {
