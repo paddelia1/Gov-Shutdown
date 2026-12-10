@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-10T06:25:48-05:00",
+  "generatedAt": "2026-12-10T12:25:38-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-07T06:25:48-05:00",
+  "windowEnd": "2027-01-07T12:25:38-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.1569,
-    "median": 0.1625,
-    "mean": 0.16,
-    "spread": 0.045,
+    "probability": 0.0848,
+    "median": 0.105,
+    "mean": 0.09,
+    "spread": 0.07,
     "sourceCount": 4,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.145,
+      "probability": 0.1,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 3028208.0,
+      "volume": 3445360.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.18,
+      "probability": 0.11,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 196885.0,
+      "volume": 208540.0,
       "volumeUnit": "USD",
-      "weight": 0.9808
+      "weight": 0.9854
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.135,
+      "probability": 0.04,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -58,43 +58,43 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.18,
+      "probability": 0.11,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 1223.0,
+      "volume": 1310.0,
       "volumeUnit": "mana",
-      "weight": 0.3285
+      "weight": 0.3317
     }
   ],
   "headlines": [
     {
-      "title": "A divided US Congress lurches toward a weekend government shutdown",
+      "title": "Lawmakers navigate looming government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcUVuN29rVFJWUUJLakZuS0ZnSTVhOHNzeDFvNmw3OFZwRTc2RkdGSkcyWjAzX3hMWjJSd0hhYlY0V013THJpYTF5NkxjNmpNelJKQTVOVUVadjJDNzAxc21CU282MTN0eE1kTEJVTkJpWTkzWVRlRlJMMFBScnh5WXVMT0ZsWWgxUzdmamNxOHlNcXFTazJ0ZFJqUGZGSENUZHF3Q0JGQW1LbWRUdnlrYm03NjluMTlfaUxYUU1jSEV5Z2Q0TzdqTkpBcGNaUQ?oc=5",
+      "source": "13newsnow.com",
+      "published": "2026-12-10T12:14:00-05:00"
+    },
+    {
+      "title": "Will Congress avoid another government shutdown?",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13eHdfNmQ5STFoYXhibmNZdkFzdHk2aDlCUUhTSDdaUHdPTkVXbEM0Nk02WGtrdUpiVXdrRW9aeEhKWW5iV3U1RG9qM0VTbW42cEdueUtaVjd0UTlQemdBa2tsY3ZhQlZnUnZ3WW5hdVBhdTAteUNpZF9hZmkwZw?oc=5",
+      "source": "WBUR",
+      "published": "2026-12-10T12:08:02-05:00"
+    },
+    {
+      "title": "Divided US Congress eyes temporary funding to avert government shutdown",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
       "source": "Reuters",
-      "published": "2026-12-10T06:12:09-05:00"
+      "published": "2026-12-10T12:06:28-05:00"
     },
     {
-      "title": "‘We’ve got so many balls in the air.’ Congress scrambles to avoid a government shutdown that neither side wants.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3cwT1lSelNNdkxUX3RDZXhRVjYwWWlpUGlPYWJ0eGxyUnBMZTlaMXVfYXRlYUtWNHhBZjh2SnNsUlIzWVpqNVU5aElQZm4zcVd6QWVPRmEtY21Ta1owbXZ4T09OUi1lSl83cGlWNkVBSm9uR3VvaDhOWVN4dzhwTA?oc=5",
-      "source": "The Boston Globe",
-      "published": "2026-12-10T05:43:51-05:00"
+      "title": "What are the odds of a government shutdown? Latest Kalshi chances",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUFlkUDRadGFiR2U3WjNsTUd5eF9ZX2xaajdWRG1Pd0hqbkw0ZnFDVFZ3X1M5TE9Hb2Q3aHQyakpLTmtwX0FhWVZZNnlZSUhMXzFRNTZOME9PUzhROHFab0FsVWROcF9vdHNrTzBEMWZCSXhxdEhHTjkwT21GSjB4bTk3c0d4T01wbTBERUpibGtTWEZqdmRpekk1M185MkZaRnRVSVhfUmlXaHRoNGUzWE1ZTWJja2FjTHRNTDBUV1pSblk0WXQ3b1ZnbWJPeEVYYlhTZHNBY05iejFMc2lNRVR2YThqa3pCc3hSZnRB?oc=5",
+      "source": "Delawareonline.com",
+      "published": "2026-12-10T11:58:00-05:00"
     },
     {
-      "title": "Lawmakers scramble to avoid government shutdown before holiday deadline",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbmpoV093eTBRVkRELVdTZTYzZk9jWEdGTmNSV0htNC1ZM3ctb1RMdFFQcE0xczN5QzBVWkRmOTBJXzVPRWJPMkdFR2lkalIyN2dHbExpcWE5TmpMU0JWVVJsbGZodWptNnpjcmZuMVBhYlBFUkc5Z0tFN3drZ2ZKVWM1ZmRvRG1BcU41X1U1RmxReVJySXZfTk9keENqbk01WGU1Mi1VSW1BcmFnOVZSRlN0M0JXQktFNEFFelprY1ZFYXFaR2tYRkxNSTd2YnBqdWxXUXhXS1Q2R1dTSE9nd1RYdzBPOGdfWnZZdmVBUVMtU2dJX0RlaTRyYnRWTnN5?oc=5",
-      "source": "WCNC",
-      "published": "2026-12-10T05:39:00-05:00"
-    },
-    {
-      "title": "Congress faces deadline to pass funding bill and avoid a government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1luRU9nSnM4LW9FakhLbTFvcEhZYzZzRG54OGZUZThKM1hLWlRwcU1uV0FtdnpvVmgzejYtdE16engtSko1bEF2UmMxdldOeXdHeWpWUzRpdDdEQXpUVTNTSElpRHp0VjFDbzhzRUljbHNpcmpXcHJROGdncUZtb2w5MzhNa3hqSEFPZkVPbDE0UnRxZjJwRTAwSnBjVENER1c2MmtrQjFzc21OR0FwZldEdw?oc=5",
-      "source": "Cleveland 19 News",
-      "published": "2026-12-10T04:34:00-05:00"
-    },
-    {
-      "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakFFaUFlcEZUVnNadmt2NXRuQ2FORVczMl9MWE4xb2RJemZYZmFCQ25RMTQzYWFMQm45a3pfRWhmSkUzNTJ6eXIwLXp3a1YyRnhJZks1amp4VVlwc2RkNzFLa2NOSHh4bEtBUVlOeXpqQVIwaS1oc240MkRJdFhLVTVoWjlyVFBfVjZBWUMzbXY5MXhMbVo2TGN5amx3Ykk?oc=5",
-      "source": "Roll Call",
-      "published": "2026-12-10T04:29:32-05:00"
+      "title": "How a government shutdown would impact your money: Social Security, student loans, investments, and more",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWU5Lc2w0QWxQbkFuUHRubGFKNWNjcDc4S1A4aWdlc1cySGV0SFhMNlhLTU1lSEEyNnRTX3VvcF9pemxwZXFvTnFLeFdmQTNCVDhBbm9iS2dNYjA4aDl5dDlZUTl0QjVXR2FnVmt2UHdaTWtiaHMxTEJINDlZOGRUZi1YVTNzYzFpVUthSXpXS0IyZ0VxQ2M4SmRFWFI3dkpyRnNacmZsT0RUV0ZkcjRUYi1XcU9vYnBUeVZtZHdEUmVVTHZ0MEFKYjBLbW91Z1VwWGZRVTZubno2enZVTXo3dWlkWDRFLXdRbUdMU05VMjF2UTh0WXBiYnJpNWFvLXFZTm9XSg?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T11:57:07-05:00"
     }
   ],
   "fiscal": {
