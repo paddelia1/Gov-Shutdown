@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-11T06:25:12-05:00",
+  "generatedAt": "2026-12-11T12:24:15-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-08T06:25:12-05:00",
+  "windowEnd": "2027-01-08T12:24:15-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.08,
-    "median": 0.0846,
-    "mean": 0.0835,
-    "spread": 0.035,
+    "probability": 0.071,
+    "median": 0.075,
+    "mean": 0.073,
+    "spread": 0.0321,
     "sourceCount": 4,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.065,
+      "probability": 0.075,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 4379179.0,
+      "volume": 4758674.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,17 +38,17 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.1,
+      "probability": 0.075,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 240162.0,
+      "volume": 246799.0,
       "volumeUnit": "USD",
-      "weight": 0.9968
+      "weight": 0.999
     },
     {
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.07,
+      "probability": 0.055,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -58,43 +58,43 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.0991,
+      "probability": 0.0871,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 1375.0,
+      "volume": 1396.0,
       "volumeUnit": "mana",
-      "weight": 0.334
+      "weight": 0.3347
     }
   ],
   "headlines": [
     {
-      "title": "US Senate poised to pass spending bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-11T06:12:36-05:00"
+      "title": "Senate votes on bill to prevent government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMkZOam5TbURSQ1FqQWU1TVBQTUxSVFVVOG5HemJBN1lYa3hiQWVxcWZVVkMwWjROdVRGVjZqTWhTMDR1SFRRTG5YQTRMckNmRDEwcnY1OHotSGwyR1FjSExQcjR1dXZlaXJFN0ZRUGduX2hRZm9kcWd4S2E2UU5kQzJKQzFaMExwcXEyM0tDbFI2c3BfOFpvZ3owc0doS0o5Wi1nN2JtNlF0VkN5QWdtancxYVdkelBRR3Z1eHVVYW9EM2RwT016Ui1YOXl4ZFR3MS1zMjlGeTlleW51NVU3cktiMVdQWGc?oc=5",
+      "source": "13WMAZ",
+      "published": "2026-12-11T12:19:00-05:00"
     },
     {
-      "title": "Deadline day: Government shutdown now hours away",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQTl0OTFWUzJwT3ZBX1hvQlpOUjhNRk55NXNUdEFuaURDZGl3UnQxckl4NFctTTNIYU5RVXo3Nm9FcUVBV0pMdnBMSGx5WGJpeXFFN0lvNnVxR1AwV3ljMHhna0s3SzRXNUNIMGdUVlF3QjhhcjJKMWVRUVAzY251czlKaEpiZmhfUk9jU2xVaXBLcmN2dVE2cXZmdFFzOXRzQ2ZSMjhIY0xuSmNsNWxyS1g0LXlBUmZtWm9LZ2lBaklGLUFaQVVyWWZvemh1VFVVTFExVHhCTDlMaXFvbWNwZ3BnOA?oc=5",
-      "source": "WUSA9",
-      "published": "2026-12-11T06:09:00-05:00"
+      "title": "Senators are on the clock as they try to avert a possible government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmJjZXZWUGFBdG1ORFoxWllrNDkzVThjQ1FqMktYODBDNGdSUU1pMEdNbGZVZjJwVEo5RC1NMzN0ODBSSUpGbUs0eGdHMVFhaVhSYk95bFU0MlJrb0t4cDhYYUhZY3F6QmVNTEd2UzU4dzU4UllRZkRRS0lCVWg2SjlYaVZ1a01wLWc2V0JfZlVtTVU?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-11T12:18:28-05:00"
     },
     {
-      "title": "How a federal government shutdown could impact DC",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUVZwZGIxc0F6RHY5QVUwQTZPMFUzajVGWGpjbFBxaFpsbm9SUHNLNU1vNFUxQ0xqQ0V5dVJGQ1p5SWRGVHpfNGF6UUdpSXVvOXAzUWduaHl3R0F5a1BwUktwS1NweE5WYmdjX245dnlpbXBOamRLLUNvem5idDFVS2k1Z3lWMS1ScmY1SHBwelZIcllEeUFGcGJhR3dNbUlPWWx6MU5GQXZTYUZfdUxDZlhiTzB0U0FlQVZBcm9WYUYyLXZ6N09VLVhvREdCUXJmbGlIN1Z3?oc=5",
-      "source": "WUSA9",
-      "published": "2026-12-11T05:55:00-05:00"
+      "title": "Why House Members Still Get Paid in a Shutdown, Senators Don't",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6X3VVWW5pOFdnaUlYaDlsM3IxTlE4eUQ1TmxpQnhyV3lYS05GMElvZEFmY1hFa2FDOFJrWUYxd0FTS1o0dDBwUzRrVDNkNWpRZjBvaVdhQTg3RmxZNHJCZFZTVXlPSUpoWWxURGdJc1lFMGtrbmc?oc=5",
+      "source": "MyFederalRetirement",
+      "published": "2026-12-11T12:13:52-05:00"
     },
     {
-      "title": "Deadline nears for government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VRHhvcllRUmlqOUszakFqdW9KR0pxMUJHUEJTR1BQSWtIZTRzYmFLLTFqUjlTSEZSdnA4NndqdUNHWG9iX29WeGE3TWpPcjRrY2NzSEhCXzVGWGRwbnNfWVNiNFNUZzU4REhaTHNGLWtWMVl0REUyMDNtWHNrUQ?oc=5",
-      "source": "WOWT",
-      "published": "2026-12-11T05:19:23-05:00"
+      "title": "Lawmakers race to avert government shutdown, 2028 presidential race starts to take shape",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uZlcyTHBEV1lkQWxvaTVibkZ1RVlETG9WOF93SG1mUXY1UXBLRmRUdXBYZXk2NDlyd2F0aGd4OHE2MXJPc3dCdVY1Rkt1X19OZ3JuTnY5MWdISEg2RzdzNXhPWllUVUtubUVteEtMeFlTWTRlMVVCalZSUDJPX1E?oc=5",
+      "source": "WBUR",
+      "published": "2026-12-11T12:02:33-05:00"
     },
     {
-      "title": "Government shutdown 2026: Senate nears deal as deadline arrives",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYms5bUVUYktYSjBCTU1FYWFEcnEycmdqYmtkcWxZdkZHVWo2MEJLMFZtM1V5UlE4dXZCRkRLUzFHdjRjd0ZnSmozelhudzJNQWlxX2kxWFRHQi1HaUJYTjloeVhqOXVvSndNbU4tZGtiVnFCZHlURGtnaGY0SFo0U3oyOEU2N0ZqWjdGS05HMUVoOW1lTk1pSFdMazNobGt6YVZ6ZHZfa29NWE5CU2ZtNGlBVlhfZmJWUnN6bXFSajkzNlJh?oc=5",
-      "source": "Democrat and Chronicle",
-      "published": "2026-12-11T05:15:00-05:00"
+      "title": "US Senate takes up funding bill as government shutdown deadline looms",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa01UbjV6YTBUVHJuTnRrTld6eE1yYm0yUTdrU3RONlpCelNCTElSRFRhdjV5dUxMeHVBb0U2dU95eFRqMWpQS3o3RzA3VGR3a0FkcnN1a3lQb1ZvQzBXNHdJUHJMMzdIMURYTFBaQXl2NGJsdVBCNlVnVm92emxZOER5aGtpT21MYlhoRFFHTmNjal92U2NvXzQ3N3M0Yjl2RmVpUEhfVkp5d3NReUwyaQ?oc=5",
+      "source": "A News",
+      "published": "2026-12-11T12:00:13-05:00"
     }
   ],
   "fiscal": {
