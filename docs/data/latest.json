@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-12T06:22:45-05:00",
+  "generatedAt": "2026-12-12T12:22:01-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-09T06:22:45-05:00",
+  "windowEnd": "2027-01-09T12:22:01-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,32 +15,22 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.012,
+    "probability": 0.015,
     "median": 0.01,
-    "mean": 0.0196,
-    "spread": 0.0415,
-    "sourceCount": 4,
+    "mean": 0.0395,
+    "spread": 0.0915,
+    "sourceCount": 3,
     "confidence": "High",
     "method": "Weighted log-odds pool"
   },
   "sources": [
-    {
-      "source": "Kalshi",
-      "market": "Will the US government be shut down on Dec 12, 2026?",
-      "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.01,
-      "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 7775974.0,
-      "volumeUnit": "contracts",
-      "weight": 1.0
-    },
     {
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0085,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 370701.0,
+      "volume": 389597.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -58,43 +48,43 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.05,
+      "probability": 0.1,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 1832.0,
+      "volume": 1902.0,
       "volumeUnit": "mana",
-      "weight": 0.3472
+      "weight": 0.349
     }
   ],
   "headlines": [
     {
+      "title": "The latest on a shooting at an Wisconsin Islamic center, government shutdown averted and more headli",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLU53VGJaMnd5ZjRuQzNxei1fdDNUYmNOVjdiODZ5TFpVQ015N1NaUVZxRnlKdk1PeUQ1djJSVWVUWmZxcnZZWDRCRl9qLU1uRjFHTktQWmtxOWVrMWE1NmhYSl85Q01XRlp6Q1gwZTZfY1BXWDBIODZLOExyWkxCRzNxR0kzMTVmbzBpNUJ1Qk1JWVM0TW9adzhwclMwei03MjNlcDQ1aUNJc2twbld2Qm1qSG1ZY21LVGtNem5YRWxhX2IxREFGMEtQWWI4dkpJNkkxX0lhaw?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-12T11:47:00-05:00"
+    },
+    {
+      "title": "Congress Moves to Avert Government Shutdown — But What’s at Stake for Those Who Serve?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVhZTnpSNlhWaE1MQlRoc1Fjd2tUcHRTc054YkY4QU8ybnIzcGFTbjRHQVF0RzN0ZkZvdjZFTjZ3aHhaMGo3MXpDU182RDdVR2M3U1o5T2daYnJ6UnlBQVlfNXNpVVhKWVphU2FScWYwSEtidXhzY2xES255VDVaZ1lSY2R2T0EzamtIVWNDUHZDa0RzaV9xRkR5MERHNkppbkxPRzlLSkR6MnJQWnc?oc=5",
+      "source": "OpGov.News",
+      "published": "2026-12-12T11:09:25-05:00"
+    },
+    {
       "title": "A government shutdown was averted. Here are the winners and losers",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnU3STd0VVpqTk1vQTBzUWVNek9VX0JJTE0wSnd4UzA3RGNqUVhCbk1tQ2NqYkU3LTZhcjl4dTdjT2FhaW1QcUtXUXlRNVdta0hYcHN5YXRjem5xanZQS2pRNjVnU0RHQ19FMEZZZ2ptdVpYZFNmYVIwSTV4Mm1vV283N3I4a1ZfOGxSSnNwMEVhQWN3cTFERjRMa1hVdG41eDJLQzZ3?oc=5",
       "source": "USA Today",
-      "published": "2026-12-12T05:05:00-05:00"
+      "published": "2026-12-12T10:47:00-05:00"
     },
     {
-      "title": "Richmond travelers brace for possible government shutdown as funding deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEhDUDdUU0FZcEpDajM5dE4zX2ljeUhpUjdpTzJSbVdmZ1YzWVJ4QXBvQTNrcG9UUG1Lc3FNTldKbGhjZHF3TWJCcnJIcUVQUlJmalFiZUh1amg3eHFWXzVmWWxEeG14WGI2MjNBWVZ6cldWTUhUNjJfYWh6ekpITGVUaHFWVTM3a1d5QXJETVVnWGQ3S3pRckh1RjFmNk1yUnFvbElMUDZRdXpwZDNLLVdocXNXWXh3Q3AxWUVHUkM5SWM?oc=5",
-      "source": "WWBT",
-      "published": "2026-12-12T03:39:19-05:00"
+      "title": "Congress avoids government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX1Ria0ktNmZLS3hKQ1AzSWkxUG1Ua1l3VnhGclU2Yk9PU2NZRVluSHRxV1VqNF82dExlYUw1NFVIZG1JQXpReVVxN2JIMU9JemY3SWhmVF9sdE5PNmowWHdmUWEtSWZWSFhPcWlNdncyaEdIdng4c0hrZ2hzWDZfVjV3?oc=5",
+      "source": "TODAY.com",
+      "published": "2026-12-12T10:37:25-05:00"
     },
     {
-      "title": "Senate passes government funding bill hours ahead of shutdown deadline",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0hINTdua3pUUUdfczNXNHMtNTItN05ycWVqaG8tWi1hc3pKUUR6ME1uRTF2VmNKN1ZRaVBvbDQ4NnRCYjd5RnJBUjBnaVZUakx3RGdKbC1QUEQxUU9JeGdGNjY2am14Q3g4R3B4SllOYzRqZHljcTVBb0hoemUxSUtMUU53d2prWlZOLW5UZUN0dEFtOG9WQU4wMUE0dEtRSGpJTnY1aU9INjRIbmc?oc=5",
-      "source": "Gephardt Daily",
-      "published": "2026-12-12T02:53:37-05:00"
-    },
-    {
-      "title": "US Senate passes spending bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbGVoaUNPTWVwZElwejVxU2lNYi0wR1lSTG1SUDRtT2JYLXZGYmNZN3MyTmg2VUFLMG5jNTUtT0wyVWFDN0RoYkdTSVlMakczbFIxWmcwTl9wMTNFX2VB?oc=5",
-      "source": "Nation Thailand",
-      "published": "2026-12-12T02:41:00-05:00"
-    },
-    {
-      "title": "Government shutdown avoided as Senate approves funding extension",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSTJsTFRPUGZUWTlPNWs3bzc4R1hjZndTQU9OR3RLMmJhWm5CZXkwVnZjLVl0WWJFVTdXQ1RERkNhbmk5LTZocE5iaVQyOTVENGVrSjdZcDJTMU16bEtKZlNsTk1LeFV3MjVtN3dvM3hnUXhUUXNWbktiamIxM01SQmNzWUl6YTZTRkhnUXh6Rnd4Z2JXSlFVZDBuWXhIREJGZVZNbEVHVzktZUpNM1ZQZnh4Z0FsTFl6WEZZSG9kVHl6cUlhV0dUMW96M0YwUXpuX2VhdUI2WkZBTzRQOFFaR0tRWk1wQXh3UUpwNW05N2E0UmIzYUxoVA?oc=5",
-      "source": "ABC10",
-      "published": "2026-12-12T02:12:00-05:00"
+      "title": "Government shutdown averted as Senate votes to approve funding bill",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLTkwdHh5LV95akk4cGkwM0MxckR1czhVMGZ4RVRrU0RrVjF3VEplNy0zZTQyYWlyVWxXemtTeTRFRU1mNXBnZEFEd1FJaWdhYXdDOXFYcGlpZG96UTlrUEs5MEdEenBrZFE1TlJSZjNHeFdwMmRiclpuSl9WUi1Ka0ZCSTl6dlFtVDdOdjYwaGVXaVRQd0FVZmpuanExS1BST3JmWVIwOG93bWpyWW4yNDZZeFRCX0xRYzlndTkySEtMbmozV2YzSFVmc2c5bER5SG5BdFRoSExvamlVYVE?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-12T10:31:23-05:00"
     }
   ],
   "fiscal": {
@@ -108,6 +98,10 @@
     "cashDate": "2026-12-10"
   },
   "skipped": [
+    {
+      "source": "Kalshi",
+      "reason": "No open market inside the 28-day window (0 scanned; no title match)"
+    },
     {
       "source": "Metaculus",
       "reason": "No open market inside the 28-day window (20 scanned; nearest match ends 2027-02-02: Will the US federal government enter a shutdown before February 1, 2027?)"
