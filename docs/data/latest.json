@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-11T18:24:10-05:00",
+  "generatedAt": "2026-12-12T06:22:45-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-08T18:24:10-05:00",
+  "windowEnd": "2027-01-09T06:22:45-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.0616,
-    "median": 0.0625,
-    "mean": 0.0688,
-    "spread": 0.06,
+    "probability": 0.012,
+    "median": 0.01,
+    "mean": 0.0196,
+    "spread": 0.0415,
     "sourceCount": 4,
     "confidence": "High",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Kalshi",
       "market": "Will the US government be shut down on Dec 12, 2026?",
       "url": "https://kalshi.com/markets/kxgovtshutdown",
-      "probability": 0.045,
+      "probability": 0.01,
       "endDate": "2026-12-12T10:00:00-05:00",
-      "volume": 6169169.0,
+      "volume": 7775974.0,
       "volumeUnit": "contracts",
       "weight": 1.0
     },
@@ -38,9 +38,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.055,
+      "probability": 0.0085,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 311851.0,
+      "volume": 370701.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -48,7 +48,7 @@
       "source": "PredictIt",
       "market": "Will the government shut down by Dec.12?",
       "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.105,
+      "probability": 0.01,
       "endDate": "2026-12-12T18:59:00-05:00",
       "volume": null,
       "volumeUnit": "USD",
@@ -58,43 +58,43 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.07,
+      "probability": 0.05,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 1722.0,
+      "volume": 1832.0,
       "volumeUnit": "mana",
-      "weight": 0.3444
+      "weight": 0.3472
     }
   ],
   "headlines": [
     {
-      "title": "Economist says long shutdown unlikely; food bank still serving families from the last one",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU2U1NGxOZVh4Z0ZMTVFXOHBQdzhid3N4dVBXQ1JHcnZpU1E3UkZQMy1OTGJ6VmVMZHNwVlNhaUxBdmY3TkhtWlJjWVZEeXZ3dnc4ZnF3RlhNOVd0dGRVaGpjUkl6QVI0VHRKYUlXeXNqeHkwNkRTXzJlSnlTSUNLaENwV1Jfb3lIMENnUUphbmtpVmxuckQtX0t5aFptWW1aY1BpckxIbjVwN1R4UExrV3Y3eWMzYURLRmstUzlhUVhZaFRXMG5zVFVTMGRybFlFWndST3dwVXBNS090TXV2MGxpd3I1Q0tJRVF0ZXA0QXg2S0FzaGp6YjFOa0RoR01pV2c?oc=5",
-      "source": "WLTX",
-      "published": "2026-12-11T18:17:00-05:00"
+      "title": "A government shutdown was averted. Here are the winners and losers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnU3STd0VVpqTk1vQTBzUWVNek9VX0JJTE0wSnd4UzA3RGNqUVhCbk1tQ2NqYkU3LTZhcjl4dTdjT2FhaW1QcUtXUXlRNVdta0hYcHN5YXRjem5xanZQS2pRNjVnU0RHQ19FMEZZZ2ptdVpYZFNmYVIwSTV4Mm1vV283N3I4a1ZfOGxSSnNwMEVhQWN3cTFERjRMa1hVdG41eDJLQzZ3?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-12T05:05:00-05:00"
     },
     {
-      "title": "Senate races to avoid government shutdown as other major bills remain unresolved",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcERFak0zRmJ0UXVURjN4cDRVdU80bmtjNFlxQUEwaHNVTy14dGJ5cDM0WEFidkJoWHJYWk1fUnZudGtvanYwaG9UcGFkT2ZVS2tBenZldENqbXBUcnVYbnRkYXh3eHZtSkVaYlV2VzZ4Q0xWN2xpVFFLUlMtWWN0Ylo2ZjFIZFcxYjZBa0hTU1RTdVJUWGN0WktkYjYxRlhTYWlfWEw5amppQ1JvbTRwc1hXQVQ1dw?oc=5",
-      "source": "KOAT",
-      "published": "2026-12-11T18:14:00-05:00"
+      "title": "Richmond travelers brace for possible government shutdown as funding deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEhDUDdUU0FZcEpDajM5dE4zX2ljeUhpUjdpTzJSbVdmZ1YzWVJ4QXBvQTNrcG9UUG1Lc3FNTldKbGhjZHF3TWJCcnJIcUVQUlJmalFiZUh1amg3eHFWXzVmWWxEeG14WGI2MjNBWVZ6cldWTUhUNjJfYWh6ekpITGVUaHFWVTM3a1d5QXJETVVnWGQ3S3pRckh1RjFmNk1yUnFvbElMUDZRdXpwZDNLLVdocXNXWXh3Q3AxWUVHUkM5SWM?oc=5",
+      "source": "WWBT",
+      "published": "2026-12-12T03:39:19-05:00"
     },
     {
-      "title": "Most feds to get 4-day weekend over Christmas",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdmtPb2VSdm12cGduV0R6bXNVS2VpRS1QMkhqbzV2ZG1sb2VMNHMycGdIOE9YS0o1RWtUenpBbXZEdzdUd0ZzVFF5TWw0dXE2RVNISXNoN1h6eTdKYURHOVlnYUN2TWxYemZFZTJCOWRLaDhlTV9VNURzbkp1RnQ1Y2t3SFMySDZfeVV5c3d3cjJZTW9GMGxlNmNEOA?oc=5",
-      "source": "Federal News Network",
-      "published": "2026-12-11T18:08:32-05:00"
+      "title": "Senate passes government funding bill hours ahead of shutdown deadline",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0hINTdua3pUUUdfczNXNHMtNTItN05ycWVqaG8tWi1hc3pKUUR6ME1uRTF2VmNKN1ZRaVBvbDQ4NnRCYjd5RnJBUjBnaVZUakx3RGdKbC1QUEQxUU9JeGdGNjY2am14Q3g4R3B4SllOYzRqZHljcTVBb0hoemUxSUtMUU53d2prWlZOLW5UZUN0dEFtOG9WQU4wMUE0dEtRSGpJTnY1aU9INjRIbmc?oc=5",
+      "source": "Gephardt Daily",
+      "published": "2026-12-12T02:53:37-05:00"
     },
     {
-      "title": "Feds to get Christmas Eve off",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjI0Q1JUdEQtZWQwRElYdW5NQzB4LVBnd0k5aldMcUY1aFBMRWlWQ1NaQnBZOXM5aWZrQVNEemJfVWdsejZrOElhUy0xNkpUWTJMdHNkWjk1bnlXQlBnXzBvVWxldU1mU2JkSG4tUjFQYXZoejNEdDVzZFprU1JzemNraElMSUJXNFJrVUk4cVVRX0hPaDJOMmhaMA?oc=5",
-      "source": "Government Executive",
-      "published": "2026-12-11T18:05:32-05:00"
+      "title": "US Senate passes spending bill to avert government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbGVoaUNPTWVwZElwejVxU2lNYi0wR1lSTG1SUDRtT2JYLXZGYmNZN3MyTmg2VUFLMG5jNTUtT0wyVWFDN0RoYkdTSVlMakczbFIxWmcwTl9wMTNFX2VB?oc=5",
+      "source": "Nation Thailand",
+      "published": "2026-12-12T02:41:00-05:00"
     },
     {
-      "title": "Potential Government Shutdown Puts At-Home Care Providers’ Compliance At Risk",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzF4S0FwVFRIM2ppa0Fpc05Yamg2d2E2cTZLMk96ZTFFel9rQjZNNFZnNlVWOWtWZFJCaUloSnZRM3dzdHJ3aVhTdGtOMVlSaTFibV9vOGF2RnQtaElGQ1VZRE1fQ01ldFJySkFmbVppZTJIM0E1T1ZXWmNvbXJraTJzVjIyUm5pX0ZnemFCaXZORDRuVnZqMExzeFNOV0RwYVJpcklJakx0QVJHbkI1bThTMEo3ckVQczZXUkJ4QzVmR00?oc=5",
-      "source": "Home Health Care News",
-      "published": "2026-12-11T18:03:28-05:00"
+      "title": "Government shutdown avoided as Senate approves funding extension",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSTJsTFRPUGZUWTlPNWs3bzc4R1hjZndTQU9OR3RLMmJhWm5CZXkwVnZjLVl0WWJFVTdXQ1RERkNhbmk5LTZocE5iaVQyOTVENGVrSjdZcDJTMU16bEtKZlNsTk1LeFV3MjVtN3dvM3hnUXhUUXNWbktiamIxM01SQmNzWUl6YTZTRkhnUXh6Rnd4Z2JXSlFVZDBuWXhIREJGZVZNbEVHVzktZUpNM1ZQZnh4Z0FsTFl6WEZZSG9kVHl6cUlhV0dUMW96M0YwUXpuX2VhdUI2WkZBTzRQOFFaR0tRWk1wQXh3UUpwNW05N2E0UmIzYUxoVA?oc=5",
+      "source": "ABC10",
+      "published": "2026-12-12T02:12:00-05:00"
     }
   ],
   "fiscal": {
