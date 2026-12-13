@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-12T18:22:27-05:00",
+  "generatedAt": "2026-12-13T06:22:59-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-09T18:22:27-05:00",
+  "windowEnd": "2027-01-10T06:22:59-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,12 +15,12 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.0139,
-    "median": 0.01,
-    "mean": 0.0273,
-    "spread": 0.058,
-    "sourceCount": 3,
-    "confidence": "High",
+    "probability": 0.0164,
+    "median": 0.0338,
+    "mean": 0.0338,
+    "spread": 0.0625,
+    "sourceCount": 2,
+    "confidence": "Medium",
     "method": "Weighted log-odds pool"
   },
   "sources": [
@@ -28,21 +28,11 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.007,
+      "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 406555.0,
+      "volume": 456435.0,
       "volumeUnit": "USD",
       "weight": 1.0
-    },
-    {
-      "source": "PredictIt",
-      "market": "Will the government shut down by Dec.12?",
-      "url": "https://www.predictit.org/markets/detail/9109/Will-the-government-shut-down-by-Dec12",
-      "probability": 0.01,
-      "endDate": "2026-12-12T18:59:00-05:00",
-      "volume": null,
-      "volumeUnit": "USD",
-      "weight": 0.7
     },
     {
       "source": "Manifold",
@@ -57,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Trump signs funding extension, averts government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVEJuX2NLUVp1MjBScjF5OUowS3ZWTWtlSjJGZk5KNUNob0hLblVHWWRabkhjU0ZvNDRBeE43S3RvSXV4cy1ienVTTkYxbWcxUnRxMjItWnZEd0wtWTYtNmp3SVROY3k3dkVjejJmTzFPNndjR3k0NFhSNW54N0xNZ3dSakVaTG5yNEpKczhRODdFYnp0czhMTzRpcUhydw?oc=5",
-      "source": "The Spokesman-Review",
-      "published": "2026-12-12T18:08:57-05:00"
+      "title": "Government shutdown averted after Senate clears funding stopgap",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ29jS0NyTlR5UEVYUTlpTG1kdjg3a0RiSW56eWR6MDlhbExObVBiLUo4RUcycFZvSlFyQXBZX1NWUnI4RXpIUlM4NHFWVUtBMnFQXzlKWGMzTXljcFZ6MmhFWkhDVHZFclZzRlF4R0dCek1rZWtPY0ZGS19jb3Q0OFZlZmRROGQyZ2I4R2pqQzZYdFBtYVN4bUxXanJ3a25NREV4bXR1al9kNndXcGtTNDdiWDhsZw?oc=5",
+      "source": "Livingston Parish News",
+      "published": "2026-12-13T05:00:00-05:00"
     },
     {
-      "title": "Senate passes deal to avoid a government shutdown — and punts on everything else",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHZBcE5sVHhSQWdZZEdrZnV5bzRwT2UwTnRMbjA2OUU0Sml3UDJJMHpwX2luRlZyUkdBVHRlak5WaENnV284eWZDR0JSUjVVYkx2emQ5bFhOQ1Rob2pUaHlTTDhZZXlaT2xERm9LbTlmNXVaQXJfQ25jOEtWcjFsZjNVSVJabGFqUHRxdA?oc=5",
-      "source": "MS NOW",
-      "published": "2026-12-12T18:04:09-05:00"
+      "title": "Senate votes to pass continuing resolution to avoid government shutdown hours before deadline",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2ZsTHlsRFFBRG5tVU1MbV9VVHc1QkFDNTdHcXhiRmIyX1Y3MjhPQXk1dzZUclc0UzRmSUpYdml3YmQxZ1pzdlFURk80VnVLbjdRaG5QMnZCVjc2NmVEVnppOEd1UVotVWk0VEdwRHFpRVZCeXNhbzRuUXRRc3I3NVc0ak1IQ05EZzNpSWZLX0QxQTNRalotNWc1ZVVkcHp3TXNnbHdjTVVGM01fX1NabFNzVjI1aTRQeHBsazEwWnNjdlRQNnpkQ1VR?oc=5",
+      "source": "WWLP",
+      "published": "2026-12-13T03:29:10-05:00"
     },
     {
-      "title": "Congress Averts Government Shutdown, but Native American Programs Face Continued Funding Uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0RURWc4ZnlROGQzQmRjX2hlOWZ3anJaR3E2Njd2M3BicGlXS0NUZE40V0dzWmxZMjN6c2w4QlVzak9oODg5Qmkwc2xTNU04cFJJbkhaZkgwM1NIS2lyVGV2eUwtajhrbEowbnlqanVzQU5BaUhFc3pyeUlFWXhJdE9rTFZpX1F0cmR1c1I0R28xb0VEc1Y3WUFOeERqN3VtNlVpd3N1ZjFWZzhwMU9BdmZ0OXRmQW9jY0J6dFBQY1lOUzh5NkRHNi1ubHBtdDZmLWF1Zw?oc=5",
-      "source": "Native News Online",
-      "published": "2026-12-12T17:47:47-05:00"
+      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSjJMVHNDSElNTUhKNThxblVrT09GdFk5bjd5c0lPRUZwNHVhVEtqQkFCN0VFYklSSkxFWmtVRERRNWswdmg3X25yWERyTmRNV09VLUkzUHVnQjJteGptSDU0cE5jRDlTbjNOSVk5elRISElxVnNsekNjWWt2dThlT2djOTZyZjN1LXNMUEZ3bXlBRk5ybHhQSA?oc=5",
+      "source": "TelegraphHerald.com",
+      "published": "2026-12-13T01:30:00-05:00"
     },
     {
-      "title": "Trump signs spending bill, averting last-minute government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXZ3NWhubllNamtBTFR3blVOYWF5dk8teXBmT0doM0JDT1RuY256NDZVUjU0azdKeDVDSHVvOVlhQXFQYVltczVDOHV2YmRBZnl6NFF5c1NNNUNsb004RXdrajMyc3k4a01wS2tBNnc0YklmVnRhRlBBbzVDd1JDLXJBYTdPQ0Y1aUhXQW1uZGlFS3JsU0hsVHpmZmFDdXp6RGFiQ0xEQmpXQUVJ0gGyAUFVX3lxTFBkeXJPamMxN080RG5SaFE0TTBRRkxiWFAyanJUdzhFWnVVV3plbWh5UHo5WUduNlFFdGxqLUdMRFU2cnprUnVjRXhxNlpZMlRkdTV6NTRsQVJ5S2VoUWZKc0tBQWZhOVdjcHNFVmswNjVPSG5vSjh2SjZjMldWd0tqWDlMZjM0c29nNjFiZzBuXy1TbW5XSERXRUJ1MEtfN0dDNHdxT1l6cHNQWkdXel9yLVE?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T17:02:47-05:00"
+      "title": "'There'll be no shutdown': Trump signs funding bill to avert government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdExsTE5KSDl4WXQxSkhaaUJiT0ZTVFVXRm1OWDgzZDRVQWxtSHVsbmI3RkppQ1pBa1hTMnVTbk1GMHFVQ3NRR2QyNkdUOXJQYVE3bHJUamJCZjBBcFZWV1RCc3g4eGliNXRhUkVQQkxmTUNkNGJkWFUxb2x6TkpSTDZNd1dZTEhqbmZjWVAzR3FoVVIwX2VsTXFBVUJUNzlFeTh0X0dubUwtZGFfcWR5NXh4azFhUm8wZ3pDNUxCOEE0YjJfMDNUTThvZTBZSjZ3eGhNMXBDbXhDZlhNSXJMaTBWYnpIb0NQZWlMOWFVMDh0U3BnYl9ZMWtjN3A1NHVEM0pGZENQMUJaX1JfSk1zbktQOV9aME1jY2FfSlcwWU9lZG54MlVUVW13?oc=5",
+      "source": "WWMT",
+      "published": "2026-12-13T00:03:29-05:00"
     },
     {
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-12T17:01:53-05:00"
+      "title": "King-Hinds on potential government shutdown, Rota water crisis",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2xJSDJTYUpyN3VncVhzNGV0SnpBYXJNc3ZWQmtMb3hJbElLNE5iN3Y5dkFBa2JXZkxMckNyNTN6RFlCMU9xbWlzRkJGNnpNNlNwOE40Uk1LU0hIZkNCSTB0cEctd05LTkZCOEctOXJLdi1pbkU0dnYxU2VFSHNUaGIwd1lfSkxnRHBJSld3Zkw2Q1prZjk0UnBZM0U2d0l0MFE?oc=5",
+      "source": "Marianas Press",
+      "published": "2026-12-12T23:40:25-05:00"
     }
   ],
   "fiscal": {
@@ -100,6 +90,10 @@
   "skipped": [
     {
       "source": "Kalshi",
+      "reason": "No open market inside the 28-day window (0 scanned; no title match)"
+    },
+    {
+      "source": "PredictIt",
       "reason": "No open market inside the 28-day window (0 scanned; no title match)"
     },
     {

@@ -53,5 +53,10 @@
     "date": "2026-12-12",
     "probability": 0.0139,
     "sourceCount": 3
+  },
+  {
+    "date": "2026-12-13",
+    "probability": 0.0164,
+    "sourceCount": 2
   }
 ]
