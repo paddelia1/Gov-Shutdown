@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-13T06:22:59-05:00",
+  "generatedAt": "2026-12-13T12:22:51-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-10T06:22:59-05:00",
+  "windowEnd": "2027-01-10T12:22:51-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.0164,
-    "median": 0.0338,
-    "mean": 0.0338,
-    "spread": 0.0625,
+    "median": 0.034,
+    "mean": 0.034,
+    "spread": 0.062,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.0025,
+      "probability": 0.003,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 456435.0,
+      "volume": 461603.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Government shutdown averted after Senate clears funding stopgap",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ29jS0NyTlR5UEVYUTlpTG1kdjg3a0RiSW56eWR6MDlhbExObVBiLUo4RUcycFZvSlFyQXBZX1NWUnI4RXpIUlM4NHFWVUtBMnFQXzlKWGMzTXljcFZ6MmhFWkhDVHZFclZzRlF4R0dCek1rZWtPY0ZGS19jb3Q0OFZlZmRROGQyZ2I4R2pqQzZYdFBtYVN4bUxXanJ3a25NREV4bXR1al9kNndXcGtTNDdiWDhsZw?oc=5",
-      "source": "Livingston Parish News",
-      "published": "2026-12-13T05:00:00-05:00"
+      "title": "How Congress avoided a government shutdown | D.C. Debrief | Dec. 13, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTlPRzdSNHQ2a1VOQjBPdjVsWTByNG9kN3M3UDhvT090M2R4MmhSRVhrUGFjclpWdHRqZzg4d000Y0MwZHNRRGdBaVBiR0s3MzFrWXoyT2J0RlNKUVA0MmhXMnlVaE4yakNyai1kSWJVX3Z4M3J3cGJDS0lBc3hIZjM3bEF1cTZERlBZ?oc=5",
+      "source": "News On 6",
+      "published": "2026-12-13T10:45:00-05:00"
     },
     {
-      "title": "Senate votes to pass continuing resolution to avoid government shutdown hours before deadline",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2ZsTHlsRFFBRG5tVU1MbV9VVHc1QkFDNTdHcXhiRmIyX1Y3MjhPQXk1dzZUclc0UzRmSUpYdml3YmQxZ1pzdlFURk80VnVLbjdRaG5QMnZCVjc2NmVEVnppOEd1UVotVWk0VEdwRHFpRVZCeXNhbzRuUXRRc3I3NVc0ak1IQ05EZzNpSWZLX0QxQTNRalotNWc1ZVVkcHp3TXNnbHdjTVVGM01fX1NabFNzVjI1aTRQeHBsazEwWnNjdlRQNnpkQ1VR?oc=5",
-      "source": "WWLP",
-      "published": "2026-12-13T03:29:10-05:00"
+      "title": "A government shutdown was averted. Here are the winners and losers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnU3STd0VVpqTk1vQTBzUWVNek9VX0JJTE0wSnd4UzA3RGNqUVhCbk1tQ2NqYkU3LTZhcjl4dTdjT2FhaW1QcUtXUXlRNVdta0hYcHN5YXRjem5xanZQS2pRNjVnU0RHQ19FMEZZZ2ptdVpYZFNmYVIwSTV4Mm1vV283N3I4a1ZfOGxSSnNwMEVhQWN3cTFERjRMa1hVdG41eDJLQzZ3?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-13T10:05:00-05:00"
     },
     {
-      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSjJMVHNDSElNTUhKNThxblVrT09GdFk5bjd5c0lPRUZwNHVhVEtqQkFCN0VFYklSSkxFWmtVRERRNWswdmg3X25yWERyTmRNV09VLUkzUHVnQjJteGptSDU0cE5jRDlTbjNOSVk5elRISElxVnNsekNjWWt2dThlT2djOTZyZjN1LXNMUEZ3bXlBRk5ybHhQSA?oc=5",
-      "source": "TelegraphHerald.com",
-      "published": "2026-12-13T01:30:00-05:00"
+      "title": "Congress prevents Government Shutdown after Senate approves Stop Gap measure",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcmZpcFJ2andvaGZ2QjQza1JNMDhIdW9nU1dwSUFqZTBRVFhTS0s3eWU5UU1sT21CMENiMFQ4SWIzZlNySUhqN0YyUlBjNXRQcGpvMW5yYkRmZ3RtYmtxRXVNb0daUDVrWXBaWUd5cFZwc1VVamU2Y3RTNXZ5enptckZpdTNmeDFZUEtMT2hDR1I5TllWbGNYTU5SOW1FWVRuSXZzV0tCcExLOGViaWxzMndHU1NRWEhVV3l4WDZDOFZVSUNhc3ZnTmxnSGR3SVBfVmhyeE1vUQ?oc=5",
+      "source": "WHIO TV",
+      "published": "2026-12-13T09:27:18-05:00"
     },
     {
-      "title": "'There'll be no shutdown': Trump signs funding bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdExsTE5KSDl4WXQxSkhaaUJiT0ZTVFVXRm1OWDgzZDRVQWxtSHVsbmI3RkppQ1pBa1hTMnVTbk1GMHFVQ3NRR2QyNkdUOXJQYVE3bHJUamJCZjBBcFZWV1RCc3g4eGliNXRhUkVQQkxmTUNkNGJkWFUxb2x6TkpSTDZNd1dZTEhqbmZjWVAzR3FoVVIwX2VsTXFBVUJUNzlFeTh0X0dubUwtZGFfcWR5NXh4azFhUm8wZ3pDNUxCOEE0YjJfMDNUTThvZTBZSjZ3eGhNMXBDbXhDZlhNSXJMaTBWYnpIb0NQZWlMOWFVMDh0U3BnYl9ZMWtjN3A1NHVEM0pGZENQMUJaX1JfSk1zbktQOV9aME1jY2FfSlcwWU9lZG54MlVUVW13?oc=5",
-      "source": "WWMT",
-      "published": "2026-12-13T00:03:29-05:00"
+      "title": "At Issue: Dec. 13 features State Sen. Suetterlein, roundtable discussion on frequency of government shutdown threats",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRUJaT0pNMFB4Sl9jdWVMRllvS1JueEg4TEpDU2RtWVN2bktRb2FWRHA5U2xYTElaQWt4Z1lnR0dPS2NOSWs3ejJiY2twbEhBMGlOUGpkeDZQLW1EN0NldF9HNVUzYS1oRW1rVmJUR29meGZ6cXNpcXFXMWlYVFVtZ1NpS1BRNUVnOWdadjNEYzBxM1RkZnNOLVZHTl9aRWlYN2F2VjFFS2UzUUw3NU1kbkp0R1h6MUZ3VG1JY1FuT3dXaTVuVzN1WXczdHJzSm54dkw5VFNxakNRYXc?oc=5",
+      "source": "WDBJ7",
+      "published": "2026-12-13T09:00:00-05:00"
     },
     {
-      "title": "King-Hinds on potential government shutdown, Rota water crisis",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2xJSDJTYUpyN3VncVhzNGV0SnpBYXJNc3ZWQmtMb3hJbElLNE5iN3Y5dkFBa2JXZkxMckNyNTN6RFlCMU9xbWlzRkJGNnpNNlNwOE40Uk1LU0hIZkNCSTB0cEctd05LTkZCOEctOXJLdi1pbkU0dnYxU2VFSHNUaGIwd1lfSkxnRHBJSld3Zkw2Q1prZjk0UnBZM0U2d0l0MFE?oc=5",
-      "source": "Marianas Press",
-      "published": "2026-12-12T23:40:25-05:00"
+      "title": "Fort Leonard Wood receives family housing investment in bill to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMm1RUVZ5cWlxSXJSSVFPX2tsNjZ6aUNWV3RfTWRqMXdMWFQ0cjM4dnp1YzNOVW1LSW9BQ1hNdUtiMXg0SElCOURHcU10WTZvbU5SX3Y5bmZfdUF3RU5aQUlhSDlScFFyT1g1S0JSSk9Zdmt2b053elRPMVFOZVZfTXdKTk5fRmtCTmVTTEdhX011ZUlWcXRVd21QWldUNlZGakNRNmVJbzhuREZKTldVMVN4aDBuY0ZhNmNVVlpzQlcyQTV1c21GTzF1NEJqc3E3VGJqdFJvUGlnaGRXNW5DZF8xS1pJQ09mUXhzZjVoZjRWbUJ6dmEtcVd2dWhpSkJDVVJDa0xvWGpZRm5sN3c?oc=5",
+      "source": "KOMU 8",
+      "published": "2026-12-13T08:00:00-05:00"
     }
   ],
   "fiscal": {
