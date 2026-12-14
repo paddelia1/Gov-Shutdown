@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-14T06:26:13-05:00",
+  "generatedAt": "2026-12-14T12:24:14-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-11T06:26:13-05:00",
+  "windowEnd": "2027-01-11T12:24:14-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.0164,
-    "median": 0.0342,
-    "mean": 0.0342,
-    "spread": 0.0615,
+    "median": 0.0345,
+    "mean": 0.0345,
+    "spread": 0.061,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.0035,
+      "probability": 0.004,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 464751.0,
+      "volume": 466270.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Congress Averts Government Shutdown, but Native American Programs Face Continued Funding Uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdDhGQ1VuV3VvVloxdTk3U1pOczFYTGt5aFBVYXpFaG1VSnRxNElkQ1h3TDVMN3pjNXZYV19JS2NXbkVJa3NZYWdSMkR1b1FIc3pnTHRuZF9VM2xuN2JaWlNmUTZ6SkZSU0ExMGlVTFJ4dkVwMXVseWYwRXI1SGUwOF9iRG5QVG5hM0xOQ1NOUjJmUXRXeUR5d1pIU2hrWXZvcDk1WE1kRS1vU05QWmp2NF82Um5OTUNibW56QzliRDFfNnEzajFvLUhxWEtpeFlqUFBGcDZUdUVFQU13SXhUVEZDcE0yUGk1QWYwMjJLWlRwRndJd0E3Zkgzdw?oc=5",
-      "source": "Red Lake Nation News",
-      "published": "2026-12-14T02:02:44-05:00"
+      "title": "Shutdown Averted, Clock Ticking: Republicans Face Final Legislative Sprint Before Democrats Take Congress",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSUo2YmtlYm5Ma3VTb2dXNFN4WnFfSENpMUZOTVd6eGdYZmdta0hsMl9JTkxOb0g2YUkyTGs0RFZ0aGZhS0gzUEZ3X3g5NkZfVTlUTnh2LXpKUmhXWnF0N3llYTl2dGJJcDMxQnZhMVZyM0VwUDV2Nkp5OWZlMGhhLWFrNGN1NUkwMnRLTmZhVTdwcmdiOXlvcVNQNkJyTUR6aXFZdjRMM0g3cy1FQmEzYW1TTGlkdk1hdzJ4dFNpbVhJa3hVajBsQWJzS3Rtd2hDaVZDZkcwZw?oc=5",
+      "source": "Nevada Globe",
+      "published": "2026-12-14T12:12:30-05:00"
     },
     {
-      "title": "Trump signs spending bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmh3QkFfaDlucEZSNnBjNGl0VTF6X2xmTmJyWjVOZ2dlRVhYNlBVNGdZWVppR1FCcUVDZGxYeEcwTGhTU29NUGZ1SVVsY19LZ3p5eWhJeGpZZ3lVWkNMalpxWlNDV2g3Y3hNeUxPNjVMM181WnNHc2I3Yy1FampEOFVfRDM1T0Z1bjJqMXlkdXN3ZXN5RGIteXpmd28wMktLcXpKcHhpellBUVlHcXM5dDI5bjNENzY3QUpjalRtMGJ2clBsbDh0dzlwS3V1dw?oc=5",
-      "source": "cbs19.tv",
-      "published": "2026-12-13T23:30:42-05:00"
+      "title": "How the U.S. government avoided a shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3N0RXNvVGs4UmdDbmtxUUlLdjFkOXhJRncxRFRVM0pTYUc5TFdqY25fUUx4b1NWVzlZRDYwRXF1Sl9XTXIzU0x2R1N4dzQzZF9BLS10bUtEZTE5OWU5bUxQa01YaWpWbHhKTU9BRnUxNXpaanJ4Yl9nWC16N1BYQzNKU2NoUlIzYS1QU3N2Tm0xeEFNSFJBRHU3ZlBvZ3lTQVE?oc=5",
+      "source": "KTAR News 92.3 FM",
+      "published": "2026-12-14T12:07:24-05:00"
     },
     {
-      "title": "Minneapolis could face first-ever government shutdown without budget deal",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYW1BWVdOQW5nYVNQb0c0S1dXQkY3NjR0QTFyajVWak1IdFR2bDdyVmRpQVd0aGlydVd1WE5WQjJOMDY2SWFHNHFQRV9sS296WVVTMHNGYzJZRklQOU0wY2w3LWlua09YcXliUW16cThERlhtOG5zWHFCSUt4eXNNb1BzMmxTSW54a3FjSnlnM3dsM1NVTUdCVUNaNDRXeHRo0gGmAUFVX3lxTFBiZzg1bnJWeTA3WUt0a2tEaGcyMHJ3cTgxYmNGRW90ZmV1UFMzVGxnbHcteVRFQ1JJb1dMd2tJbkw4Mi0tUXNqdVdueEFXd3U4eml3a09OR0ZOR3J1eWdqS3oySUFTY3BlSnlkUWhzOVVXRHloQ2FYbF82N1pGSGxWZjFUYnFaYldRUGdpR2d6Mlc3Nk1QN2NxNWVSWUtRWWtJN0Z0VkE?oc=5",
-      "source": "FOX 9 Minneapolis-St. Paul",
-      "published": "2026-12-13T22:40:47-05:00"
+      "title": "Congress eyes standalone healthcare package after stopgap fizzle",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRW5oMkVKa1JSeHJuNWEwbVlpaHU2bUFTWk1ua0NvSWNTbUxyc0ViTUtPTmVpR2x4eWx5dU9FeHduVzlMaDI5MkxKeU5qUFNvUUpCWmsxR085eHNmWkI5VFRzQlZrdzhjbXVRQldGdUYxWjFwd0txOGlFbnpXZG1sNk13UUtFN1ozWVd4bG1sd1VBUkd1blBIQ3NDOA?oc=5",
+      "source": "Healthcare Dive",
+      "published": "2026-12-14T10:50:57-05:00"
     },
     {
-      "title": "U.S. avoids government shutdown just before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWloVW03SHl6eEpjR09ZTERLbGJzNXJQc1h0a1pMLXhPcXZNankxNFdEV0l2UWo2Y29nakNKQnBzZG5lUHpQVkYzWGx3NnNodnBiNGxNdjBZYl9WSTJXbGhIZFN2cS1fdHBtUXZKbnVUSFZpM0h2aHJWY3ZYMmJrMUFEMjJkU1RDTmc?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-13T22:32:00-05:00"
+      "title": "Minneapolis government shutdown possible as budget deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWJSeFd4SzEzRHNJb1I4eXNmSDZDZmIyc2wySFJwRzJvT2x4RUI5dkp5QW9Uak83em81bVRIOFVHNndpbGwxYm9PcHFZY0xSOVd4UFJXOEliTGx3Q05JNXE3WnN6QWhYNVc2bWRzRXhJNlJYSGRaaUY4cjFxb203TDRwdmYyenlEWXFtN0Y5V0hYUmNtTWtMdFhSZ2ZRWjFHSHBjSlJMQ2VSUQ?oc=5",
+      "source": "MPR News",
+      "published": "2026-12-14T10:46:00-05:00"
     },
     {
-      "title": "Despite bipartisan support, Helene funding left out of bill to avoid government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaDlyaV9LMFBMSFU0NVFmeXBrdDlaSWtqemNCaktjUG1tRk5MMTZ3X2EtVHZUZ3AtSDBmSzlmVkR4LXVzWlNkLUI5M1hGMmJreVg2WVBrczNUSjFGbHh6UVhLSi0xVGN6dXQtZ01COW5idjZXYW1VRlRrRWVPNmt0U00zOXp5WXQ2TmQ5and4a0pPLVNYN282TUhwc0JDVGJ0aXFaWEJJYTVWMDAteHJtQ21vRmN2eDdvMU1qQlV0QjhfSDgxV0ZLLWY3LTFkNTA?oc=5",
-      "source": "Blue Ridge Public Radio",
-      "published": "2026-12-13T22:16:00-05:00"
+      "title": "Trump Signs Bill Funding Federal Government, Averting a Potential Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3RNcUV6QndQWkVqeTRfMkhKbGVJVHcwNFlHU1dTQ0ZrbTlEZkNvRHd2Rm1KRklVYUEwbEdEbVlRMFhtbjRFZ1dNRkp2MVpOMmloWHFQYlJlOUs0UDJjV0w5bEs2d1ZVUXUwN1BDbEIwdkxqN1k3RFlqUlNCc2ZkalU2WG9LX2RXN3JIQWtid2VJaHg5d0twdXBGSC12ckZxU2xxU2wzeU8xdDBiTHVYb1FYWFhFOXZGUGQ0ek8wbXQ?oc=5",
+      "source": "Democracy Now!",
+      "published": "2026-12-14T10:39:16-05:00"
     }
   ],
   "fiscal": {
