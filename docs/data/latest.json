@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-14T12:24:14-05:00",
+  "generatedAt": "2026-12-14T18:23:46-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-11T12:24:14-05:00",
+  "windowEnd": "2027-01-11T18:23:46-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.0164,
-    "median": 0.0345,
-    "mean": 0.0345,
-    "spread": 0.061,
+    "median": 0.0348,
+    "mean": 0.0348,
+    "spread": 0.0605,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.004,
+      "probability": 0.0045,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 466270.0,
+      "volume": 466659.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,50 +47,50 @@
   ],
   "headlines": [
     {
-      "title": "Shutdown Averted, Clock Ticking: Republicans Face Final Legislative Sprint Before Democrats Take Congress",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSUo2YmtlYm5Ma3VTb2dXNFN4WnFfSENpMUZOTVd6eGdYZmdta0hsMl9JTkxOb0g2YUkyTGs0RFZ0aGZhS0gzUEZ3X3g5NkZfVTlUTnh2LXpKUmhXWnF0N3llYTl2dGJJcDMxQnZhMVZyM0VwUDV2Nkp5OWZlMGhhLWFrNGN1NUkwMnRLTmZhVTdwcmdiOXlvcVNQNkJyTUR6aXFZdjRMM0g3cy1FQmEzYW1TTGlkdk1hdzJ4dFNpbVhJa3hVajBsQWJzS3Rtd2hDaVZDZkcwZw?oc=5",
-      "source": "Nevada Globe",
-      "published": "2026-12-14T12:12:30-05:00"
+      "title": "Government Shutdown Averted, But Travel Industry Isn’t Out of the Woods Yet",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0xSS1hGUlZmOVgzUkxpY09OcktQSXRKVE9YNGNjWTR6TU1LemQ3aWhuMVI0MUl2TkdhNjVRLUFRRV9feEM0V0daSGZWeWthQzVDTnNrUE5uRVZsS0V4dVlkTFZrNnRMbS1aVkthZ3lsZ3ZMNV9IUFdDY0dpZHFKaTJCMENwaGswV09OaFdpcVpPbUw3bkVLSXdkUWlId2hxdkJ0TE9lcHFmeHRHYllqWmZaTVZPYzhuall1S3E2clk?oc=5",
+      "source": "Travel Pulse",
+      "published": "2026-12-14T17:24:00-05:00"
     },
     {
-      "title": "How the U.S. government avoided a shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3N0RXNvVGs4UmdDbmtxUUlLdjFkOXhJRncxRFRVM0pTYUc5TFdqY25fUUx4b1NWVzlZRDYwRXF1Sl9XTXIzU0x2R1N4dzQzZF9BLS10bUtEZTE5OWU5bUxQa01YaWpWbHhKTU9BRnUxNXpaanJ4Yl9nWC16N1BYQzNKU2NoUlIzYS1QU3N2Tm0xeEFNSFJBRHU3ZlBvZ3lTQVE?oc=5",
-      "source": "KTAR News 92.3 FM",
-      "published": "2026-12-14T12:07:24-05:00"
+      "title": "Dollar Rises on Hawkish Fed Comment and No US Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmR6N1hCMHk4V2pzdDFaRG44ekJoTzZWYVdtM0VhMWpSR3dWXy1RV0FvZW1XclZrZy1FaGgzWm5ZMDFOZTZkR1QycmpUcE1tWDRMQVJ1U3V2dWFQd0V3cWNia250cTBRXzhYTGRsU21QY1RaSzB3TUNpNkt5dkx1RjJaY2E0OWlFUmVVODJlTW1ZQW5vY3JEYXdB?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-14T16:51:00-05:00"
     },
     {
-      "title": "Congress eyes standalone healthcare package after stopgap fizzle",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRW5oMkVKa1JSeHJuNWEwbVlpaHU2bUFTWk1ua0NvSWNTbUxyc0ViTUtPTmVpR2x4eWx5dU9FeHduVzlMaDI5MkxKeU5qUFNvUUpCWmsxR085eHNmWkI5VFRzQlZrdzhjbXVRQldGdUYxWjFwd0txOGlFbnpXZG1sNk13UUtFN1ozWVd4bG1sd1VBUkd1blBIQ3NDOA?oc=5",
-      "source": "Healthcare Dive",
-      "published": "2026-12-14T10:50:57-05:00"
+      "title": "Congress passes funding bill, preventing government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXNUWVJlbTFkdm5zd05HTXRPdjBjRG9iTnF0NlZVZElpVnY4eGhRT0tKMG9WdG1tY0lpODVEVU5rZ0piLWpBQmEzNllfMDdrT2xQdjNSOUJMNGtieHdMWjZENDhFWHZhRFd1cllLaEFFU0h1c1Q4M2dqVDZOampqbmhZNkNnOGZhSWQ1bnF5a1dFN0RZR0E3RFpmVmV3YjRGblg5ZFJ3?oc=5",
+      "source": "Los Angeles Blade",
+      "published": "2026-12-14T16:19:17-05:00"
     },
     {
-      "title": "Minneapolis government shutdown possible as budget deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWJSeFd4SzEzRHNJb1I4eXNmSDZDZmIyc2wySFJwRzJvT2x4RUI5dkp5QW9Uak83em81bVRIOFVHNndpbGwxYm9PcHFZY0xSOVd4UFJXOEliTGx3Q05JNXE3WnN6QWhYNVc2bWRzRXhJNlJYSGRaaUY4cjFxb203TDRwdmYyenlEWXFtN0Y5V0hYUmNtTWtMdFhSZ2ZRWjFHSHBjSlJMQ2VSUQ?oc=5",
-      "source": "MPR News",
-      "published": "2026-12-14T10:46:00-05:00"
+      "title": "Senate passes continuing resolution to fund government through March 19, avoiding shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVYZVh4bUVBZHlMZ1JhUXNrZEl1b0lMRU5IMWNFTV9qTVEtclBLdU5USFRMMC1lamd4QnkxWUtCLTBkRlVtZ0hteGo2UEU1NlhGVVJpRFdrREs1R1gxZXJDUjdqcDdWWE5nRXMtUGFQREpPZmpOYTBYY2NhZ05EQUVDNVI0ejV4MUFuTUttQ3FVUUxDLWRvU0t3bEVpNmxrN2NKOXpLZUpYMlJPVlZ6WVVLNF9NSnUxYVl0U21fYi14Y3pvOElHcWFOOA?oc=5",
+      "source": "American Hospital Association",
+      "published": "2026-12-14T15:37:34-05:00"
     },
     {
-      "title": "Trump Signs Bill Funding Federal Government, Averting a Potential Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3RNcUV6QndQWkVqeTRfMkhKbGVJVHcwNFlHU1dTQ0ZrbTlEZkNvRHd2Rm1KRklVYUEwbEdEbVlRMFhtbjRFZ1dNRkp2MVpOMmloWHFQYlJlOUs0UDJjV0w5bEs2d1ZVUXUwN1BDbEIwdkxqN1k3RFlqUlNCc2ZkalU2WG9LX2RXN3JIQWtid2VJaHg5d0twdXBGSC12ckZxU2xxU2wzeU8xdDBiTHVYb1FYWFhFOXZGUGQ0ek8wbXQ?oc=5",
-      "source": "Democracy Now!",
-      "published": "2026-12-14T10:39:16-05:00"
+      "title": "Government Shutdown Averted, but CFPB Director Vote Still Pending",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSllQRllFWFl2TUp1Z192QzhYYy1UeTRjYm9admg4N1RxdFBvR1ZXQnZEUzJkcWY5WGJCeGNIclE4bzRfdFB4aTF0OGNpUDJLMGlCcldiSjlHd0UycDkyazJrcEtKMkotN1JHTXFuVW9pUFFaMzliRHlPMklXX3pzbGtmWGNvekJvTHBaQXp3bDd2TGFOTEhEXzZVM3ZZOGY2NW1waXhn?oc=5",
+      "source": "ACA International",
+      "published": "2026-12-14T15:15:04-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40806765587446.26,
-    "debtDate": "2026-12-10",
+    "debtTotal": 40808018192972.59,
+    "debtDate": "2026-12-11",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40602435000000.0,
-    "headroom": 501561000000.0,
-    "limitDate": "2026-12-10",
-    "cash": 805541000000.0,
-    "cashDate": "2026-12-10"
+    "debtSubjectToLimit": 40604554000000.0,
+    "headroom": 499442000000.0,
+    "limitDate": "2026-12-11",
+    "cash": 811439000000.0,
+    "cashDate": "2026-12-11"
   },
   "skipped": [
     {
       "source": "Kalshi",
-      "reason": "No open market inside the 28-day window (0 scanned; no title match)"
+      "reason": "No open market inside the 28-day window (1 scanned; nearest match ends 2027-03-21: Will the US government be shut down on Mar 20, 2027?)"
     },
     {
       "source": "PredictIt",
