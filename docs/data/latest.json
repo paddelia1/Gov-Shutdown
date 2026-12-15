@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-15T12:23:53-05:00",
+  "generatedAt": "2026-12-15T18:23:52-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-12T12:23:53-05:00",
+  "windowEnd": "2027-01-12T18:23:52-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.0132,
-    "median": 0.0164,
-    "mean": 0.0164,
-    "spread": 0.0238,
+    "median": 0.0159,
+    "mean": 0.0159,
+    "spread": 0.0248,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.0045,
+      "probability": 0.0035,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 467015.0,
+      "volume": 470133.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,6 +47,24 @@
   ],
   "headlines": [
     {
+      "title": "How Democrats Killed Their Own Anti–Iran War Push",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoemNwR25ObE8wYko5c1FCMkg5WXc3bkFzamU2a3EyUWZMa2VQZE5ma015dnFmODVlNUZQR25haE5ibGx4M2QzbTZPb1FETmpFclFiLVlnSm95RXNrWG5wdmQyNjY4dFAzRE9MbUFoUkducjg0?oc=5",
+      "source": "Jacobin",
+      "published": "2026-12-15T13:37:37-05:00"
+    },
+    {
+      "title": "House ends government shutdown, Rep. Mace supported the measure & Rep. Clyburn didn't",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Y4LTMtZnZtcXFFaEtyaS1qSURraVlPODVHVFFLTFpUbEtRSkRNU0t4NUZmbE1ycXlVczJEemh6c2hqcHp3YWQzRi1GUHJTM21UbXlVUFRHaHFNVnJEd2M1clFHY2poTmNCajRrY3A0U0tBMGFpaXVzbFRkQXdDM1RaQUVfcGxsM1dTMTNDdTZhQWlaZ3R6SmJrQV9tQWdXSXVoYXdGT2NxMkh1OEhYbzktREpBZkwtOGVqQVVCeGZpMjN3WEJLc0dxcDNRTXlDZ00yR3RSN2FqaVJ6RXBudEdrRQ?oc=5",
+      "source": "WCIV",
+      "published": "2026-12-15T13:36:20-05:00"
+    },
+    {
+      "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnhWbTRxLUVQMWp1QkxFYVV4Z05TY2JIbzE5RklhN2RFOW94eTFaeS1xWDdQcmxlRkxuaE1VbjFtSzUtbmxsUEtuLXJIaDM1NmlrYnNuY2VEWFJfRFVCcUlfanBtQ3c3OHRtbmZFZzBCelJLcklVeHVUMDBUdzdTOE5zU01iSDBBakVycUZwQlVOZDlDaEJBMmlxUm5aNjM0cThuSUVpczZtSTB6N1HSAbMBQVVfeXFMTWpmSjNiaDNBZ0RBZjBIRW05ZDFpSXgxNXhWSFlwOUlfT2djeUp4d3FxSU5kWVhYTFhtTUZydWRiYkhvQVFyTlZaWFY5NFJLSTloM1VHZ3huRmYtVE5HRFYwYzZteVZMS3NWVC01akdXMjdxZ3VldDZCVjlud3N1LXFmLUgyN1BYSlVNV3l2c0I3ZjFzNlRRWGRBeUhBYXJ3OFRfVDgtYVF6MDFqZlBrYkxMUW8?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-15T11:35:43-05:00"
+    },
+    {
       "title": "Flood says last week was successful for House, still waiting for Senate to pass Farm Bill",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZUJDUkxvYkZKZklsb29hcWtDYWJGVWlVVFFtbmdQMENUSFlNZ3BBY0oyUE1XOFdaY3pYbEw5SXN0MVFJclZLUW5Ya252V0hsTzZfS1FHSFNJS1lyVlJOZ0JCbHdTd3lkOGdDdjBkbTRKQjhQeXNqZXU2ZjNKdGRYSjNRRml6Ql95MEttc3l2VGlENm9PS2c1STdUN2Q4ZlZpekUyMkxvS2FjaC1zZEFhbVhsRTZOalp6NnJDRzdrOWx6WGJ6R093bHZxYzJCNlFsY3hNejJyaUhudjViclN4Qkw4dEg3RkgxNTU1WlhIZVlMVXB6Z21XWjRHTDEtUQ?oc=5",
       "source": "norfolkneradio.com",
@@ -57,35 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQjFpb25aVlFJMi14a1Jxc2ZmdXZOTnFxRUNzWEpsYVFkeDRkZ29aT3FweDdEMkVMWERiaXdVYVByalU2MjAtNUtscHdGRk5nS3NMenhmM09idk40SXJvZnhFZHh1a3d5Z01WR2VFQWtVamZVT3NjdnJqTFFZdnV4ZEU5U0xpUjhEM0VicHFXbXNOY29jWUVxckpQSEV6T1BYeVRLQi1NamwwQ093WTdKQ1MyZm1WbDl6b3lVUng5Rk1COWhj?oc=5",
       "source": "ANCOR",
       "published": "2026-12-15T10:15:12-05:00"
-    },
-    {
-      "title": "Prince George’s County Food Pantry Stands Ready As Federal Shutdown Is Averted",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVENob2RXOUJjbld1N1d1NHFxbVo0SXJnSHRKT1FabmkyYmctcTdHNW5Xa1dUY202c1laUFYyZnFPd25tUDk2WldVQ0YzMzVGejgteGRzRjVnM1d6U1JMdUdQMzBsaURvbXZERW00T3g1RmZvTy1UeHkta2U0cFY1eHNfWEw0WXlhZzdXUS03aXBSV3pDRUdma0lWQ1A3d3loU0E?oc=5",
-      "source": "The BayNet",
-      "published": "2026-12-15T10:12:23-05:00"
-    },
-    {
-      "title": "Video Top questions about looming government shutdown answered",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95RHNjUWtZWndpTzFjRE5ObUVDbm9SRmpSc3ZnWllPQTBrX09WQ1VtaG94a0dMbXQyNGtzaHJrZTF6elo5X2p0ZTZKbUE?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-15T09:02:36-05:00"
-    },
-    {
-      "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnBfMHFYbXFPcWRWLUhFX2FWT2hYRF94Mkd4bXl1M3Bhc3p2SEtjYkJQTW5VdV8yRHVaS3pXVHhkdTBhZDFpMGVpTUVKNFhVNDhNVWVscXBpVzhVZl9rVU53QkNqUGx5dFFXNC1UVlpUR0JMWTF3bTV5dmhaU25KR3hBZ2ZkSURmX3NIUzBZSHp0ZHBISWJGX0lRTUx4MDU3ck9zVzJNYkJaUXJPR01RYTFuNWw2XzJNT2NqdkhDZFlfTERjRmx3cnVTcWlJU0h4cWJ1dnZBVHRaR0RlUmpYXzFPQUozSWh4LVNscWl6RzhXN3E5MTBuelpBUEFySVFhWDZZTG8zTWFidw?oc=5",
-      "source": "New Castle News",
-      "published": "2026-12-15T08:26:33-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40808018192972.59,
-    "debtDate": "2026-12-11",
+    "debtTotal": 40813138718473.76,
+    "debtDate": "2026-12-14",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40604554000000.0,
-    "headroom": 499442000000.0,
-    "limitDate": "2026-12-11",
-    "cash": 811439000000.0,
-    "cashDate": "2026-12-11"
+    "debtSubjectToLimit": 40612273000000.0,
+    "headroom": 491723000000.0,
+    "limitDate": "2026-12-14",
+    "cash": 847773000000.0,
+    "cashDate": "2026-12-14"
   },
   "skipped": [
     {
