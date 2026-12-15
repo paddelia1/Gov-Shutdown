@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-14T18:23:46-05:00",
+  "generatedAt": "2026-12-15T06:25:11-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-11T18:23:46-05:00",
+  "windowEnd": "2027-01-12T06:25:11-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.0164,
-    "median": 0.0348,
-    "mean": 0.0348,
-    "spread": 0.0605,
+    "probability": 0.0132,
+    "median": 0.0164,
+    "mean": 0.0164,
+    "spread": 0.0238,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0045,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 466659.0,
+      "volume": 466852.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -38,14 +38,32 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.065,
+      "probability": 0.0283,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 2002.0,
+      "volume": 2302.0,
       "volumeUnit": "mana",
-      "weight": 0.3513
+      "weight": 0.3578
     }
   ],
   "headlines": [
+    {
+      "title": "Trump signs funding bill to avert government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWC1IWTdHUlFLbVhqQnZQS3k0SklkQjVvOFRYN1ZYWFFCQzRQYjcwOGozZEU5TGxfTkZZZWgwYWRNcTlUZnJabXZ1M3VrdHd1QmxyOTNVd0h2S2dpa0VReEFndS1yQjVGNm5wNlhCWmRnVHUwX3FwamdMSVdqdDBBRXgzWGJsalFvTlItUGI5YVE2UERpQWV0NDFkenFPdw?oc=5",
+      "source": "Houston Style Magazine",
+      "published": "2026-12-15T00:09:28-05:00"
+    },
+    {
+      "title": "U.S. government shutdown averted: What happens next?",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01T0duNjcxYnByd2hQLVVPbmU0eUF6LURXMXQ3ZXAtUVpCT3dJYnlSdjgtc0Yxc3FMTER3M01qdlpsUjF2ZnRiX09NS2l5cjZ6cFpLTDcwdUpYME9xcy10TdIBXEFVX3lxTE01dFJYVkpiUi05a0doa0tiZkxySmJ2Umt3NDhnUWVxNkl0MWwxR2xWYUFxM1ZpOWxzYWRual81aG9TZHpGUzV5aFFvcXk3Tmp1UEFYX2dHMDRBdkt6?oc=5",
+      "source": "Modern Ghana",
+      "published": "2026-12-14T20:40:00-05:00"
+    },
+    {
+      "title": "Congress Passes Stop Gap Funding Bill to Avoid a Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWQxSlNtZm1lc193TzBUXzc0NWs0LVpENXJSVEZ0SGt0ZE1ZbmxvY1hIZGhVTDE0d3dka0dmU3R5TXN5UGt2eGdzQmE0dEcxVE9Nb0pPbzh1ODNYUTVhaDI2cXlxc3h0akJwb2JibXpDYXUwMzBIRHdFY1haMk9CdkdQaDFxZU9xS3lsc2s0dzVOd9IBogFBVV95cUxPYk16NjhlSmhjOGkxSFU5bHJPR3ZWOFBNSjk5VjlPZnYzdXg0aHRVTFdGTGZOTmMzRHZHbzJjX1NSU04yTkYxTTBMeUc2enhrajhicHVTZ29JbV9EaFlfVExKZ3MweDFmY3k2a2NwZ1BZX21JdDV1aDI5SlFuNGdSZEdLcnFEWGFwNnBtVXFXdU5qejBGckpndVRqTWNReTZ1UGc?oc=5",
+      "source": "Surfrider Foundation",
+      "published": "2026-12-14T19:49:25-05:00"
+    },
     {
       "title": "Government Shutdown Averted, But Travel Industry Isn’t Out of the Woods Yet",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0xSS1hGUlZmOVgzUkxpY09OcktQSXRKVE9YNGNjWTR6TU1LemQ3aWhuMVI0MUl2TkdhNjVRLUFRRV9feEM0V0daSGZWeWthQzVDTnNrUE5uRVZsS0V4dVlkTFZrNnRMbS1aVkthZ3lsZ3ZMNV9IUFdDY0dpZHFKaTJCMENwaGswV09OaFdpcVpPbUw3bkVLSXdkUWlId2hxdkJ0TE9lcHFmeHRHYllqWmZaTVZPYzhuall1S3E2clk?oc=5",
@@ -53,28 +71,10 @@
       "published": "2026-12-14T17:24:00-05:00"
     },
     {
-      "title": "Dollar Rises on Hawkish Fed Comment and No US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmR6N1hCMHk4V2pzdDFaRG44ekJoTzZWYVdtM0VhMWpSR3dWXy1RV0FvZW1XclZrZy1FaGgzWm5ZMDFOZTZkR1QycmpUcE1tWDRMQVJ1U3V2dWFQd0V3cWNia250cTBRXzhYTGRsU21QY1RaSzB3TUNpNkt5dkx1RjJaY2E0OWlFUmVVODJlTW1ZQW5vY3JEYXdB?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-14T16:51:00-05:00"
-    },
-    {
-      "title": "Congress passes funding bill, preventing government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXNUWVJlbTFkdm5zd05HTXRPdjBjRG9iTnF0NlZVZElpVnY4eGhRT0tKMG9WdG1tY0lpODVEVU5rZ0piLWpBQmEzNllfMDdrT2xQdjNSOUJMNGtieHdMWjZENDhFWHZhRFd1cllLaEFFU0h1c1Q4M2dqVDZOampqbmhZNkNnOGZhSWQ1bnF5a1dFN0RZR0E3RFpmVmV3YjRGblg5ZFJ3?oc=5",
-      "source": "Los Angeles Blade",
-      "published": "2026-12-14T16:19:17-05:00"
-    },
-    {
       "title": "Senate passes continuing resolution to fund government through March 19, avoiding shutdown",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVYZVh4bUVBZHlMZ1JhUXNrZEl1b0lMRU5IMWNFTV9qTVEtclBLdU5USFRMMC1lamd4QnkxWUtCLTBkRlVtZ0hteGo2UEU1NlhGVVJpRFdrREs1R1gxZXJDUjdqcDdWWE5nRXMtUGFQREpPZmpOYTBYY2NhZ05EQUVDNVI0ejV4MUFuTUttQ3FVUUxDLWRvU0t3bEVpNmxrN2NKOXpLZUpYMlJPVlZ6WVVLNF9NSnUxYVl0U21fYi14Y3pvOElHcWFOOA?oc=5",
       "source": "American Hospital Association",
-      "published": "2026-12-14T15:37:34-05:00"
-    },
-    {
-      "title": "Government Shutdown Averted, but CFPB Director Vote Still Pending",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSllQRllFWFl2TUp1Z192QzhYYy1UeTRjYm9admg4N1RxdFBvR1ZXQnZEUzJkcWY5WGJCeGNIclE4bzRfdFB4aTF0OGNpUDJLMGlCcldiSjlHd0UycDkyazJrcEtKMkotN1JHTXFuVW9pUFFaMzliRHlPMklXX3pzbGtmWGNvekJvTHBaQXp3bDd2TGFOTEhEXzZVM3ZZOGY2NW1waXhn?oc=5",
-      "source": "ACA International",
-      "published": "2026-12-14T15:15:04-05:00"
+      "published": "2026-12-14T15:51:44-05:00"
     }
   ],
   "fiscal": {
