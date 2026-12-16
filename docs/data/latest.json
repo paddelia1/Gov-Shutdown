@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-15T18:23:52-05:00",
+  "generatedAt": "2026-12-16T06:21:21-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-12T18:23:52-05:00",
+  "windowEnd": "2027-01-13T06:21:21-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0035,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 470133.0,
+      "volume": 470951.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "How Democrats Killed Their Own Anti–Iran War Push",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoemNwR25ObE8wYko5c1FCMkg5WXc3bkFzamU2a3EyUWZMa2VQZE5ma015dnFmODVlNUZQR25haE5ibGx4M2QzbTZPb1FETmpFclFiLVlnSm95RXNrWG5wdmQyNjY4dFAzRE9MbUFoUkducjg0?oc=5",
-      "source": "Jacobin",
-      "published": "2026-12-15T13:37:37-05:00"
+      "title": "US Senate poised to pass spending bill to avert government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYklvZzNQWXBLSVFZQ3F3clRNZTNfV1QyV2wzd3ZZN0NORzVZR0pueGEyQVFmOV9QdWpEVDJrSnc2cW5Lc1pVZUFJYVZQVnYzcWs3Zk5uSF9tUU0wSVp2cFIwRFVLdHQtbEZXMXRMTWdDTWhzMHFUU25KTW1BandZM1A4WjR5UE96YUk4TFpNRXZ2ZVRacG5RX3pFVlhEcmJm?oc=5",
+      "source": "The Business Standard",
+      "published": "2026-12-16T00:25:47-05:00"
+    },
+    {
+      "title": "Government shutdown: Short-term spending bill vote expected today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-15T21:55:38-05:00"
+    },
+    {
+      "title": "Trump announces plans to sell US oil to China for refining at its refineries during the G20 summit in Miami",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUnlldEdub0tCVlZwVndybWMtVVgwdEpWeDA2OFhpWFNlUFYzMElyVlJTTXpCTTY2cnpFckNtcjFtbEtLeDJ6eWpBVlU2R1BjN3R4VXJ2MmJyU2JtdnlPaXozN0xyOVZvU0NhY05EWXNPN2JzVGRtLTZqQ1VMcFlQeGYxcDdMd3dkSFZGN2lac1VNcXhoZW56V2tvWXJHcGdqakhrZTdUNkxBSXFlOFlScU1pSTFjMzVzSzJkYXUzOEY3amR4WkZMTlVXN1VjTmg4TTFKVHZvVmd0VnRrckhCUzFXR0JibFBleDhYY2dHSy0?oc=5",
+      "source": "صوت الإمارات",
+      "published": "2026-12-15T14:33:47-05:00"
+    },
+    {
+      "title": "Oklahoma Voice: Trump signs stopgap bill to avert government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3FXNzFtOHFrZEkydVZiV003YVhIVThna0dONFF3amlET0oyVmZHU3J0R3JHaVJyd1Y4UHRpVVkyVTVRM0RiNXRxVmRkNElSbEpwdlFnaEpfczJqWDR2d2Y4TFFPNndGLTl4NmRkNEQ2MnUtWU1qSDhiZGl1RjZKQW5fZlZKbXVHT2s1VlFUc1FadXlaY2N2cHZSVjVYcV84S1FmQXN0b0lBVUpuR1dpODhUangzVTkzcXlSSWZEVGhWdi1fcFpkWER2NFR6UWduMnI2TUFmZ0g3ZDRBdzUyYUF0d0QwbTA?oc=5",
+      "source": "Duncan Banner",
+      "published": "2026-12-15T14:00:00-05:00"
     },
     {
       "title": "House ends government shutdown, Rep. Mace supported the measure & Rep. Clyburn didn't",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Y4LTMtZnZtcXFFaEtyaS1qSURraVlPODVHVFFLTFpUbEtRSkRNU0t4NUZmbE1ycXlVczJEemh6c2hqcHp3YWQzRi1GUHJTM21UbXlVUFRHaHFNVnJEd2M1clFHY2poTmNCajRrY3A0U0tBMGFpaXVzbFRkQXdDM1RaQUVfcGxsM1dTMTNDdTZhQWlaZ3R6SmJrQV9tQWdXSXVoYXdGT2NxMkh1OEhYbzktREpBZkwtOGVqQVVCeGZpMjN3WEJLc0dxcDNRTXlDZ00yR3RSN2FqaVJ6RXBudEdrRQ?oc=5",
       "source": "WCIV",
       "published": "2026-12-15T13:36:20-05:00"
-    },
-    {
-      "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnhWbTRxLUVQMWp1QkxFYVV4Z05TY2JIbzE5RklhN2RFOW94eTFaeS1xWDdQcmxlRkxuaE1VbjFtSzUtbmxsUEtuLXJIaDM1NmlrYnNuY2VEWFJfRFVCcUlfanBtQ3c3OHRtbmZFZzBCelJLcklVeHVUMDBUdzdTOE5zU01iSDBBakVycUZwQlVOZDlDaEJBMmlxUm5aNjM0cThuSUVpczZtSTB6N1HSAbMBQVVfeXFMTWpmSjNiaDNBZ0RBZjBIRW05ZDFpSXgxNXhWSFlwOUlfT2djeUp4d3FxSU5kWVhYTFhtTUZydWRiYkhvQVFyTlZaWFY5NFJLSTloM1VHZ3huRmYtVE5HRFYwYzZteVZMS3NWVC01akdXMjdxZ3VldDZCVjlud3N1LXFmLUgyN1BYSlVNV3l2c0I3ZjFzNlRRWGRBeUhBYXJ3OFRfVDgtYVF6MDFqZlBrYkxMUW8?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-15T11:35:43-05:00"
-    },
-    {
-      "title": "Flood says last week was successful for House, still waiting for Senate to pass Farm Bill",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZUJDUkxvYkZKZklsb29hcWtDYWJGVWlVVFFtbmdQMENUSFlNZ3BBY0oyUE1XOFdaY3pYbEw5SXN0MVFJclZLUW5Ya252V0hsTzZfS1FHSFNJS1lyVlJOZ0JCbHdTd3lkOGdDdjBkbTRKQjhQeXNqZXU2ZjNKdGRYSjNRRml6Ql95MEttc3l2VGlENm9PS2c1STdUN2Q4ZlZpekUyMkxvS2FjaC1zZEFhbVhsRTZOalp6NnJDRzdrOWx6WGJ6R093bHZxYzJCNlFsY3hNejJyaUhudjViclN4Qkw4dEg3RkgxNTU1WlhIZVlMVXB6Z21XWjRHTDEtUQ?oc=5",
-      "source": "norfolkneradio.com",
-      "published": "2026-12-15T10:20:32-05:00"
-    },
-    {
-      "title": "Congress Averts Government Shutdown, Turns to Farm Bill and Health Care Extenders",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQjFpb25aVlFJMi14a1Jxc2ZmdXZOTnFxRUNzWEpsYVFkeDRkZ29aT3FweDdEMkVMWERiaXdVYVByalU2MjAtNUtscHdGRk5nS3NMenhmM09idk40SXJvZnhFZHh1a3d5Z01WR2VFQWtVamZVT3NjdnJqTFFZdnV4ZEU5U0xpUjhEM0VicHFXbXNOY29jWUVxckpQSEV6T1BYeVRLQi1NamwwQ093WTdKQ1MyZm1WbDl6b3lVUng5Rk1COWhj?oc=5",
-      "source": "ANCOR",
-      "published": "2026-12-15T10:15:12-05:00"
     }
   ],
   "fiscal": {
