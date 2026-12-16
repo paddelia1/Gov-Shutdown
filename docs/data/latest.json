@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-16T12:22:44-05:00",
+  "generatedAt": "2026-12-16T18:20:51-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-13T12:22:44-05:00",
+  "windowEnd": "2027-01-13T18:20:51-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0035,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 471240.0,
+      "volume": 471262.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Minneapolis council aims for lower property tax hikes with budget, defying Frey",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalRWY2Z3N1FWVktpbjRMMVlYV0RDODdrVW1MR2h6TWZFUDVPRlFwZ0h1NHRiTnA2cE5aeGdGQm5EQXo0RG9jN0FFSjdHc0VmNGlQVjgtWlF4d2RXeFlxeWYycUVGRzYwYVBOVWhqSTJaNFFFWm1TVw?oc=5",
-      "source": "Star Tribune",
-      "published": "2026-12-16T09:33:17-05:00"
+      "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
+      "source": "StateScoop",
+      "published": "2026-12-16T17:15:53-05:00"
     },
     {
-      "title": "Trump Signs Spending Bill to Avert Holiday Shutdown as Battle Over Iran War Funding Continues",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMF81ank2TjVyMEdQUUpIMGdDWWFRTk1TUE9FZkVTZ3p5TkxKVlh3RGEwMmo5R0FZdC0ycGV3QXhlM25kNkNja0dsTjhFaE1iSFl4SFZKX3FuUmVsV1lEclZpMXRZNVkzOW43ZjE2YXJMcVlWUW5wUHByNXVrTUF4WTNoSi1FVjFWWm1oVmpQMnkyVkRoQ1E2bVhEcmFtQUdFUjFfVERIVDZxclZ6eEtUS2JVTHl4MWt4Q21DU2RCcW4xeVRJZFM0?oc=5",
-      "source": "Grants Pass Tribune",
-      "published": "2026-12-16T07:53:34-05:00"
+      "title": "Mitch McConnell's official portrait unveiled as decades of Senate service come to a close",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQcGZ0MjkwZWpWajRnTS1HZ2ZjRW42c3ZsdzZUWVRld1pRZlRjcXlUX2pXV0hVYnBRcFFxME1uVlZVVkthSGJWSmMyNWhGZWhtS1VoVGhsdnpPWUtSaS1MdlQxVWlObUlfUjdtcDN0bGxlemNmdXZCeXVIRmhrTHpZY0ZGOUdkV25VM1pFcFd0ZTdGaXExY2xoMVpwbUpJZ1RCbzROVDdvd2NzZlY0MTZuejBYSFAydkdDQ0F1Q2hNYVNIcHNMeUtyeThvMGVpblcxZXFHV0N4ZFZPSFlfX3pkX0x5OXU4dG9YQ0pCd1VfbE9jZUVWU3JUZVZJSjY2cmlvaVZhV2VGQ1FHaGFWbEZzZU1KdGh2OGhVcHUxN3pUY3NFNk44X1BMN3BmN3ZxT21XVlIyTldCdUw4ZDZ3SUNLM1E0d3B0b0hyWWhOQk1xZVZKZUkzNHBtOXpYMjM?oc=5",
+      "source": "KATV",
+      "published": "2026-12-16T15:04:16-05:00"
     },
     {
-      "title": "Hochul Floats Wage Insurance Benefit For Workers Impacted by AI",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3ZURWNUT21EVmJ5QlVJV1lZTlNxaldsN3I0RWZfTVVDc2o5Zko4LWY1NlJZVTlLbGc5VWJiSWloQllqUEhaSl9RYkRQOXpJTllvMnMtbnFkTW9JdExSeEJMSTZ5aGtCX2ZPWlhoZjZDQmZ5X2thakU5c05TY2pWSWxqUUI5ZEZ4ZTlES3pLTWxzWWhqdGhjU2p1WXBWdHhEVE9BcmM2amk2YUQ1THRPSGVzYW1GTk5yUGJB?oc=5",
-      "source": "Bloomberg Law News",
-      "published": "2026-12-16T06:00:00-05:00"
+      "title": "Corp Fin Director Jim Moloney Recaps the Year",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM01UMV8zTlQ0MnFCR2taTll3NXBzNTFhOU9GekZxTktIem96SHQ3Y3NVdXg3LWIwT3hrUVl5MHJheVZDb29Yb0M3amVSYWNvM2VhbG4yR2ZPYzZFTkJVdVFNcVZOMlJQZ3pTeUljYTlaYkhEdFlpUHZuQnFCY3JRdUdLYmtUUQ?oc=5",
+      "source": "JD Supra",
+      "published": "2026-12-16T15:03:45-05:00"
     },
     {
-      "title": "Government shutdown averted as Senate votes to approve funding bill",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRS0zTVZSVjF0c2FuZ0d3cTRNc19ZSHAzVWZzQ3FaaXpjZW5CNWJKOHJENmZ6UUgweUZ6MXZtRG5Edlp4VEJPenRxRnU0WGtBSU1TQVlMS0FHQQ?oc=5",
-      "source": "Detroit Free Press",
-      "published": "2026-12-16T05:45:04-05:00"
+      "title": "New firearm policy allows guns inside Utah national park visitor centers",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjIzbXIzc3FHQkVhZkN3cFF4bkEzWlFqd20wZVg3b0syckIwNkVRR0NJZW40aWxTUXlnTTc2WGstRUtvN1h5MFhERmZkWWQ1WVpGMVA4SE45cGgtQTFQd1JIcWRsV0VyUXdqcGdNNTM4YnNlU2l0ME1jMVVBb0xPVUhrRVVHdHNlZU4zMEZsYnVSb01QdWhFMmtXQ29iZnJqQ0NfbWRRckxuSVZz?oc=5",
+      "source": "KUTV",
+      "published": "2026-12-16T12:49:53-05:00"
     },
     {
-      "title": "Shutdown averted for now: What the Senate's funding deal means for Americans",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamJLQmw5TDYyLVB4YVdJaW02S0RQWkc2WENqbnUwbnFKQm95UjRsOHdtRXZvb3dDcmJYOGtqQk1XLUJLbG8zT09GWmdfODZLeEwtc3A1UWt3QmRSak9rVVZiNjljZjd1cXFKY2NTdVZ4b0Zva19GY01mYnp5ZmsyLW1OZm5OckF2R1RGM0NfSkVuRnJObjEzdHNTS1VWbTNXR3JrX3AzLTEtanotZDFRMHRwNVpHZnJMYTRtU3RESE40cGQy?oc=5",
-      "source": "WXLV",
-      "published": "2026-12-16T05:39:05-05:00"
+      "title": "Trump returns from Asia trade talks as government shutdown reaches day 30",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNUzlmQTY0RmVIc2hrRmsxeXM4dElqV1lkN3d2ZTVkemZzVXJKNFR0SWxXcHZBeDJ6VmtYdG5WSmlkQnN0ckMyUWp0X2h2LWhjMFF2b1N3SUVyT1RqWUpzXzlCWDM3b0l3alJtLUFHb0U4aEpEbXU1eWJRcVZEaXR0RDNENkF5S1BMYWctV0hFT3piUnpxX2c0RXFpNnBPTzI0MlBIXzRBLWxkMGw0Z3l0RXF0bFlIcUVTckZPbEVER0ptN1VlUWFSVDlDd3ljVmJoQml4RmxLRVAtWmNOUGpUREVpQUVBVk8wN05sS2xLa2szZHlTYVdBZVN6ZXNSakc1VXk2Q3B5a2JzZG1Cb01XdGcxRTk2bGlkZmtpeUhVSHl3UVdteHZEWndJNFUzVzJ2Z1RvV1YyVFJ5MVQ1U1B6aEdndDlVVGQ2bVZucDZySW10VXdYbVFWU1ZXQmFoV3JYUEhR?oc=5",
+      "source": "KATU",
+      "published": "2026-12-16T11:36:57-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40813138718473.76,
-    "debtDate": "2026-12-14",
+    "debtTotal": 40888775757971.03,
+    "debtDate": "2026-12-15",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40612273000000.0,
-    "headroom": 491723000000.0,
-    "limitDate": "2026-12-14",
-    "cash": 847773000000.0,
-    "cashDate": "2026-12-14"
+    "debtSubjectToLimit": 40686563000000.0,
+    "headroom": 417433000000.0,
+    "limitDate": "2026-12-15",
+    "cash": 935705000000.0,
+    "cashDate": "2026-12-15"
   },
   "skipped": [
     {
