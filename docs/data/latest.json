@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-16T06:21:21-05:00",
+  "generatedAt": "2026-12-16T12:22:44-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-13T06:21:21-05:00",
+  "windowEnd": "2027-01-13T12:22:44-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0035,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 470951.0,
+      "volume": 471240.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "US Senate poised to pass spending bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYklvZzNQWXBLSVFZQ3F3clRNZTNfV1QyV2wzd3ZZN0NORzVZR0pueGEyQVFmOV9QdWpEVDJrSnc2cW5Lc1pVZUFJYVZQVnYzcWs3Zk5uSF9tUU0wSVp2cFIwRFVLdHQtbEZXMXRMTWdDTWhzMHFUU25KTW1BandZM1A4WjR5UE96YUk4TFpNRXZ2ZVRacG5RX3pFVlhEcmJm?oc=5",
-      "source": "The Business Standard",
-      "published": "2026-12-16T00:25:47-05:00"
+      "title": "Minneapolis council aims for lower property tax hikes with budget, defying Frey",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalRWY2Z3N1FWVktpbjRMMVlYV0RDODdrVW1MR2h6TWZFUDVPRlFwZ0h1NHRiTnA2cE5aeGdGQm5EQXo0RG9jN0FFSjdHc0VmNGlQVjgtWlF4d2RXeFlxeWYycUVGRzYwYVBOVWhqSTJaNFFFWm1TVw?oc=5",
+      "source": "Star Tribune",
+      "published": "2026-12-16T09:33:17-05:00"
     },
     {
-      "title": "Government shutdown: Short-term spending bill vote expected today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
-      "source": "Boston 25 News",
-      "published": "2026-12-15T21:55:38-05:00"
+      "title": "Trump Signs Spending Bill to Avert Holiday Shutdown as Battle Over Iran War Funding Continues",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMF81ank2TjVyMEdQUUpIMGdDWWFRTk1TUE9FZkVTZ3p5TkxKVlh3RGEwMmo5R0FZdC0ycGV3QXhlM25kNkNja0dsTjhFaE1iSFl4SFZKX3FuUmVsV1lEclZpMXRZNVkzOW43ZjE2YXJMcVlWUW5wUHByNXVrTUF4WTNoSi1FVjFWWm1oVmpQMnkyVkRoQ1E2bVhEcmFtQUdFUjFfVERIVDZxclZ6eEtUS2JVTHl4MWt4Q21DU2RCcW4xeVRJZFM0?oc=5",
+      "source": "Grants Pass Tribune",
+      "published": "2026-12-16T07:53:34-05:00"
     },
     {
-      "title": "Trump announces plans to sell US oil to China for refining at its refineries during the G20 summit in Miami",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUnlldEdub0tCVlZwVndybWMtVVgwdEpWeDA2OFhpWFNlUFYzMElyVlJTTXpCTTY2cnpFckNtcjFtbEtLeDJ6eWpBVlU2R1BjN3R4VXJ2MmJyU2JtdnlPaXozN0xyOVZvU0NhY05EWXNPN2JzVGRtLTZqQ1VMcFlQeGYxcDdMd3dkSFZGN2lac1VNcXhoZW56V2tvWXJHcGdqakhrZTdUNkxBSXFlOFlScU1pSTFjMzVzSzJkYXUzOEY3amR4WkZMTlVXN1VjTmg4TTFKVHZvVmd0VnRrckhCUzFXR0JibFBleDhYY2dHSy0?oc=5",
-      "source": "صوت الإمارات",
-      "published": "2026-12-15T14:33:47-05:00"
+      "title": "Hochul Floats Wage Insurance Benefit For Workers Impacted by AI",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3ZURWNUT21EVmJ5QlVJV1lZTlNxaldsN3I0RWZfTVVDc2o5Zko4LWY1NlJZVTlLbGc5VWJiSWloQllqUEhaSl9RYkRQOXpJTllvMnMtbnFkTW9JdExSeEJMSTZ5aGtCX2ZPWlhoZjZDQmZ5X2thakU5c05TY2pWSWxqUUI5ZEZ4ZTlES3pLTWxzWWhqdGhjU2p1WXBWdHhEVE9BcmM2amk2YUQ1THRPSGVzYW1GTk5yUGJB?oc=5",
+      "source": "Bloomberg Law News",
+      "published": "2026-12-16T06:00:00-05:00"
     },
     {
-      "title": "Oklahoma Voice: Trump signs stopgap bill to avert government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3FXNzFtOHFrZEkydVZiV003YVhIVThna0dONFF3amlET0oyVmZHU3J0R3JHaVJyd1Y4UHRpVVkyVTVRM0RiNXRxVmRkNElSbEpwdlFnaEpfczJqWDR2d2Y4TFFPNndGLTl4NmRkNEQ2MnUtWU1qSDhiZGl1RjZKQW5fZlZKbXVHT2s1VlFUc1FadXlaY2N2cHZSVjVYcV84S1FmQXN0b0lBVUpuR1dpODhUangzVTkzcXlSSWZEVGhWdi1fcFpkWER2NFR6UWduMnI2TUFmZ0g3ZDRBdzUyYUF0d0QwbTA?oc=5",
-      "source": "Duncan Banner",
-      "published": "2026-12-15T14:00:00-05:00"
+      "title": "Government shutdown averted as Senate votes to approve funding bill",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRS0zTVZSVjF0c2FuZ0d3cTRNc19ZSHAzVWZzQ3FaaXpjZW5CNWJKOHJENmZ6UUgweUZ6MXZtRG5Edlp4VEJPenRxRnU0WGtBSU1TQVlMS0FHQQ?oc=5",
+      "source": "Detroit Free Press",
+      "published": "2026-12-16T05:45:04-05:00"
     },
     {
-      "title": "House ends government shutdown, Rep. Mace supported the measure & Rep. Clyburn didn't",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0Y4LTMtZnZtcXFFaEtyaS1qSURraVlPODVHVFFLTFpUbEtRSkRNU0t4NUZmbE1ycXlVczJEemh6c2hqcHp3YWQzRi1GUHJTM21UbXlVUFRHaHFNVnJEd2M1clFHY2poTmNCajRrY3A0U0tBMGFpaXVzbFRkQXdDM1RaQUVfcGxsM1dTMTNDdTZhQWlaZ3R6SmJrQV9tQWdXSXVoYXdGT2NxMkh1OEhYbzktREpBZkwtOGVqQVVCeGZpMjN3WEJLc0dxcDNRTXlDZ00yR3RSN2FqaVJ6RXBudEdrRQ?oc=5",
-      "source": "WCIV",
-      "published": "2026-12-15T13:36:20-05:00"
+      "title": "Shutdown averted for now: What the Senate's funding deal means for Americans",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamJLQmw5TDYyLVB4YVdJaW02S0RQWkc2WENqbnUwbnFKQm95UjRsOHdtRXZvb3dDcmJYOGtqQk1XLUJLbG8zT09GWmdfODZLeEwtc3A1UWt3QmRSak9rVVZiNjljZjd1cXFKY2NTdVZ4b0Zva19GY01mYnp5ZmsyLW1OZm5OckF2R1RGM0NfSkVuRnJObjEzdHNTS1VWbTNXR3JrX3AzLTEtanotZDFRMHRwNVpHZnJMYTRtU3RESE40cGQy?oc=5",
+      "source": "WXLV",
+      "published": "2026-12-16T05:39:05-05:00"
     }
   ],
   "fiscal": {
