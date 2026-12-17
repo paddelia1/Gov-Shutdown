@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-16T18:20:51-05:00",
+  "generatedAt": "2026-12-17T06:21:08-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-13T18:20:51-05:00",
+  "windowEnd": "2027-01-14T06:21:08-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0035,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 471262.0,
+      "volume": 474836.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
-      "source": "StateScoop",
-      "published": "2026-12-16T17:15:53-05:00"
+      "title": "US DOJ warns staff against direct contact with Congress as Democrats prepare to take controlc",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUjg1ZWVOVG45M1FwZmNYSnZ0SlZpTXNKVHdNblprRDdCdHJ6dnRVal9zakJ3bHFWaTBjcF94M2plTFk0TTlRaGFDUUJEZklxeFc5aUhUTUZsS3puVDZndWNXY29lbEg5QnNKempKdVlfeVF3clhPN0FHdjkySG1SVERPVmZ5blpLSGVadkZqOG4tRkV1U0pFckd5aXVkNWx3YmYyQVhEWnBMamFoRWpkMVVxRWhTZVpIWG9IdzBkNWl4cnBKdVo2QS00dDNRTDlZYlU2amNTNDFQZExNbFJTQWdja29HVFFGcUJ5UDVR0gHuAUFVX3lxTE9SODVlZU5UbjkzUXBmY1hKdnRKVmlNc0pUd01uWmtEN0J0cnp2dFVqX3NqQndscVZpMGNwX3gzamVMWTRNOVFoYUNRQkRmSXF4VzlpSFRNRmxLem5UNmd1Y1djb2VsSDlCc0p6akp1WV95UXdyWE83QUd2OTJIbVJURE9WZnluWktIZVp2Rmo4bi1GRXVTSkVyR3lpdWQ1bHdiZjJBWERacExqYWhFamQxVXFFaFNlWkhYb0h3MGQ1aXhycEp1WjZBLTR0M1FMOVliVTZqY1M0MVBkTE1sUlNBZ2Nrb0dUUUZxQnlQNVE?oc=5",
+      "source": "Firstpost",
+      "published": "2026-12-16T21:43:23-05:00"
+    },
+    {
+      "title": "Abdul El-Sayed Supports Immediately Ending Iran War but Raises Concerns Over Financial Consequences of Government Shutdowns for Federal Employees — “I Don’t Want Us to Play Fast and Loose With a Government Shutdown”",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQcm8xVkptTkRCUU1WNDY3TEhOeGNzQXA0OTZnWWw1QWVuTEJURGN0a1dlYlNvSW5OTXd4dXJBYTRKUHFqa2ZRM0FSMU1BMFJIdUpqeTJsQ0EzTVVLWDhsMGVBMzVkdFVDQV9yNjBSVW5RTnhENUxsR0dBbGxyb21iZ2RES3VQYXozaG1hM3Z2ZFh6eXdaOEgtdUhjZmZVemtRdW0xX0NFSWpPT3M3amN3S1NwVEtfRms2WVloVFhoMU5lSktJOEFMdHJVZVg3c1hHN3FwcFlCaTFCT0pOSXlYQ2h3cGpsR0lBSnpHczZZNnFXWUV2ODFCSDJrZmc3RzEyQW5zWmxidk96YnFqNXFsc3BKcVR4YjMxeVVUWHJUNy03NXlfYUdnY01aX0duYXdlNXpXQVBydmxOWUhXQXI3M1JXZ2lxZFYtXy1wRlFXMm94TlZ6Q0M3aGdDMm5SeU5PbEpDT3BjVGhNNmt5TWZURHZfTnotU2R1d0FTcVJGTFc3amlBVHVCcXp3?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-16T21:18:23-05:00"
     },
     {
       "title": "Mitch McConnell's official portrait unveiled as decades of Senate service come to a close",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQcGZ0MjkwZWpWajRnTS1HZ2ZjRW42c3ZsdzZUWVRld1pRZlRjcXlUX2pXV0hVYnBRcFFxME1uVlZVVkthSGJWSmMyNWhGZWhtS1VoVGhsdnpPWUtSaS1MdlQxVWlObUlfUjdtcDN0bGxlemNmdXZCeXVIRmhrTHpZY0ZGOUdkV25VM1pFcFd0ZTdGaXExY2xoMVpwbUpJZ1RCbzROVDdvd2NzZlY0MTZuejBYSFAydkdDQ0F1Q2hNYVNIcHNMeUtyeThvMGVpblcxZXFHV0N4ZFZPSFlfX3pkX0x5OXU4dG9YQ0pCd1VfbE9jZUVWU3JUZVZJSjY2cmlvaVZhV2VGQ1FHaGFWbEZzZU1KdGh2OGhVcHUxN3pUY3NFNk44X1BMN3BmN3ZxT21XVlIyTldCdUw4ZDZ3SUNLM1E0d3B0b0hyWWhOQk1xZVZKZUkzNHBtOXpYMjM?oc=5",
       "source": "KATV",
-      "published": "2026-12-16T15:04:16-05:00"
+      "published": "2026-12-16T19:19:13-05:00"
     },
     {
-      "title": "Corp Fin Director Jim Moloney Recaps the Year",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM01UMV8zTlQ0MnFCR2taTll3NXBzNTFhOU9GekZxTktIem96SHQ3Y3NVdXg3LWIwT3hrUVl5MHJheVZDb29Yb0M3amVSYWNvM2VhbG4yR2ZPYzZFTkJVdVFNcVZOMlJQZ3pTeUljYTlaYkhEdFlpUHZuQnFCY3JRdUdLYmtUUQ?oc=5",
-      "source": "JD Supra",
-      "published": "2026-12-16T15:03:45-05:00"
+      "title": "Lawmakers Endorse Strong Guardrails for Job Training Pell Grants",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQWdMZVlUNHI2Q25CcVNFd1Q5NXVwbzllNUJjOWloOXJ1Z1psdTlXTUxzc1pqY2FwVElzeTJRMTZ6VXZzYkx1Q1RvYnJjWVVpbl9uQnBaNEhxZU92Zmo0TmFMX0o0NzJISjRDM3VDT0kyZ0J3S2Y2bHV4Y3hxbUZDeVNkQ0QtS3EwZWhXSGh6bTY4S1EzeGtTSVM1c2JIbkQ0U2paUngtTVdjdXRvVmp4T1NwWFdVY3EyOXJKQw?oc=5",
+      "source": "Bloomberg Law News",
+      "published": "2026-12-16T17:45:00-05:00"
     },
     {
-      "title": "New firearm policy allows guns inside Utah national park visitor centers",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjIzbXIzc3FHQkVhZkN3cFF4bkEzWlFqd20wZVg3b0syckIwNkVRR0NJZW40aWxTUXlnTTc2WGstRUtvN1h5MFhERmZkWWQ1WVpGMVA4SE45cGgtQTFQd1JIcWRsV0VyUXdqcGdNNTM4YnNlU2l0ME1jMVVBb0xPVUhrRVVHdHNlZU4zMEZsYnVSb01QdWhFMmtXQ29iZnJqQ0NfbWRRckxuSVZz?oc=5",
-      "source": "KUTV",
-      "published": "2026-12-16T12:49:53-05:00"
-    },
-    {
-      "title": "Trump returns from Asia trade talks as government shutdown reaches day 30",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNUzlmQTY0RmVIc2hrRmsxeXM4dElqV1lkN3d2ZTVkemZzVXJKNFR0SWxXcHZBeDJ6VmtYdG5WSmlkQnN0ckMyUWp0X2h2LWhjMFF2b1N3SUVyT1RqWUpzXzlCWDM3b0l3alJtLUFHb0U4aEpEbXU1eWJRcVZEaXR0RDNENkF5S1BMYWctV0hFT3piUnpxX2c0RXFpNnBPTzI0MlBIXzRBLWxkMGw0Z3l0RXF0bFlIcUVTckZPbEVER0ptN1VlUWFSVDlDd3ljVmJoQml4RmxLRVAtWmNOUGpUREVpQUVBVk8wN05sS2xLa2szZHlTYVdBZVN6ZXNSakc1VXk2Q3B5a2JzZG1Cb01XdGcxRTk2bGlkZmtpeUhVSHl3UVdteHZEWndJNFUzVzJ2Z1RvV1YyVFJ5MVQ1U1B6aEdndDlVVGQ2bVZucDZySW10VXdYbVFWU1ZXQmFoV3JYUEhR?oc=5",
-      "source": "KATU",
-      "published": "2026-12-16T11:36:57-05:00"
+      "title": "Pete Hegseth prepares to halt Ukraine aid as government shutdown looms",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWWNZcnFwemNfN1RIMlM5Tk1pQzJBZVozaEdXc1o1Rjg3Y1N5dWg3Ty0tclBvbGM5MFp5SThEYXF2aG1ad0w3RE9vZWVxNGxnQmtuaEtSSDdJdw?oc=5",
+      "source": "Detroit Free Press",
+      "published": "2026-12-16T17:43:38-05:00"
     }
   ],
   "fiscal": {
