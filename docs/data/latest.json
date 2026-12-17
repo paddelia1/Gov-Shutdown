@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-17T12:21:00-05:00",
+  "generatedAt": "2026-12-17T18:21:38-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-14T12:21:00-05:00",
+  "windowEnd": "2027-01-14T18:21:38-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -15,10 +15,10 @@
     "likelyFrom": 0.6
   },
   "consensus": {
-    "probability": 0.0132,
-    "median": 0.0154,
-    "mean": 0.0154,
-    "spread": 0.0258,
+    "probability": 0.01,
+    "median": 0.0065,
+    "mean": 0.0065,
+    "spread": 0.007,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.0025,
+      "probability": 0.003,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 480122.0,
+      "volume": 480768.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -38,54 +38,54 @@
       "source": "Manifold",
       "market": "Will a US government shutdown begin between Dec 12 and Dec 31, 2026?",
       "url": "https://manifold.markets/CalibratedGhosts/will-a-us-government-shutdown-begin",
-      "probability": 0.0283,
+      "probability": 0.01,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 2302.0,
+      "volume": 3024.0,
       "volumeUnit": "mana",
-      "weight": 0.3578
+      "weight": 0.3704
     }
   ],
   "headlines": [
     {
-      "title": "House votes to override Trump’s veto of Epstein files bill, setting up Senate vote",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS2F1S05uSm1UOFVhbkxPSVdnZUFfdW1MaUl2UWJFZ1R3VFJxbmx6QkNvOE0yazc5Vko2eUY4Qzlhc3RMeGt2S0NYb3dLNFRWSlVQTzlRekdFZlFudUo4d256bU8xYVFjei00MWlXVE4tRHU1M2NSaVlzRXdCaGlzU0tFMzJqTTFYdnZFUTdfdVFPYTJTYV9WbFBDZi1DWjlKZjFsQzVFN3ZBR1o5UVd2R05JRl9qUEZlVF9laENETDRjdnBrSTJhNVdTTFhvR2RIck84U2xqRQ?oc=5",
-      "source": "KTAR News 92.3 FM",
-      "published": "2026-12-17T11:49:45-05:00"
+      "title": "Military families in Jacksonville turn to food assistance amid rising costs",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEZub1JWNGJiUXBVMFk3WE16cDJOMHg5T2U5dndmWlhMWkhkMjZrV3JleWZFVHhjUXU5VnlybGgzV2VUVmxQbGYweHFyZlI1RzFHMzNZNUl2T2JXRmtibXpYRVlsSUxJSkVWWWE4bzEyaDJEcy1OTzlzRUVVTU1NYllVNEh3NHpPNUlhMlVpN0M0MG1jc2VJanBYYXZaZVRVMFFNc1FaTXhlUWY5YXVoM2p6RDhWeXRQcjM5dE8yVzg?oc=5",
+      "source": "News4JAX",
+      "published": "2026-12-17T18:14:19-05:00"
     },
     {
-      "title": "Mayor Kate Gallego talks top issues in the Valley, including data centers",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnpiSWhXVV9GYkMtMW8yVlYxRTI1a0dNQWxPXzZDYVVpRUhZZG9pcmpyY205dVlJV25lREpnWUV4eFhWU1hPcnJKdW80M1h0LVFfTThsMmhSWE9PUDBuWGI4YVNGSmdBTmR5ekwzQnFDWUdOc0FuSkZMQm41S2hSbFRwODNaOFlKN1QwQzFDTGJGQWtYVUJnS08yS2Z1N3ZZMm9pYmpZWXVBUWstaDRkM2dXNHdRRERYWjJSanBZdHhiOTB4TTlOSDZWVXc?oc=5",
-      "source": "KTAR News 92.3 FM",
-      "published": "2026-12-17T11:21:22-05:00"
+      "title": "Success or Failure? Sizing Up the 119th Congress",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVZBUVFDWnRnUlJZYmpJV3doenAweGIyejRtTm0xSWdjNHB5YzNOQWFsak1GWG01cE1KUTRtb2wyOEltbVE0LWRCTlRhSUlMeTl2cTNJelNpYUpHR3p6UFFDSnZ5QW10dXZfS20yWWlqYWxKZ29SYml5Q2I3cVloX05HVXhlWGR6WldkbGRPaVo3dUdZeWJ5RXF0cXBnWTQwWUg4?oc=5",
+      "source": "National Review",
+      "published": "2026-12-17T16:27:59-05:00"
     },
     {
-      "title": "AZ Political Podcast: How 2026 will impact the future of politics in Arizona",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV2RKcWVxQlh4YzRWSDNMZGJqSndQNEx0NkRsNzVaTFRPOWY4N0NsQ0R4MThnb1VOcklYNWFPQm9XZGJNbzA5QXJYZWlKZFdYOFhUcEtUU2xhRGwtc0d3dUhqQ3Etb0RRRE42VmVjSlJBV25zdnJVTHVlTFpXSlVVOHBRQ0l1dXVSVThYNGMySWZ1N2x1SWZtbDhZX2Y2QUdtby1FYm8zbzdDV2FxdTE4YmF5dmNKRHY3eVN6Y29mTlFocWg1SjZKWFBmZkxsRl9C?oc=5",
-      "source": "KTAR News 92.3 FM",
-      "published": "2026-12-17T10:59:00-05:00"
+      "title": "GOP races to pass bills before January, Lutnick to testify on Capitol Hill – The Hill | NEWSNATION",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnBpQlRJaTFMbG5EdzhZR2VfSGgxMEpGM1NPeVNGTGdlclMzV2NENDBTUWdwNkZiTmNaQ2FZTkJjTWF5UTRlMEhIdG84MWJScFdlUjd3aERqT0U1eGgxS0tsVXFGMXQ3MlVYT1d1eFNtcmNXbnFyM3d6TGxDV3VBY20yUUpWZnJHQ1lMUlpkN2ZCWGJVWDA1U2h1LTRQYV9YZUx4VnhUbUJUbUQ1ODE1WlQwLVdwbWxhUEY1OXRKVmtMWThBY05XUzZ2RWFKeml0S2UwTNIB2gFBVV95cUxOZ0FZWmNER2I3YURFYkh2bVFWNUlRandlQkNmbmpDYTFqRTlMRDRLSDYxNFhfbWl3VDBpVTBnSGFmZ0NmbjhqUHlaYXZjcjI4WkxnTmVBcDZNOEQwLXk2REtVNTBzNmdjeWk1ZGMxTXpXYjUtaVRvRXdDMmtiVm55cnQtRy1XTmkzZU5jUC1MUHl5Q2JMTTc1V1F1TEFLT3Rpa09CVFdrRDZkdTU3OGdGbUo5LXVqVkVkR1JzQUJEc1dUT09YR21UeU1SWlU5VjUwS25ibjFLSUxFQQ?oc=5",
+      "source": "The Hill",
+      "published": "2026-12-17T14:21:00-05:00"
     },
     {
-      "title": "Employment of working-age population contracting",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1Fqd0RHZERocDZud21CcDhxbXdyYmRJWVJvUG93SUxkeUJYTEtmeFFiQkYwbDZQQW0wVzE5ejNwd1g0STNjU3dSOVpablpoaHV5bS1aaHNGVTk4Q3N4amlieWk4bGVYdTJMZHFpMnhvMXkxVHRoSGxWVXBnWExDd01zUDd4QnR6azI1VEVGWmp3V0g0TUZiSTNsZWtuUTBpRkxCQUNfMzhJZXl6MTVFblJWbzl2dmJ5TmJ2N1NB?oc=5",
-      "source": "St. Cloud Live",
-      "published": "2026-12-17T07:18:34-05:00"
+      "title": "Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1YxekZuZjNubC1TOXIzUTB4ZXAyS3lQU3dKd0VkYUxuQ3pYSEdwanFzWUdwcHBCaUsxNXFoVTZINUFFTGljUDRtaEVod1lCLWVCaUxmZXE3WWE5OEl4QmRwODFNQ0c4MEZIcUlab21tQWJXUFJLSDQ2ak93VTdJWVA5UGNyWVFIS0xZbDZKVTFrZWJqcjkxcmxMeVppbDNGUTR1YnU5bVQwRHJtb2NEWlhaVl93TWE0ZEFj?oc=5",
+      "source": "KVNU News Talk",
+      "published": "2026-12-17T12:06:40-05:00"
     },
     {
-      "title": "President Trump unexpectedly vetoed a bill to make Epstein's files public.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0swa0NWczBQTk9hX2xCMXVDZ0xnQ3FLbDc2b2RsU3pjWXp0em8ta0VSZFF1TFdLMVpNTjRXWnV5WEJvdnZMd0ZQd1N4bWg2QTFRaFM4VWZvQTJjTDdYV0dMMi04SVhrNXhzZU1ES2tISThnN0xhNFFKeW92Snp3N3VxMUdwWi1ZLWgxNXl5Z1kwWEN6b2dv?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-17T04:58:34-05:00"
+      "title": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nb2VkY3NnMlRlQ01YcnlaNnVMYWR5UjVCRDJEMTNVTC1ZcC1XWEdFbXNJajZCR3BJamsyRjBaQ2dZRV92dEU1eHgxS2E2eU82NGpxcVE3ZzVzV3I5TGo1c3VRaXo5WkNnWnlJREY0OEh6MVhJaS0w?oc=5",
+      "source": "American Council on Education",
+      "published": "2026-12-17T08:07:30-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40888775757971.03,
-    "debtDate": "2026-12-15",
+    "debtTotal": 40863725428295.45,
+    "debtDate": "2026-12-16",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40686563000000.0,
-    "headroom": 417433000000.0,
-    "limitDate": "2026-12-15",
-    "cash": 935705000000.0,
-    "cashDate": "2026-12-15"
+    "debtSubjectToLimit": 40662379000000.0,
+    "headroom": 441617000000.0,
+    "limitDate": "2026-12-16",
+    "cash": 924399000000.0,
+    "cashDate": "2026-12-16"
   },
   "skipped": [
     {
