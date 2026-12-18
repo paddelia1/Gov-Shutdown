@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-18T12:21:09-05:00",
+  "generatedAt": "2026-12-18T18:20:44-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-15T12:21:09-05:00",
+  "windowEnd": "2027-01-15T18:20:44-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 480772.0,
+      "volume": 481847.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Trump’s latest spending bill includes changes beyond government funding",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT29JNmNVUHF5YlEtYldVbkFPdy1xOVA3N3g3c0M3NnRuZzhhZ0VpMzhvZ1RZRzRMeGsyWGd3bjNUbnNQdHFTQnRpVTlYVmdwN3JsSG9PQ3dEaTlFZ1ZsR2RvVDZVcjRCMXlyMENfNzBIRlJOYnlvQVRzSlBCbXNObU9TbkxxWjhPTzlST01lRDhZLTRjTWhyU1I3TQ?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-18T10:40:00-05:00"
+      "title": "Social Security Shortfall Could Cost VA $8.9B In Benefits, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXItQkNhN0NHcTgtOGxId1NLVGowTFlWRjFfNUZOXzZPN0tXcnVpSy1JcXJPMi1yZ2Y0UkM4UnZjRmY1UjR1TFYxNkZQTGlleDlhSTRldWczWjQwMUFObHVKZFAtdlkwRUsyakxFTFVKSDFQSkpYdXhQdGpUakVJTXpsSGZBSllDY2ViSWY5MmI4TWxud1BxUmhIbmdYVWNlTFNibtIBugFBVV95cUxPYS1vVE5rTmxTNmZUMnQxZzQzM0o5ZWhFWUpQN1V3OEdSQXVSMFpxNXVRMm5uN0VLS190SXQ3ZWgzaVdEWTlQYml6bjJIRkRldkl4ZWFldm9iR0pVN2ZmazZuQ3JuWHlvY1BWQXZFOXB3cEJCdWxFQ3VCblNkLW0wR3JveWtQOElxa2lMMWw5YUZRWG1kSjBSQk9IUVJfWlNObEVKa3lFNXd4ZnB0ZVozTzIwQkwzTl9ZakE?oc=5",
+      "source": "Patch",
+      "published": "2026-12-18T16:56:40-05:00"
     },
     {
-      "title": "House Ethics Committee refers TN rep. to DOJ for allegedly violating campaign finance laws",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbkJLT1VlX2V0eUM3RUEtVWJkZ1BFUS1GbVNZaGFxQm8ybmZSQUM2SDZrZ3RaZGM2aEUtQTRQdUJaRUZOYkMwbFFzZzc3bzE5S2ROU3doZFRzRGFyVkN5X3FlQVVmOHRjcWc4eU04NWNRTXdBbFdYZVpxSmRoaWViQWtrRG13YjY5dGNLb180NG1BSXFRS3JONVRaNVJfbW5XbklWNVJNRE01akxZTXFOQjJDS294OUdLcG1CSGhWNXBzZ05iYm51dHpZTnFZdkJUa0lSSEo1X1I2c3h6UU96WUp2c0MyRFFZek5ELTB0OHhqcUxxRkZHaEJFbXUtU21IY21mTFA0RWRQaUFnRExFUGhYMDdwbmJiZXAwZEd0azJTNFFpRXJF?oc=5",
-      "source": "13WHAM-TV",
-      "published": "2026-12-18T10:02:38-05:00"
+      "title": "Congress passes first farm bill in years, delaying new costs for states running SNAP",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmR5MVlVamEzX3R4a0c4UVpSMUIwRU5jRjRQLV9QRU5RbFpMek1SVnppNDk2dWZVU1NGcF85eVo4LVY1d3hic2FxNVpJeWVJeTZRYTRwWEJlQ3pXa0VQVmphclA4YmxVT1VPbU5OU0xVNld2ejI5bFRJUVUtRkVnOTNzdWM3M3FNVUs0dDA4STQ0RGROYlB2TllwRk1Zend1aUd2Q1RxekJhNVN3QmJrU0xocG94MlNET3lV?oc=5",
+      "source": "KOKI FOX 23",
+      "published": "2026-12-18T16:37:09-05:00"
     },
     {
-      "title": "Government shutdown could impact Christmas flights. Here's how",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yekx1eXJjR2xVTG9jT2hlT3p0VUhBbW94cVhGZnp6eVMzSzl5RDNFc1k5SGR1M2RiNkpvendZdl9ZTHhjSk1mNzBlYnpyTnBXZmZ6cGpxbGRySlN1NUNN?oc=5",
-      "source": "Lakeland Ledger",
-      "published": "2026-12-18T08:04:57-05:00"
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFNEem12Z3hMUnROcl9KUDBubkYxSmhvcVdLU1VTdWU2R01EQ09PVEZrVlVGYzFyT0hEQ0lvOHE1UWZlWGxIem85QzFBS1hYbURKV3pTdUltRXVacFJCc2IzVGt5SkNhNU9NRGhRYzFVaTdEaFkzYURQMW5oSGxTUF94SlpzQkNqX3hpWlg0TU9pc2cyNnFVNERjWlRnRUZYSHM3SzdoLVF6TjFUcjJfaWhPSENxT2dORVHSAboBQVVfeXFMTThTRHptdmd4TFJ0TnJfSlAwbm5GMUpob3FXS1NVU3VlNkdNRENPT1RGa1ZVRmMxck9IRENJbzhxNVFmZVhsSHpvOUMxQUtYWG1ESld6U3VJbUV1WnBSQnNiM1RreUpDYTVPTURoUWMxVWk3RGhZM2FEUDFuaEhsU1BfeEpac0JDal94aVpYNE1PaXNnMjZxVTREY1pUZ0VGWEhzN0s3aC1Rek4xVHIyX2loT0hDcU9nTkVR?oc=5",
+      "source": "WSMV",
+      "published": "2026-12-18T16:03:24-05:00"
     },
     {
-      "title": "No government shutdown, but federal workers are still wary",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
-      "source": "News From The States",
-      "published": "2026-12-18T07:28:20-05:00"
+      "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY2xIYVdFNUdCYUpFaGFXYmpQc2ZFb081RkROX1JiUVdaN1hXeENiRV80aW9oY2EzTlZPUmhhb1N0S19BZ1RMSGNvR3Z5N0NvclVnM2NxR3o2Z0dPblN4eXUwX1lEZXM4NnBEVVBRMG9xOXRDM3p1Z1UzaElILWw4RS1NVHVsNDhZek83VGtxR1pTR0Y1Y2pDcnhFYU1pb0wyVGhoQTF6eHVrMXF0akUwb3JIQjUzOWlCc2RpZ2t2aUNjOUVCbDhZaw?oc=5",
+      "source": "Chronicle Telegram",
+      "published": "2026-12-18T15:58:09-05:00"
     },
     {
-      "title": "GOP knives out for top Republican who defied Trump",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jeWt1T2ZEUVVaNlFncF9ieExHbXJ6M3JQSmdrTmM3eEFtRzRvVXU4UXZMajA2TW05TWhqWEtQcmRGUW5SZFBoMkJFNFZ2cUZUaFdNbHBLZw?oc=5",
-      "source": "AlterNet",
-      "published": "2026-12-18T06:57:00-05:00"
+      "title": "The Biggest Wins and Losses for Travelers in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWtReVEzdHFHOXJIbmtqZkNXRGE5aFpYclREZzY1ZzRMc1U1bnJpRDJpakdyNC1aa0FZSVNZWlhVNlhna3Z6SUZoTlp4TVEzQ09HVEtySmtIWmZOdm1lazJHaHgxR05vNmtpT0dQZWRkNVgtT0ZOOWV5blhJUkpKdzhB?oc=5",
+      "source": "AFAR",
+      "published": "2026-12-18T15:14:09-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40863725428295.45,
-    "debtDate": "2026-12-16",
+    "debtTotal": 40859375553777.73,
+    "debtDate": "2026-12-17",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40662379000000.0,
-    "headroom": 441617000000.0,
-    "limitDate": "2026-12-16",
-    "cash": 924399000000.0,
-    "cashDate": "2026-12-16"
+    "debtSubjectToLimit": 40655337000000.0,
+    "headroom": 448659000000.0,
+    "limitDate": "2026-12-17",
+    "cash": 902930000000.0,
+    "cashDate": "2026-12-17"
   },
   "skipped": [
     {
