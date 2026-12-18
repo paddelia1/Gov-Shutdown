@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-17T18:21:38-05:00",
+  "generatedAt": "2026-12-18T06:21:31-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-14T18:21:38-05:00",
+  "windowEnd": "2027-01-15T06:21:31-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.01,
-    "median": 0.0065,
-    "mean": 0.0065,
-    "spread": 0.007,
+    "median": 0.0062,
+    "mean": 0.0062,
+    "spread": 0.0075,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,7 +28,7 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.003,
+      "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
       "volume": 480768.0,
       "volumeUnit": "USD",
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Military families in Jacksonville turn to food assistance amid rising costs",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEZub1JWNGJiUXBVMFk3WE16cDJOMHg5T2U5dndmWlhMWkhkMjZrV3JleWZFVHhjUXU5VnlybGgzV2VUVmxQbGYweHFyZlI1RzFHMzNZNUl2T2JXRmtibXpYRVlsSUxJSkVWWWE4bzEyaDJEcy1OTzlzRUVVTU1NYllVNEh3NHpPNUlhMlVpN0M0MG1jc2VJanBYYXZaZVRVMFFNc1FaTXhlUWY5YXVoM2p6RDhWeXRQcjM5dE8yVzg?oc=5",
-      "source": "News4JAX",
-      "published": "2026-12-17T18:14:19-05:00"
+      "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1IzRlJDZFdlUkhZRnVqcExZVXdXODJjRUZfODBRY01HeHRJVUllaEYxZjhwSFJISFB1NnZFUm5SejJfWlNMX3g2bXFpVmFhcFJEVXozZm4zYVU5VXZ4bUctQ254UEtxcENxOFFxTmtoSXp0OFJpYVVGREpMYVBQZTdkTlFyRE1IZkUtaEFuS29OR1d0LWh4UXZSUEVuQQ?oc=5",
+      "source": "Axios",
+      "published": "2026-12-18T05:00:22-05:00"
     },
     {
-      "title": "Success or Failure? Sizing Up the 119th Congress",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVZBUVFDWnRnUlJZYmpJV3doenAweGIyejRtTm0xSWdjNHB5YzNOQWFsak1GWG01cE1KUTRtb2wyOEltbVE0LWRCTlRhSUlMeTl2cTNJelNpYUpHR3p6UFFDSnZ5QW10dXZfS20yWWlqYWxKZ29SYml5Q2I3cVloX05HVXhlWGR6WldkbGRPaVo3dUdZeWJ5RXF0cXBnWTQwWUg4?oc=5",
-      "source": "National Review",
-      "published": "2026-12-17T16:27:59-05:00"
+      "title": "Whipps Signs FY 2027 Budget With $6.5 Million in Cuts, Proposes Supplemental Funding",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWtsQmZySHdMOFlFeHdmczgyWlFXdV81RGhiVVV1OUZxbm1WamxFZEVMaU9Ra3dOb242N25hYW0xNmFJOXJXbWJ1dGQzaWMtM2I2N08yelN5bzhadDRvd2pQYk5MLUNMTlFtVkhXZ0xjd0lyaGhST0xTdldMM2pudGc3enVWNl9McERseDRzNThHb0N0UG5ZcVRVS3FXSHZlcE9ScFpiRVdtdzA?oc=5",
+      "source": "Island Times News",
+      "published": "2026-12-18T01:30:28-05:00"
     },
     {
-      "title": "GOP races to pass bills before January, Lutnick to testify on Capitol Hill – The Hill | NEWSNATION",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnBpQlRJaTFMbG5EdzhZR2VfSGgxMEpGM1NPeVNGTGdlclMzV2NENDBTUWdwNkZiTmNaQ2FZTkJjTWF5UTRlMEhIdG84MWJScFdlUjd3aERqT0U1eGgxS0tsVXFGMXQ3MlVYT1d1eFNtcmNXbnFyM3d6TGxDV3VBY20yUUpWZnJHQ1lMUlpkN2ZCWGJVWDA1U2h1LTRQYV9YZUx4VnhUbUJUbUQ1ODE1WlQwLVdwbWxhUEY1OXRKVmtMWThBY05XUzZ2RWFKeml0S2UwTNIB2gFBVV95cUxOZ0FZWmNER2I3YURFYkh2bVFWNUlRandlQkNmbmpDYTFqRTlMRDRLSDYxNFhfbWl3VDBpVTBnSGFmZ0NmbjhqUHlaYXZjcjI4WkxnTmVBcDZNOEQwLXk2REtVNTBzNmdjeWk1ZGMxTXpXYjUtaVRvRXdDMmtiVm55cnQtRy1XTmkzZU5jUC1MUHl5Q2JMTTc1V1F1TEFLT3Rpa09CVFdrRDZkdTU3OGdGbUo5LXVqVkVkR1JzQUJEc1dUT09YR21UeU1SWlU5VjUwS25ibjFLSUxFQQ?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-17T14:21:00-05:00"
-    },
-    {
-      "title": "Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1YxekZuZjNubC1TOXIzUTB4ZXAyS3lQU3dKd0VkYUxuQ3pYSEdwanFzWUdwcHBCaUsxNXFoVTZINUFFTGljUDRtaEVod1lCLWVCaUxmZXE3WWE5OEl4QmRwODFNQ0c4MEZIcUlab21tQWJXUFJLSDQ2ak93VTdJWVA5UGNyWVFIS0xZbDZKVTFrZWJqcjkxcmxMeVppbDNGUTR1YnU5bVQwRHJtb2NEWlhaVl93TWE0ZEFj?oc=5",
-      "source": "KVNU News Talk",
-      "published": "2026-12-17T12:06:40-05:00"
+      "title": "Martin Luther King Jr. Day Luncheon Set",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS0YzeUQ0clJIb0hTakZ3UW9aSzVsb2NpbS13ZnBjR0lyQVFaYnRqckFSeWRrRE1EanBid3g2UUhLNzdMRV8tbXgydGtxb09ncUtmRTNHWEVvMGxJUnZ1a0FJb3hFeDQ4TjJILWhwWFhNVFJrUTY0cGNUbVZSNHJ0UW81RWFBR0RDME1fOXBmcGRER0JpOXNxMjBrdHZ2M0hYSXFORnJHSkpCZ2Z2eDY2Rks2RzhzZzVlSGwyRTl4TG1SM2s0aEc2a3N0SUJkZFo3RHdnMkgtcw?oc=5",
+      "source": "Bar Harbor Story | Carrie Jones | Substack",
+      "published": "2026-12-17T21:17:31-05:00"
     },
     {
       "title": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nb2VkY3NnMlRlQ01YcnlaNnVMYWR5UjVCRDJEMTNVTC1ZcC1XWEdFbXNJajZCR3BJamsyRjBaQ2dZRV92dEU1eHgxS2E2eU82NGpxcVE3ZzVzV3I5TGo1c3VRaXo5WkNnWnlJREY0OEh6MVhJaS0w?oc=5",
       "source": "American Council on Education",
-      "published": "2026-12-17T08:07:30-05:00"
+      "published": "2026-12-17T21:04:57-05:00"
+    },
+    {
+      "title": "Shawanda's Story: The Financial Struggle is Real",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wa2toNTNNUkZQUzZUTzRJSlpqUW11SkVSTUUwNmJPRmhRZHFfWFIwbnNmS25LeFdINUhob04tbzlYcjhHMkVSNkxha2x3cnRyYVdYQ1o1TmVDVGp5N05KcGhVRDhaT2c1UEc1eW4zSHpKQWFSaUFWLXpITW8?oc=5",
+      "source": "Breast Cancer.org",
+      "published": "2026-12-17T18:17:31-05:00"
     }
   ],
   "fiscal": {
