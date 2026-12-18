@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-18T06:21:31-05:00",
+  "generatedAt": "2026-12-18T12:21:09-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-15T06:21:31-05:00",
+  "windowEnd": "2027-01-15T12:21:09-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 480768.0,
+      "volume": 480772.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1IzRlJDZFdlUkhZRnVqcExZVXdXODJjRUZfODBRY01HeHRJVUllaEYxZjhwSFJISFB1NnZFUm5SejJfWlNMX3g2bXFpVmFhcFJEVXozZm4zYVU5VXZ4bUctQ254UEtxcENxOFFxTmtoSXp0OFJpYVVGREpMYVBQZTdkTlFyRE1IZkUtaEFuS29OR1d0LWh4UXZSUEVuQQ?oc=5",
-      "source": "Axios",
-      "published": "2026-12-18T05:00:22-05:00"
+      "title": "Trump’s latest spending bill includes changes beyond government funding",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT29JNmNVUHF5YlEtYldVbkFPdy1xOVA3N3g3c0M3NnRuZzhhZ0VpMzhvZ1RZRzRMeGsyWGd3bjNUbnNQdHFTQnRpVTlYVmdwN3JsSG9PQ3dEaTlFZ1ZsR2RvVDZVcjRCMXlyMENfNzBIRlJOYnlvQVRzSlBCbXNObU9TbkxxWjhPTzlST01lRDhZLTRjTWhyU1I3TQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-18T10:40:00-05:00"
     },
     {
-      "title": "Whipps Signs FY 2027 Budget With $6.5 Million in Cuts, Proposes Supplemental Funding",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWtsQmZySHdMOFlFeHdmczgyWlFXdV81RGhiVVV1OUZxbm1WamxFZEVMaU9Ra3dOb242N25hYW0xNmFJOXJXbWJ1dGQzaWMtM2I2N08yelN5bzhadDRvd2pQYk5MLUNMTlFtVkhXZ0xjd0lyaGhST0xTdldMM2pudGc3enVWNl9McERseDRzNThHb0N0UG5ZcVRVS3FXSHZlcE9ScFpiRVdtdzA?oc=5",
-      "source": "Island Times News",
-      "published": "2026-12-18T01:30:28-05:00"
+      "title": "House Ethics Committee refers TN rep. to DOJ for allegedly violating campaign finance laws",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbkJLT1VlX2V0eUM3RUEtVWJkZ1BFUS1GbVNZaGFxQm8ybmZSQUM2SDZrZ3RaZGM2aEUtQTRQdUJaRUZOYkMwbFFzZzc3bzE5S2ROU3doZFRzRGFyVkN5X3FlQVVmOHRjcWc4eU04NWNRTXdBbFdYZVpxSmRoaWViQWtrRG13YjY5dGNLb180NG1BSXFRS3JONVRaNVJfbW5XbklWNVJNRE01akxZTXFOQjJDS294OUdLcG1CSGhWNXBzZ05iYm51dHpZTnFZdkJUa0lSSEo1X1I2c3h6UU96WUp2c0MyRFFZek5ELTB0OHhqcUxxRkZHaEJFbXUtU21IY21mTFA0RWRQaUFnRExFUGhYMDdwbmJiZXAwZEd0azJTNFFpRXJF?oc=5",
+      "source": "13WHAM-TV",
+      "published": "2026-12-18T10:02:38-05:00"
     },
     {
-      "title": "Martin Luther King Jr. Day Luncheon Set",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS0YzeUQ0clJIb0hTakZ3UW9aSzVsb2NpbS13ZnBjR0lyQVFaYnRqckFSeWRrRE1EanBid3g2UUhLNzdMRV8tbXgydGtxb09ncUtmRTNHWEVvMGxJUnZ1a0FJb3hFeDQ4TjJILWhwWFhNVFJrUTY0cGNUbVZSNHJ0UW81RWFBR0RDME1fOXBmcGRER0JpOXNxMjBrdHZ2M0hYSXFORnJHSkpCZ2Z2eDY2Rks2RzhzZzVlSGwyRTl4TG1SM2s0aEc2a3N0SUJkZFo3RHdnMkgtcw?oc=5",
-      "source": "Bar Harbor Story | Carrie Jones | Substack",
-      "published": "2026-12-17T21:17:31-05:00"
+      "title": "Government shutdown could impact Christmas flights. Here's how",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yekx1eXJjR2xVTG9jT2hlT3p0VUhBbW94cVhGZnp6eVMzSzl5RDNFc1k5SGR1M2RiNkpvendZdl9ZTHhjSk1mNzBlYnpyTnBXZmZ6cGpxbGRySlN1NUNN?oc=5",
+      "source": "Lakeland Ledger",
+      "published": "2026-12-18T08:04:57-05:00"
     },
     {
-      "title": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nb2VkY3NnMlRlQ01YcnlaNnVMYWR5UjVCRDJEMTNVTC1ZcC1XWEdFbXNJajZCR3BJamsyRjBaQ2dZRV92dEU1eHgxS2E2eU82NGpxcVE3ZzVzV3I5TGo1c3VRaXo5WkNnWnlJREY0OEh6MVhJaS0w?oc=5",
-      "source": "American Council on Education",
-      "published": "2026-12-17T21:04:57-05:00"
+      "title": "No government shutdown, but federal workers are still wary",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
+      "source": "News From The States",
+      "published": "2026-12-18T07:28:20-05:00"
     },
     {
-      "title": "Shawanda's Story: The Financial Struggle is Real",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wa2toNTNNUkZQUzZUTzRJSlpqUW11SkVSTUUwNmJPRmhRZHFfWFIwbnNmS25LeFdINUhob04tbzlYcjhHMkVSNkxha2x3cnRyYVdYQ1o1TmVDVGp5N05KcGhVRDhaT2c1UEc1eW4zSHpKQWFSaUFWLXpITW8?oc=5",
-      "source": "Breast Cancer.org",
-      "published": "2026-12-17T18:17:31-05:00"
+      "title": "GOP knives out for top Republican who defied Trump",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jeWt1T2ZEUVVaNlFncF9ieExHbXJ6M3JQSmdrTmM3eEFtRzRvVXU4UXZMajA2TW05TWhqWEtQcmRGUW5SZFBoMkJFNFZ2cUZUaFdNbHBLZw?oc=5",
+      "source": "AlterNet",
+      "published": "2026-12-18T06:57:00-05:00"
     }
   ],
   "fiscal": {
