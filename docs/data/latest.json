@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-19T12:20:43-05:00",
+  "generatedAt": "2026-12-19T18:20:53-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-16T12:20:43-05:00",
+  "windowEnd": "2027-01-16T18:20:53-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,6 +47,12 @@
   ],
   "headlines": [
     {
+      "title": "TSA video: Secretary Noem blaming Democrats for government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10azUyT1FoTlNNX1lUUG1WY2NoVXdsVHVmcElyWUUzOWxBOWlUVjY0enQtUlowSEcwT0M1LUZzTGloSHpVOU1JUG5TcjFwclhvaV9FNE04ZmdINHVnN05J?oc=5",
+      "source": "Oak Ridger",
+      "published": "2026-12-19T10:39:47-05:00"
+    },
+    {
       "title": "Letter: Government shutdowns are a well-worn card",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEpJRkRpTGJaSTBPTGNZUUxZc0lVeXRFWlNINDZ4cGJPcFFSRDZJTVliN0xlOUNfa3lkMTFiWXRzNFdVMDduM1dOSzRpRjR4SlMzSE1ZRWJkZEFiRUgzYVEtRDFkdnJ2TEItT01fa1RaeHNfc2VzajRuMXIwWDhmZFVyOS1GYm1sak9MN0xmbThpMF9Fb2NFbE9HbmZPZw?oc=5",
       "source": "Grand Forks Herald",
@@ -57,12 +63,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YdlRSNVJwVDIxZm10blJtNjZtR3NCa1FKb1JYdHNyekRXc0N6Zl81LUIxbWNXMGxZOEhLTVRMWmtlc2hsUTRTRUJ2bGJNUGwtS2JUQW52T2FYcFY1REhuMW5JNjFNaVFQc0JUMmpxNDdDOFJwb0E?oc=5",
       "source": "PBS SoCal",
       "published": "2026-12-19T06:17:53-05:00"
-    },
-    {
-      "title": "Americans oppose the tactics ICE is using to enforce immigration laws by 2:1 margin: Poll",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFphVi1KT0QwdkJtSWFXa0EtbFduNkMxb093SFVnRnZoWWNWX0pQNFhTY3RMZFJIQkRZV3NxZVN6SnhjM0tDM1MyWHJGWjhaOWFOVjRqYVptdUNGWmRiMERUS0NOeGR1alZOaVZkeUE5bDF6OU5MeWxwZnVKN1RXUlFsTTI4d3pZUXNqNFEyOTNOV0VKTll0T2xpT2llZmpjaUJzZDUxUQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T06:05:49-05:00"
     },
     {
       "title": "House passes bill to fully fund DHS through May 22; top Democrat says 'dead on arrival' in Senate",
