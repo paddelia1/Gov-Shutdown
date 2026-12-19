@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-19T06:21:09-05:00",
+  "generatedAt": "2026-12-19T12:20:43-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-16T06:21:09-05:00",
+  "windowEnd": "2027-01-16T12:20:43-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 484487.0,
+      "volume": 487942.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,6 +47,24 @@
   ],
   "headlines": [
     {
+      "title": "Letter: Government shutdowns are a well-worn card",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEpJRkRpTGJaSTBPTGNZUUxZc0lVeXRFWlNINDZ4cGJPcFFSRDZJTVliN0xlOUNfa3lkMTFiWXRzNFdVMDduM1dOSzRpRjR4SlMzSE1ZRWJkZEFiRUgzYVEtRDFkdnJ2TEItT01fa1RaeHNfc2VzajRuMXIwWDhmZFVyOS1GYm1sak9MN0xmbThpMF9Fb2NFbE9HbmZPZw?oc=5",
+      "source": "Grand Forks Herald",
+      "published": "2026-12-19T08:13:40-05:00"
+    },
+    {
+      "title": "Nvidia CEO testimony and shutdown fight loom over Congress",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YdlRSNVJwVDIxZm10blJtNjZtR3NCa1FKb1JYdHNyekRXc0N6Zl81LUIxbWNXMGxZOEhLTVRMWmtlc2hsUTRTRUJ2bGJNUGwtS2JUQW52T2FYcFY1REhuMW5JNjFNaVFQc0JUMmpxNDdDOFJwb0E?oc=5",
+      "source": "PBS SoCal",
+      "published": "2026-12-19T06:17:53-05:00"
+    },
+    {
+      "title": "Americans oppose the tactics ICE is using to enforce immigration laws by 2:1 margin: Poll",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFphVi1KT0QwdkJtSWFXa0EtbFduNkMxb093SFVnRnZoWWNWX0pQNFhTY3RMZFJIQkRZV3NxZVN6SnhjM0tDM1MyWHJGWjhaOWFOVjRqYVptdUNGWmRiMERUS0NOeGR1alZOaVZkeUE5bDF6OU5MeWxwZnVKN1RXUlFsTTI4d3pZUXNqNFEyOTNOV0VKTll0T2xpT2llZmpjaUJzZDUxUQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-19T06:05:49-05:00"
+    },
+    {
       "title": "House passes bill to fully fund DHS through May 22; top Democrat says 'dead on arrival' in Senate",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1k1bjZ2dVNMVGpDaDFWQVpYcWFzODBqbmVrRmN1bHA3c3pBV1B3M0J3b1BYUjF2aWRBVE1HY05FOHpla0I5cjJRbmJIUkZHY29iTHp1LUlvcEZVZHlxR2pqeEJBNUlGWTNGWVdqcjF1LTAyWWJRZ0FKc2tadk5pajNHT0dyaEI3SzhfQWZvVG9pSjQ1QVh30gGcAUFVX3lxTFBwMlNTY0hPQlJTNmNsWV9BN2JqZGVUOGUxUjdzeE94MkR2MWJ3YmlRTkdMbUI0M3JldFZCaE1RRnp3WmNmcnowczZTLWw0alhyc081RHRyT2NTeVc0dlNsT1EtT3lFYmFvNXJIcmxldk1uWlRnLUJ0ZzlHV0NtNnZEMmtKTWtPUE5RVVB3bldtRnlCMDdJOU01NkFMWA?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
@@ -57,24 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "published": "2026-12-19T03:40:07-05:00"
-    },
-    {
-      "title": "Senate Struggles to Pass Megabill With Just Days Until Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjQzZkNxeTNXOHMzeHpaU3U4Q0JNcXN3UXJDcC1SalpUeWU3VWJHVFR1TDlONnJoTkVlQ3N2RlVodFVWcVBrZHF5SWREVE9qWlFCNEpNQ2xaVnZWcXYtX0JSMGptWGtEanQxekhmN1ZhejZiaExGNFdNZGZ5ZHNGdUdRQ2xJVmpvdUk0TTZmbTNSTGlCcmZRWGl0UGoyWmhBNW5ES3JmQUZiZ2py?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-18T20:53:35-05:00"
-    },
-    {
-      "title": "The US Senate passed a $1.4 trillion agriculture bill.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3JBbUZMRmZrQ1ZCUDVxQjZLZGtlNkhzYklIM3VwcFRtZVpsUVVuc0FFQ0JmNmlZZVdNS281UjlRS0k1R1lhUVdHZHRGZVVWVmc2elFmUVFfV1RycUlZNjYzakhXbFRGb2tiS1lQMVpEb2UtTkhpX05uUnREdmpIRmh6UHdacHZnUGs1MUJsS04tLVZLVlE?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-18T20:13:52-05:00"
-    },
-    {
-      "title": "The race in Congress to avoid a government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QblNBS1Bvd1BMcGhLeEJRMW03c29NY1dmR05DVnROMnZUMk5MNFlLREE4NWw0V3JjMnhJYk1vaFpEcEhKLVEzX2E3Nm1UNkt5d0tWWEJqb2xXYno0YjNz?oc=5",
-      "source": "azcentral.com and The Arizona Republic",
-      "published": "2026-12-18T19:58:30-05:00"
     }
   ],
   "fiscal": {
