@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-20T12:23:17-05:00",
+  "generatedAt": "2026-12-20T18:21:30-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-17T12:23:17-05:00",
+  "windowEnd": "2027-01-17T18:21:30-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 488923.0,
+      "volume": 489978.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Iran orders nationwide government shutdown to save fuel amid gas shortages",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd243cVdFR1czWnVSdUdzdi1Cb2x3LUhqYjF3b3dHU08zQlg4U1lGTnFPN09FU1E4bF82blVUbG5GUFNnaDROSi1kWnFoVGJmRU1EMUN4ZUdJT0dZNzVjQmczRkt5WlRnczhjS0h2Y0pPOVhzQzdkcW9BZ0xQSFdRdFBHZWM5VVA1NngtQnhrZmx5UGRrejAzRFA1a2FWcUt2X2lIZEQ4c1MyR3JOUlhFZkE0SXJ6dmR5aWc?oc=5",
-      "source": "Türkiye Today",
-      "published": "2026-12-20T11:39:56-05:00"
+      "title": "Iran declares government shutdown for one day",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EZlNEZ21ja2tQTkNOMmxFY0dSZERUWkF1elI2RmdDMVIwaEg4S21YV2ZmdkdXTklmVzdRYkZFZW5FSTFmM2JVWg?oc=5",
+      "source": "Roya News English",
+      "published": "2026-12-20T16:30:48-05:00"
     },
     {
-      "title": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5",
-      "source": "Gulf News",
-      "published": "2026-12-20T10:05:08-05:00"
+      "title": "Iran Orders Nationwide Government Shutdown to Conserve Energy",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjY19GRTE5ZzVkSURTM20xTTROOUNIUnZWcHdvQUktZ0tkX21GTF9hOEp3X1pqOWZXQk10YTc2Z2JnaTk1MGhUWndqWDZGTzg0Sm1JZnlqOTFhYkxCZmc4bUJQcWJkbDl4V3Q0?oc=5",
+      "source": "Demokratis.co.id",
+      "published": "2026-12-20T16:28:00-05:00"
     },
     {
-      "title": "Iran declares one-day government shutdown to conserve fuel amid gas shortages",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0NzQmhxRlZHZjRPYmF1blJIZ2NxU0V1T0ZFeEFEN1BZaHNHWHduQ3NobFUtRkZfSXRhX3E3cGNrVkNTTGdqN3ZTN1ZhMGlBRmdOdWpEM1NrcUxQZDVMZWdoOTl2YmU3VGRCeEFxOUZUaWNKcGlOS1p1Z2VyZjVHQVJQU0RfSWR1Vld5UFJHRmhKcFVjQnhpOXJjOTV1eE0?oc=5",
-      "source": "Head Topics",
-      "published": "2026-12-20T09:38:00-05:00"
+      "title": "Iran Closes Government Offices to Conserve Energy",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JRDdLZkY5OWdEakdvaEFUbVNDUWprR2FXMzVqT05lNFVseEV1UGVBR1J4UEJfNEYxSEZaNWxlajZTR1RTdjhhQTEtSmtUY3FEODlEbUp4eHgyRlFJNEJ2bGJoZm0?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-12-20T16:20:00-05:00"
     },
     {
-      "title": "Iran orders government shutdown on Tuesday",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVTFmYXVPckJ2MjZaSGFwMUVkQTU3Qmd5cjJfSzAyZ2ZvTFBER19aRllfY1FDY1RyWDJBX2VIdC1ZaHlTd194RzVEbFZYelFlR1Z3Y1BfTWlkSE9FSmQyaHhXSkRBUHBWU1RycWJUZTRRbm1jdjVaaS0xSXd0dWRreVh3Yw?oc=5",
-      "source": "Al-Bawaba",
-      "published": "2026-12-20T09:11:22-05:00"
+      "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanNKUklObFFrY25kX1ZBMmcwUTVON3MxUXduVnduT1E0ZnhJbDdWcVVzV3RFRlRwcW1KeDZPSkh6V3BEUHplM2Q3VWVfdHc4WF9IdF9wZTRaSE1VZjlaczdtaTJUcTJMMjNjOEsycW4tcUM2UE0tTHV0WE1fMy12SXVTME0wY293Z3RYTGF1eG9OY2wzdVBUZDhzRnE?oc=5",
+      "source": "Washington Examiner",
+      "published": "2026-12-20T16:13:42-05:00"
     },
     {
-      "title": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-20T09:09:05-05:00"
+      "title": "How did proposed health care reform become a major issue for the Tea Party?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFk1d2FkOUg2TDYtTk9Rb213ZENmWEhSUFV2eV9kRGNyWWVpOU1CRk5TdHVYY0V3eTFqRF9VU2ZwRG94ZmJUUFY1WENIYjJBc01oZlNiOHlvRUY4M1FKblNPRTFGYTFfYVg4UG5aZVkzM3hxNDNMWEc4UHVQa3VxSDZFWmF4dlVMRmxmZXhseUJITUdOcUEtWnI1dGFBemlFMTd4V3pXU1dLa00?oc=5",
+      "source": "Britannica",
+      "published": "2026-12-20T15:31:19-05:00"
     }
   ],
   "fiscal": {
