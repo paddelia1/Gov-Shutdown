@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-20T06:21:05-05:00",
+  "generatedAt": "2026-12-20T12:23:17-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-17T06:21:05-05:00",
+  "windowEnd": "2027-01-17T12:23:17-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Inflation, gas, stocks: These charts show the changes to the economy in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2Iza2RMek9nd3JsdHZDeUNRZFQ4LWdRVDJ2RXNLNUJ0WXZEbjdHQlg3VVA0R1JwNzdYM3lhOS1tc0xMN3NPLUxHUGdKRkN3bE5yay1IaFVjLTBXMWtzajlxTWt6OGQ2c0hLcWFoNHRJZ3plZDBCNXBGbjBXRmJ3T2Fn?oc=5",
-      "source": "WCVB",
-      "published": "2026-12-20T06:00:00-05:00"
+      "title": "Iran orders nationwide government shutdown to save fuel amid gas shortages",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd243cVdFR1czWnVSdUdzdi1Cb2x3LUhqYjF3b3dHU08zQlg4U1lGTnFPN09FU1E4bF82blVUbG5GUFNnaDROSi1kWnFoVGJmRU1EMUN4ZUdJT0dZNzVjQmczRkt5WlRnczhjS0h2Y0pPOVhzQzdkcW9BZ0xQSFdRdFBHZWM5VVA1NngtQnhrZmx5UGRrejAzRFA1a2FWcUt2X2lIZEQ4c1MyR3JOUlhFZkE0SXJ6dmR5aWc?oc=5",
+      "source": "Türkiye Today",
+      "published": "2026-12-20T11:39:56-05:00"
     },
     {
-      "title": "TSA video: Secretary Noem blaming Democrats for government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10azUyT1FoTlNNX1lUUG1WY2NoVXdsVHVmcElyWUUzOWxBOWlUVjY0enQtUlowSEcwT0M1LUZzTGloSHpVOU1JUG5TcjFwclhvaV9FNE04ZmdINHVnN05J?oc=5",
-      "source": "Oak Ridger",
-      "published": "2026-12-19T10:39:47-05:00"
+      "title": "UAE residents' update: Regional tensions, Hormuz shipping and flight updates",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZMY0R5dHlEWHJmczc2ZTVWSXc1c0ZFbUhKdVd2bXFSOXJoT2tYYzZITnNjNTBTVHg2Y3FsMy1yTGxKQVhsZzhtRjBHa0RxcThQaE1pcGdYZzAtdHR5dFYyUTZMNTFNMGlhbmltSzlUNTZrWU9CVEQ2ei1NYnVLQjlDLTA4a0xuN2RjanlXaktpRWNzOEd5RXBqR1AzQnl4UC1HY0lpSE1jcHdET0E40gG_AUFVX3lxTFA1SFc4NUFUUHRpZ3dhUlVWSDNwbklDcHp4NEpWZjdtbm81NkRxRmZOXzQ5S214RU8zNHEwQTJnVkY2bzV0OHU5VFMtWGl2UUFtMGFwT1NFSG5tWjVWbFJreWdIcUhUR21KaVZSWkpHdFhlX2Q1YzRWUDdxNzBkaEpIOHRoUHpQZlFBQUxZUm1INGc3a09YWEZtYjJGdlE3Wk52eTB1Z0RiVm5wOVZSb2RkSlVxdl9BeWZwcV9rTjlR?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-20T10:05:08-05:00"
     },
     {
-      "title": "Letter: Government shutdowns are a well-worn card",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEpJRkRpTGJaSTBPTGNZUUxZc0lVeXRFWlNINDZ4cGJPcFFSRDZJTVliN0xlOUNfa3lkMTFiWXRzNFdVMDduM1dOSzRpRjR4SlMzSE1ZRWJkZEFiRUgzYVEtRDFkdnJ2TEItT01fa1RaeHNfc2VzajRuMXIwWDhmZFVyOS1GYm1sak9MN0xmbThpMF9Fb2NFbE9HbmZPZw?oc=5",
-      "source": "Grand Forks Herald",
-      "published": "2026-12-19T08:13:40-05:00"
+      "title": "Iran declares one-day government shutdown to conserve fuel amid gas shortages",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa0NzQmhxRlZHZjRPYmF1blJIZ2NxU0V1T0ZFeEFEN1BZaHNHWHduQ3NobFUtRkZfSXRhX3E3cGNrVkNTTGdqN3ZTN1ZhMGlBRmdOdWpEM1NrcUxQZDVMZWdoOTl2YmU3VGRCeEFxOUZUaWNKcGlOS1p1Z2VyZjVHQVJQU0RfSWR1Vld5UFJHRmhKcFVjQnhpOXJjOTV1eE0?oc=5",
+      "source": "Head Topics",
+      "published": "2026-12-20T09:38:00-05:00"
     },
     {
-      "title": "Nvidia CEO testimony and shutdown fight loom over Congress",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YdlRSNVJwVDIxZm10blJtNjZtR3NCa1FKb1JYdHNyekRXc0N6Zl81LUIxbWNXMGxZOEhLTVRMWmtlc2hsUTRTRUJ2bGJNUGwtS2JUQW52T2FYcFY1REhuMW5JNjFNaVFQc0JUMmpxNDdDOFJwb0E?oc=5",
-      "source": "PBS SoCal",
-      "published": "2026-12-19T06:17:53-05:00"
+      "title": "Iran orders government shutdown on Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVTFmYXVPckJ2MjZaSGFwMUVkQTU3Qmd5cjJfSzAyZ2ZvTFBER19aRllfY1FDY1RyWDJBX2VIdC1ZaHlTd194RzVEbFZYelFlR1Z3Y1BfTWlkSE9FSmQyaHhXSkRBUHBWU1RycWJUZTRRbm1jdjVaaS0xSXd0dWRreVh3Yw?oc=5",
+      "source": "Al-Bawaba",
+      "published": "2026-12-20T09:11:22-05:00"
     },
     {
-      "title": "House passes bill to fully fund DHS through May 22; top Democrat says 'dead on arrival' in Senate",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1k1bjZ2dVNMVGpDaDFWQVpYcWFzODBqbmVrRmN1bHA3c3pBV1B3M0J3b1BYUjF2aWRBVE1HY05FOHpla0I5cjJRbmJIUkZHY29iTHp1LUlvcEZVZHlxR2pqeEJBNUlGWTNGWVdqcjF1LTAyWWJRZ0FKc2tadk5pajNHT0dyaEI3SzhfQWZvVG9pSjQ1QVh30gGcAUFVX3lxTFBwMlNTY0hPQlJTNmNsWV9BN2JqZGVUOGUxUjdzeE94MkR2MWJ3YmlRTkdMbUI0M3JldFZCaE1RRnp3WmNmcnowczZTLWw0alhyc081RHRyT2NTeVc0dlNsT1EtT3lFYmFvNXJIcmxldk1uWlRnLUJ0ZzlHV0NtNnZEMmtKTWtPUE5RVVB3bldtRnlCMDdJOU01NkFMWA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T04:35:21-05:00"
+      "title": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-20T09:09:05-05:00"
     }
   ],
   "fiscal": {
