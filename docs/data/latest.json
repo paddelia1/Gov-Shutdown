@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-19T18:20:53-05:00",
+  "generatedAt": "2026-12-20T06:21:05-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-16T18:20:53-05:00",
+  "windowEnd": "2027-01-17T06:21:05-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 487942.0,
+      "volume": 488923.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -46,6 +46,12 @@
     }
   ],
   "headlines": [
+    {
+      "title": "Inflation, gas, stocks: These charts show the changes to the economy in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2Iza2RMek9nd3JsdHZDeUNRZFQ4LWdRVDJ2RXNLNUJ0WXZEbjdHQlg3VVA0R1JwNzdYM3lhOS1tc0xMN3NPLUxHUGdKRkN3bE5yay1IaFVjLTBXMWtzajlxTWt6OGQ2c0hLcWFoNHRJZ3plZDBCNXBGbjBXRmJ3T2Fn?oc=5",
+      "source": "WCVB",
+      "published": "2026-12-20T06:00:00-05:00"
+    },
     {
       "title": "TSA video: Secretary Noem blaming Democrats for government shutdown",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10azUyT1FoTlNNX1lUUG1WY2NoVXdsVHVmcElyWUUzOWxBOWlUVjY0enQtUlowSEcwT0M1LUZzTGloSHpVOU1JUG5TcjFwclhvaV9FNE04ZmdINHVnN05J?oc=5",
@@ -69,12 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1k1bjZ2dVNMVGpDaDFWQVpYcWFzODBqbmVrRmN1bHA3c3pBV1B3M0J3b1BYUjF2aWRBVE1HY05FOHpla0I5cjJRbmJIUkZHY29iTHp1LUlvcEZVZHlxR2pqeEJBNUlGWTNGWVdqcjF1LTAyWWJRZ0FKc2tadk5pajNHT0dyaEI3SzhfQWZvVG9pSjQ1QVh30gGcAUFVX3lxTFBwMlNTY0hPQlJTNmNsWV9BN2JqZGVUOGUxUjdzeE94MkR2MWJ3YmlRTkdMbUI0M3JldFZCaE1RRnp3WmNmcnowczZTLWw0alhyc081RHRyT2NTeVc0dlNsT1EtT3lFYmFvNXJIcmxldk1uWlRnLUJ0ZzlHV0NtNnZEMmtKTWtPUE5RVVB3bldtRnlCMDdJOU01NkFMWA?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "published": "2026-12-19T04:35:21-05:00"
-    },
-    {
-      "title": "Trump threatens removal of US troops from around the world if government shuts down",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T03:40:07-05:00"
     }
   ],
   "fiscal": {
