@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-21T12:21:20-05:00",
+  "generatedAt": "2026-12-21T18:21:31-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-18T12:21:20-05:00",
+  "windowEnd": "2027-01-18T18:21:31-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0025,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 489988.0,
+      "volume": 491063.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,6 +47,18 @@
   ],
   "headlines": [
     {
+      "title": "US House adopts bill to ban prediction market betting on war, terrorism",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nLUZvUWxsYi1zbmxKakgwZW9OdjQwY3pGN3FqZF8yci1DLXBpSk1wRGhWbF9sLUczQlNDVGlfNkVVdXVwRUVQaEcyR3FPMThaYTIwaXVDTWdPTnhaNFlR?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-21T14:57:06-05:00"
+    },
+    {
+      "title": "No government shutdown, but federal workers are still wary",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
+      "source": "News From The States",
+      "published": "2026-12-21T13:05:47-05:00"
+    },
+    {
       "title": "From Medicaid work requirements to a possible government shutdown: 10 battles awaiting the new Congress",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEd6ZjU3WWJIUUNJRm1jZDJTYldMWUptTzh4dFdzYkdUTnM0OVVoTUtuMlh6ekotR281NDRWbTlQd3RpMUcxWGhSNFVTMHhhaGQ1ZVdVZjY0UFVTcXVDcC1HeFU0UnZ0eXBFS1dPcExTRGVZZUx5T2FPUVR1Wk0xeUw1ajg?oc=5",
       "source": "Latin Times",
@@ -59,33 +71,21 @@
       "published": "2026-12-21T09:01:57-05:00"
     },
     {
-      "title": "Eyes On Washington: Shutdown Briefing – Day 43",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdWV1TnVkZlZMR3RMUUdma0xKWUdnYXFSd3I5WnJkSjMtOVlvQ3BYRDBBeTMzOTFxOFozLXVDY3FLdFRWZmJpZXRrZXhIOUVtV3dJMVJNUHI5SU9mOWRvOVBnRTNGLTc3QVBtNjQyQjkzd0hZV0hVRTQ4VzF5R3ZQQmc2ZUR5b3g0eU9XU3pVbk5XTGY1bXJJejhZMWdtRlV0UEhGcFNXeUZ0cTdWY0FmRkxveVV3bUxaaE12YnhxVU1yb3Rpemo3RDl3?oc=5",
-      "source": "Legal 500",
-      "published": "2026-12-21T08:54:57-05:00"
-    },
-    {
-      "title": "Iran to shut government offices nationwide to conserve energy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0lmUVJGMXlSSFZZMUdCQTlnQmN5X29TMEF6aDNQLW1pMDlzbXFqTVZqQmxSNEN6T2Z6SjltNGdNTkY5MFNXY3U0SmNldF9kU1FWdG9kNkhoZUpPT2lKVTNGSkZMM3A3RkRXbjk2cGhfQ3k0RWNmZ0VGNG1VVVlZMkxYaTQyeXk1c0lvdnBabzRVb2h5c1lROFJfQWVmRHBHVjdJcQ?oc=5",
-      "source": "Saudi Gazette",
-      "published": "2026-12-21T08:06:00-05:00"
-    },
-    {
-      "title": "U.S. Senate fails to pass $1.15 trillion defense bill with $750 million for Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnR3NXlBVXhXb1F2QUFpS2dQZEpOcnhXYnZwZXA5QVlXR1Z0NmFXc2ZiRklBTEVFcVVfd3lBNUpkTzh1b184SnhONngxVnJqOXptR2h6X1pXeVozbnVNNWxlYktXQmVjUURwR3A2Y2x2aXd1eUhpalNNNm9QUUNLNmZOaWlWYWFfaTIxYVZTZGpYaTNXZUtaYmFzYzlQblVyNHV5YVV4eHNQRGgtOXBZMlVzbGRLUmstQWxNVFY0bld5WFda0gHAAUFVX3lxTE56QUNCbGlYdm9YdWtvLXBYem5tOU9vU25DUGRvUW5GdmVUaUZEVzQwX0RxcWlmdE91MzhsTGZFNHlaelJ0Q2NwRWU4TWtOeURTSTFtOTNwVU9fTklONnlGbGJpU0t5UEVQN1U1WDhUNm9mNC1BSFhaMGlKN1FkaTRXY2xpcG5fZGhxWWt6UWNuOTJQTHNERjBsTmdBMUo3Mmd1eGJGN2lLMkdkWnlKbHM3TG96RmtkeFBVcHFneG9hTg?oc=5",
-      "source": "The New Voice of Ukraine",
-      "published": "2026-12-21T06:52:00-05:00"
+      "title": "Govt orders another nationwide shutdown amid gas shortages",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEdjQ3pmNFpPSVBxSEgybGdZbFB2NnEwQktSUDdnVzZjM094aW1YRUhwWlMyd0VXZmhaU3pNNFREOVBYOV9oOC1Ba1FHTXhSSm5ZYVdzTjVkSmgteUp5MnFVM1J2WkRVbW83aWpIUE5MR3BmSlBHTDE5WEVaX2tSSVlMUzMxUTgyclVYMXE4VnNlUVZpQzhpdkVIdmUxZ1NFazFvZE1JR2RCRjlwUFVJNk81ZDBMYnNQWTd3cQ?oc=5",
+      "source": "Awani International",
+      "published": "2026-12-21T09:00:00-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40859375553777.73,
-    "debtDate": "2026-12-17",
+    "debtTotal": 40858694366824.34,
+    "debtDate": "2026-12-18",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40655337000000.0,
-    "headroom": 448659000000.0,
-    "limitDate": "2026-12-17",
-    "cash": 902930000000.0,
-    "cashDate": "2026-12-17"
+    "debtSubjectToLimit": 40655525000000.0,
+    "headroom": 448471000000.0,
+    "limitDate": "2026-12-18",
+    "cash": 901730000000.0,
+    "cashDate": "2026-12-18"
   },
   "skipped": [
     {
