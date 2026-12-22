@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-22T12:21:16-05:00",
+  "generatedAt": "2026-12-22T18:21:22-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-19T12:21:16-05:00",
+  "windowEnd": "2027-01-19T18:21:22-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Judge Orders Feds To Return $1.3B in Clean Energy Grants for UC, California Researchers",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOWlycU1LNWdtZDZ4UmgzWnhQX1RyVUxuMEs0ZV83NmhXYThpcVN2MHdBZ1E5akZNcUp0TGdhR2g0TXlwUUdHbGpKZHFyRFNVZ1hnamZvTktoXzJCRkJ6WHE5cklzQlllVTNWdGtXWjUxdjB4MUZ5N2V2Q2phd0NlU2l1U3p4aUVBczNod1RGeDJsUHdrSURycXNqbDdTWUJmRHRJSXI1TG1HM1ptc09QWEU4SVJQbllhdUE?oc=5",
-      "source": "First Amendment Watch",
-      "published": "2026-12-22T11:42:30-05:00"
+      "title": "Where the Chicago 2027 budget stands so far",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1ZlMVNHTlBYYjRLZEd5NzRGSXF1XzZkWGdEZm9uY0tOQnNvQ0xsZ1Q1T3p4SHBmU2xGR2JfVTJodWFCMkR4dTlnc2JiTXNzNTYtT1Q5a0FSOVhkM2xfNXJLYnJ1QVdaT3JmT1NLZS04WU9ESzlJZnFxbWcyYXh6LW9SR3NuUFMtOEVIWWpvaTJrcmMzTzRUbTl2ck9XOFZTY1NHcDhJcXYwcVk2OE9tX0RR?oc=5",
+      "source": "Axios",
+      "published": "2026-12-22T17:18:48-05:00"
     },
     {
-      "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-22T10:38:30-05:00"
+      "title": "No government shutdown, but federal workers are still wary",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
+      "source": "News From The States",
+      "published": "2026-12-22T15:00:12-05:00"
     },
     {
-      "title": "Brutal cold snap and daily blackouts leave Iranians shivering amid government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzk4cXBkcXd6Umh6R2YxNEFZVVZsRG5PX2NrS3pKSEo5a21aSlFNVGhBRmZMSXVwaG1ldGZ4X1hNTTZOUVpUWU15STNHM3NrVzRTOV90X2pZandyYUlpa2tPejBJai1UcXhHWFJ5YU1Kdlp2S2Vtd19QVjFPNHdUOS03MnN1dU1OS1lVZFU5aG9sdTJiemY2aUUyUTNnOUJrRkZQcGRLLWN5Z0pUUEtocmswSjR0M3lySjVweUtrV0xoYUwxWjZEMnpkb3I1MGVPWmZuZG1kZEZrQQ?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T09:27:32-05:00"
+      "title": "Government shutdown: Short-term spending bill vote expected today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-22T12:51:26-05:00"
     },
     {
-      "title": "Iran Orders Third Nationwide Shutdown To Conserve Gas: how 7 outlets framed it",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzFvUHc5MlRBWGZGTUlMZmJqdzh1MThpSWNBeVdISlhDbExZSnNLWnV1V1o4SERMX2phWl9lVUc1TUxfMGtOQm9DR2hxaVBpbENnM2hXX0F0N3VFM0JvdFBiLUZDR2hUSWRsQlhsZjkyR2Z2d3FQR01ld2Etb1owWnItSW9Jbl9NOEpudTRJc3A3Z3FxRFhIQ0E2MjBDeTlGOHBwR2dFSzNWNlpWLWV3YVp1NVg0cy1vNkluLTVwMGFHY3VCenc?oc=5",
-      "source": "NewsCord",
-      "published": "2026-12-22T09:22:59-05:00"
+      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
+      "source": "VernonReporter",
+      "published": "2026-12-22T12:47:32-05:00"
     },
     {
-      "title": "Iran’s Caspian Port Routes Show How Trade Skirts US Blockade",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHRXUVhrUHJOTkdsTGxLWFlLQVp4aGoyN2NUdGFabDRNMWxfdlQySjNMZzdJREdxaWpWN1o0Q294R2FSVUZjQVE1cXJnM3VHdVhaOGFDYUFEeFpjU1dieXNsd0Zaemx3V1EtdHh0UTZsSUJNNmZPcFJ3cG1DUEI5Vkpnd2lSWGI0S2RiMm43TDRtNzZNOEFvenB1andpdDFrOUFNNzhqQzliODQ?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-22T07:00:01-05:00"
+      "title": "Eyes On Washington: Shutdown Briefing – Day 24",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDFONHlwUmNMNWlpWmIzRUdoRzJ4bENRWjVDY3dzTWdSZ085ODRDM3RMVUpPVXVLUUViaWhXLTg0ODdpMjhpR3pWZWsxUjM5VGJMLUVQOXdMeEZmZldpRjZKS2tYcnNjRnhhb2JyMVppZmlFR1NoX0JIeW9jYS1uWnltVEtLbzdTQlVLVGZVbThsVzhsNlpNWmptNU5wT3g3czNvcUFpWUIxSjZsWHZtREF2YVk0bzZ6bEcybk1XMVBBNVRob2ZmN2tn?oc=5",
+      "source": "Legal 500",
+      "published": "2026-12-22T12:39:52-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40858694366824.34,
-    "debtDate": "2026-12-18",
+    "debtTotal": 40866811799353.39,
+    "debtDate": "2026-12-21",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40655525000000.0,
-    "headroom": 448471000000.0,
-    "limitDate": "2026-12-18",
-    "cash": 901730000000.0,
-    "cashDate": "2026-12-18"
+    "debtSubjectToLimit": 40666251000000.0,
+    "headroom": 437745000000.0,
+    "limitDate": "2026-12-21",
+    "cash": 916207000000.0,
+    "cashDate": "2026-12-21"
   },
   "skipped": [
     {
