@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-21T18:21:31-05:00",
+  "generatedAt": "2026-12-22T06:21:23-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-18T18:21:31-05:00",
+  "windowEnd": "2027-01-19T06:21:23-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.01,
-    "median": 0.0062,
-    "mean": 0.0062,
-    "spread": 0.0075,
+    "median": 0.0058,
+    "mean": 0.0058,
+    "spread": 0.0085,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,9 +28,9 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.0025,
+      "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 491063.0,
+      "volume": 491331.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "US House adopts bill to ban prediction market betting on war, terrorism",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nLUZvUWxsYi1zbmxKakgwZW9OdjQwY3pGN3FqZF8yci1DLXBpSk1wRGhWbF9sLUczQlNDVGlfNkVVdXVwRUVQaEcyR3FPMThaYTIwaXVDTWdPTnhaNFlR?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-21T14:57:06-05:00"
+      "title": "Iran faces third government shutdown in a month to save energy, state media say",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbGhlZlRWTDVxLWVPWlVUVVpKODNxcHo3NHRTd0EyNWJBY3NZTlJzLWZiRVVSYXBtQk5CcldUQjVWRzM1XzJvSFVKbVVLcU00eHc?oc=5",
+      "source": "Digg",
+      "published": "2026-12-22T03:09:29-05:00"
+    },
+    {
+      "title": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0hJX09WcU05Zzk5dXVBdWFwdVFnczkwU1lScmhzZG5iTFRlMjVKTzg0eDlxNFVpM3ZSWXh6b3VnUEZtVnFwaGJobWJnSkhCUDVPbmFrWjNOei1OM2M1OVVNQTJuNWdGV2pWLW1pM3JYQm0xSk13b2g3bVY0MkI0OThXMUZCWVhNejR1bkVNT1RTbG5fUmNzVzJwY1JDVTJYV0JkVzlSSEwyQjBkYUpJTF9wdS1lMUl5Y1l2Z2N4STMwNUdRaEsyTUtR?oc=5",
+      "source": "ANI News",
+      "published": "2026-12-22T01:05:00-05:00"
     },
     {
       "title": "No government shutdown, but federal workers are still wary",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
       "source": "News From The States",
-      "published": "2026-12-21T13:05:47-05:00"
+      "published": "2026-12-21T20:16:49-05:00"
     },
     {
-      "title": "From Medicaid work requirements to a possible government shutdown: 10 battles awaiting the new Congress",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEd6ZjU3WWJIUUNJRm1jZDJTYldMWUptTzh4dFdzYkdUTnM0OVVoTUtuMlh6ekotR281NDRWbTlQd3RpMUcxWGhSNFVTMHhhaGQ1ZVdVZjY0UFVTcXVDcC1HeFU0UnZ0eXBFS1dPcExTRGVZZUx5T2FPUVR1Wk0xeUw1ajg?oc=5",
-      "source": "Latin Times",
-      "published": "2026-12-21T09:59:33-05:00"
+      "title": "Government shutdown: Short-term spending bill vote expected today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-21T19:53:13-05:00"
     },
     {
-      "title": "Bipartisan consensus in the US Congress against the shutdown",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEhhYTF3QW5hQ0Rtc2pVRUc3eV9WNTd2NUduVVZyN0tBTV9oVkVmWkFtbW5yLWl6b2piYS1udHBlOWI1TmZyMjFGSE5QRzUxa0NXVzAxbTNoMTN5SmdPaTc3TkVxQTlqZXpVNVRISnRTb2lyVUFYaElsdGJ4YWhFci0wLThyeHVGamlybFFIRFRONmlDTGQ0dldFT0FHc2M?oc=5",
-      "source": "Il Sole 24 ORE",
-      "published": "2026-12-21T09:01:57-05:00"
-    },
-    {
-      "title": "Govt orders another nationwide shutdown amid gas shortages",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEdjQ3pmNFpPSVBxSEgybGdZbFB2NnEwQktSUDdnVzZjM094aW1YRUhwWlMyd0VXZmhaU3pNNFREOVBYOV9oOC1Ba1FHTXhSSm5ZYVdzTjVkSmgteUp5MnFVM1J2WkRVbW83aWpIUE5MR3BmSlBHTDE5WEVaX2tSSVlMUzMxUTgyclVYMXE4VnNlUVZpQzhpdkVIdmUxZ1NFazFvZE1JR2RCRjlwUFVJNk81ZDBMYnNQWTd3cQ?oc=5",
-      "source": "Awani International",
-      "published": "2026-12-21T09:00:00-05:00"
+      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
+      "source": "VernonReporter",
+      "published": "2026-12-21T19:16:12-05:00"
     }
   ],
   "fiscal": {
