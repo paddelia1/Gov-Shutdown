@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-23T12:21:03-05:00",
+  "generatedAt": "2026-12-23T18:21:14-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-20T12:21:03-05:00",
+  "windowEnd": "2027-01-20T18:21:14-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 491359.0,
+      "volume": 491368.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Montana could teach Washington a thing or two",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelJRam5HVUNOMlRXTTV4LVZGUG4zcU92VXVaVzhXMzJMTllPSFpmbUZpSE00OUs1c0VIbThuRW5wZWNYMDNyNFFQU3o5UW5rTHRWQV92NjVWS2ZUaUsxMUxFYy1NS1VnZFBrbk5yWVB5R0doNkdvblF3UURzTnlHbzlxS01MVmdS?oc=5",
-      "source": "Convention of States",
-      "published": "2026-12-23T12:12:50-05:00"
+      "title": "Clashes at council as city edges closer to shutdown with budget unresolved",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2pydEpMR0t6eGVvMUxOd3IyWTgzQkFTNENuMjhUcm5fTjVyZHUzZEVKV0owSHNqZ0l0cW42S2VpaGhUa3pkNWJNZ1ZQWndqQ3o4UnZCbDZJX0JSSEpudDMxTE03SWtFa0djc21IYjZFbnd0RnFlUWhIMVFQRC1XeXRiNEEyQVhBMmNtSkR1OHlrN2hmZ1E2VE42ckVNamtuRG9pbWJzS1VFMUJPNUZ1eGducw?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-23T17:41:00-05:00"
     },
     {
-      "title": "Push by Opposition Chicago City Council Members to Force Budget Vote Fails",
+      "title": "Push by Opposition Chicago City Council Members to Force Budget Vote Fails as Deadline Looms",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1ZHeG14aThmbnhmUEp4Nm5NbzcxMW8zSjdicXhKbncyWWNreUdBX1lsV2lOQXd4c0dIbmgyQ3Vha0ZETWU5dl9ZeVhSWVNrSEU5dV9IQkRBSGJrRlJWbkg1eW1LMUVnRFBXYTBLdklkTUFGWWlQTkxsZFVuYmdCMS0xZnVLdVgwN2N0bnJkU2xBYlMtRTJ0S3NvamE0aWhXVHZR?oc=5",
       "source": "WTTW News",
-      "published": "2026-12-23T11:52:15-05:00"
+      "published": "2026-12-23T17:34:11-05:00"
     },
     {
-      "title": "Chicago moves closer to shutdown as attempt to force a budget vote fails",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanMxd25qOU1XdDNOUWZ5T25FRXozc1pkMS1kUW5KTklwaWtqODZsY0sxN0V1SlBjaW1CUTE5ck1ERjVOY2N5MGg2T0trd0xTTzB1QWFKUjhLWXBpNnB2OWw1bTBRaUEtWEpiR3ZSb1FpRHhwLWFhVi0xd2VHc0FFengxdlZrY3RodWxPZEJmUXFFT1ll?oc=5",
-      "source": "Crain's Chicago Business",
-      "published": "2026-12-23T11:48:41-05:00"
+      "title": "Minneapolis council overturns Frey's budget veto, challenges layoffs",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTC1USTcyTmFORDNfOThMS2Z1WU9oMnJuekptS2NVMDZ4VUh3anp5YVpDczhkOFlRTVRYTXFhS3Q5S0dTd3dlUVlRVkZMYjZxQ0lkSU81ZzVZdXpmUXNpWFYxeWZqc0JtTkdZeFI5X296TnZobzlXWTR0SzRoS2k4RHVQMC1COVFTY1laampsX3llWG53T0ZHbmNMTkF3OFMxZ1JGSWt5MXVMTC1RZ0s5TTdPa2JTZm1RSnJEanFGUV9MTEotZHBjdXdkS2U?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T16:42:08-05:00"
     },
     {
-      "title": "Delaware could regain $37M in energy grants after court ruling",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTJkR1p5WFFFN2lya2lERjU1dUhFMDZ2aXBiUldzTmtSRG9PZEUyMGVUang5NUpJUVNLaE95bGdISXdxd3pfUTZHM2RjaEluYVdwdWVnR21ldVNwNkMwMTBJN1lBaHhpN01YRFVvQjZ2RzJqUHZHQjY5NDRRcEFkVWN1eG1oYzlpMWlLX2t3ckVRY3ViUXg1enFHTnRlM094bUZVQ1lVNzZiRjhtWnRsSEtnSmRfNG1iVGpTMms1clRlb09zelV3X0FPUElGNTJSY0pldzhtSTNwS3M?oc=5",
-      "source": "Delawareonline.com",
-      "published": "2026-12-23T10:26:00-05:00"
+      "title": "Chicago is closer than ever to an unprecedented shutdown as budget battle continues",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHllc3AzR0x3Y2F0ZXNjT3JrSElRUUZ6Tm0wdVBNSTk4dVFTcW56eUVQNzJVTVFSVGRZVGxUTWdRLXVVOFBhMmRhQUJ0WnBCT2IwYWJHUlBPc3Bfby1JLTkzcTAwSUR5VHFsZzQ5V2JWQWxPWXJmVWpWRTNycWtiby1kR3U0NHVYaktNV0xobUFmNXdoVENUSzlIb1Y2MUI5VHdWa29QYS0teUQybG00UGRHTU82NzljVUNtYl9TMTMwaTdjb0pIRmRR0gHSAUFVX3lxTE5LQ2tzV0FLVVhhSzJ6Z2N5SjFIdUdJTW4zUEFVc2FtU05nSzU5RHE1VW5xcXkzMl8ydFFDZVRxRVRwSFpqNmhrNWx4UFVQRXdxZWgwUXlaeDRhbGRjNUdKMnJBQXJGcjdVMVl2dHFmWXR1YVZacm9CZjVuZ2ZERkN4eDgwNWFXbmdLNUI0ajNWMTNoNG43d0hQa0hWT0M5VTBGQjVPTFVuNnFIR05yblZhai1rQUQ4azZBVGhmaFRxMUI4LTNHRHJKc1c0eVR1TXRvQQ?oc=5",
+      "source": "NBC 5 Chicago",
+      "published": "2026-12-23T16:24:57-05:00"
     },
     {
-      "title": "Orange's November Employment Data Released, Here's What The Numbers Reveal",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRV96NDdsVFNpOW5BZ29Wa2gyRnR0VFl0UEdydnliOUxLbTVPVEY5REtXb3ZYWlNlbVRqdlJIM1I1czBCbzhpaWo1eW1wV3hpdzZsUl9oTGNWc2ZfMEhtSm9MQkNMbVExX1dlSzE3YnJWLTNZUTJfUnpBaG9HMkEzN0ZDZDZ6MzJzTHRwMTZJREU1d0FxTm03aDdoQ3Y3M1FHTHE5bDNsZjN3M29UamVuVmQtLTFQOExkWlJHUjRR0gG-AUFVX3lxTE1FX3o0N2xUU2k5bkFnb1ZraDJGdHRUWXRQR3J2eWI5TEttNU9URjlES1dvdlhaU2VtVGp2UkgzUjVzMEJvOGlpajV5bXBXeGl3NmxSX2hMY1ZzZl8wSG1Kb0xCQ0xtUTFfV2VLMTdiclYtM1lRMl9SekFob0cyQTM3RkNkNnozMnNMdHAxNklERTV3QXFObTdoN2hDdjczUUdMcTlsM2xmM3czb1RqZW5WZC0tMVA4TGRaUkdSNFE?oc=5",
-      "source": "Patch",
-      "published": "2026-12-23T07:34:38-05:00"
+      "title": "Budget tensions flare in City Hall as Johnson and opposition alders try to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUZDcWFjZlBwV3lUV1RwS21zZmVER3Z2VmpkbDZYMTY5OVltRzc2WWlGVUpuS2l6cXlQQ2k5ZmJNS1JKaTNmc3VkbzQyV3FWcnJEZkNRWnBrU25VTEFsRkE0dUZGSmJLOEFlaHJPc19yM1FQS29EN2ViT0J2d2hFOEhwdWtBNHd6TGJpUERZSlN5VVI5TE9mS3BfQV9RWG1Z?oc=5",
+      "source": "Chicago Sun-Times",
+      "published": "2026-12-23T15:58:00-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40866811799353.39,
-    "debtDate": "2026-12-21",
+    "debtTotal": 40865066749677.99,
+    "debtDate": "2026-12-22",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40666251000000.0,
-    "headroom": 437745000000.0,
-    "limitDate": "2026-12-21",
-    "cash": 916207000000.0,
-    "cashDate": "2026-12-21"
+    "debtSubjectToLimit": 40663178000000.0,
+    "headroom": 440818000000.0,
+    "limitDate": "2026-12-22",
+    "cash": 905768000000.0,
+    "cashDate": "2026-12-22"
   },
   "skipped": [
     {
