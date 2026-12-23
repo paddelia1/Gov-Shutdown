@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-22T18:21:22-05:00",
+  "generatedAt": "2026-12-23T06:21:51-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-19T18:21:22-05:00",
+  "windowEnd": "2027-01-20T06:21:51-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 491331.0,
+      "volume": 491334.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Where the Chicago 2027 budget stands so far",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1ZlMVNHTlBYYjRLZEd5NzRGSXF1XzZkWGdEZm9uY0tOQnNvQ0xsZ1Q1T3p4SHBmU2xGR2JfVTJodWFCMkR4dTlnc2JiTXNzNTYtT1Q5a0FSOVhkM2xfNXJLYnJ1QVdaT3JmT1NLZS04WU9ESzlJZnFxbWcyYXh6LW9SR3NuUFMtOEVIWWpvaTJrcmMzTzRUbTl2ck9XOFZTY1NHcDhJcXYwcVk2OE9tX0RR?oc=5",
-      "source": "Axios",
-      "published": "2026-12-22T17:18:48-05:00"
+      "title": "Delaware could regain $37M in energy grants after court ruling",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTJkR1p5WFFFN2lya2lERjU1dUhFMDZ2aXBiUldzTmtSRG9PZEUyMGVUang5NUpJUVNLaE95bGdISXdxd3pfUTZHM2RjaEluYVdwdWVnR21ldVNwNkMwMTBJN1lBaHhpN01YRFVvQjZ2RzJqUHZHQjY5NDRRcEFkVWN1eG1oYzlpMWlLX2t3ckVRY3ViUXg1enFHTnRlM094bUZVQ1lVNzZiRjhtWnRsSEtnSmRfNG1iVGpTMms1clRlb09zelV3X0FPUElGNTJSY0pldzhtSTNwS3M?oc=5",
+      "source": "Delawareonline.com",
+      "published": "2026-12-23T05:50:00-05:00"
     },
     {
-      "title": "No government shutdown, but federal workers are still wary",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
-      "source": "News From The States",
-      "published": "2026-12-22T15:00:12-05:00"
-    },
-    {
-      "title": "Government shutdown: Short-term spending bill vote expected today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
-      "source": "Boston 25 News",
-      "published": "2026-12-22T12:51:26-05:00"
+      "title": "US House members propose stopgap funding measure with no major policy changes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemRfOC1jWUNqa3JYenZBMmZPNUx2OUtRSFotY25SZW1uQk1WakxIT1JSVnI3S2VoZGJ1OGNoWjNTa0RHZ1prbjZPWUlaR21zWEN6R1JrYmRxTWxIRU03dFcxZEZaOU4yQ3JRamdUM3VvSmtPc0xCOVhpc2NBMGJzQlM2d2JSRUxxYXVSY0hzaUY1VFEwcFJTLWFVeGF1S0JEal80R2J1eVA?oc=5",
+      "source": "VernonReporter",
+      "published": "2026-12-23T03:52:41-05:00"
     },
     {
       "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
       "source": "VernonReporter",
-      "published": "2026-12-22T12:47:32-05:00"
+      "published": "2026-12-23T01:25:01-05:00"
     },
     {
-      "title": "Eyes On Washington: Shutdown Briefing – Day 24",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDFONHlwUmNMNWlpWmIzRUdoRzJ4bENRWjVDY3dzTWdSZ085ODRDM3RMVUpPVXVLUUViaWhXLTg0ODdpMjhpR3pWZWsxUjM5VGJMLUVQOXdMeEZmZldpRjZKS2tYcnNjRnhhb2JyMVppZmlFR1NoX0JIeW9jYS1uWnltVEtLbzdTQlVLVGZVbThsVzhsNlpNWmptNU5wT3g3czNvcUFpWUIxSjZsWHZtREF2YVk0bzZ6bEcybk1XMVBBNVRob2ZmN2tn?oc=5",
-      "source": "Legal 500",
-      "published": "2026-12-22T12:39:52-05:00"
+      "title": "One Runway, Too Many Flights: FAA Steps In to Curb San Diego Airport Congestion",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbENncUFIbHVXdVJyMDg4N0JzdW5hUUUyRHVPWHdJUkRFZ0xjbkUyTFVYX21rbTUtVVhhTGVUUXVEalQ3UDVaWVN5OGNPTFIxSVM0VGZQMWEzRHZvN0o3WGVxU3o1U2NOc1EwYlVMX3IweHdCVWc1NVpCakJacVZnWnM4MG4?oc=5",
+      "source": "Latin Times",
+      "published": "2026-12-22T23:55:07-05:00"
+    },
+    {
+      "title": "Government shutdown: Short-term spending bill vote expected today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-22T22:57:10-05:00"
     }
   ],
   "fiscal": {
