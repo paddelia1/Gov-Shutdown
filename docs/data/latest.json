@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-23T06:21:51-05:00",
+  "generatedAt": "2026-12-23T12:21:03-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-20T06:21:51-05:00",
+  "windowEnd": "2027-01-20T12:21:03-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 491334.0,
+      "volume": 491359.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
+      "title": "Montana could teach Washington a thing or two",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelJRam5HVUNOMlRXTTV4LVZGUG4zcU92VXVaVzhXMzJMTllPSFpmbUZpSE00OUs1c0VIbThuRW5wZWNYMDNyNFFQU3o5UW5rTHRWQV92NjVWS2ZUaUsxMUxFYy1NS1VnZFBrbk5yWVB5R0doNkdvblF3UURzTnlHbzlxS01MVmdS?oc=5",
+      "source": "Convention of States",
+      "published": "2026-12-23T12:12:50-05:00"
+    },
+    {
+      "title": "Push by Opposition Chicago City Council Members to Force Budget Vote Fails",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1ZHeG14aThmbnhmUEp4Nm5NbzcxMW8zSjdicXhKbncyWWNreUdBX1lsV2lOQXd4c0dIbmgyQ3Vha0ZETWU5dl9ZeVhSWVNrSEU5dV9IQkRBSGJrRlJWbkg1eW1LMUVnRFBXYTBLdklkTUFGWWlQTkxsZFVuYmdCMS0xZnVLdVgwN2N0bnJkU2xBYlMtRTJ0S3NvamE0aWhXVHZR?oc=5",
+      "source": "WTTW News",
+      "published": "2026-12-23T11:52:15-05:00"
+    },
+    {
+      "title": "Chicago moves closer to shutdown as attempt to force a budget vote fails",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanMxd25qOU1XdDNOUWZ5T25FRXozc1pkMS1kUW5KTklwaWtqODZsY0sxN0V1SlBjaW1CUTE5ck1ERjVOY2N5MGg2T0trd0xTTzB1QWFKUjhLWXBpNnB2OWw1bTBRaUEtWEpiR3ZSb1FpRHhwLWFhVi0xd2VHc0FFengxdlZrY3RodWxPZEJmUXFFT1ll?oc=5",
+      "source": "Crain's Chicago Business",
+      "published": "2026-12-23T11:48:41-05:00"
+    },
+    {
       "title": "Delaware could regain $37M in energy grants after court ruling",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTJkR1p5WFFFN2lya2lERjU1dUhFMDZ2aXBiUldzTmtSRG9PZEUyMGVUang5NUpJUVNLaE95bGdISXdxd3pfUTZHM2RjaEluYVdwdWVnR21ldVNwNkMwMTBJN1lBaHhpN01YRFVvQjZ2RzJqUHZHQjY5NDRRcEFkVWN1eG1oYzlpMWlLX2t3ckVRY3ViUXg1enFHTnRlM094bUZVQ1lVNzZiRjhtWnRsSEtnSmRfNG1iVGpTMms1clRlb09zelV3X0FPUElGNTJSY0pldzhtSTNwS3M?oc=5",
       "source": "Delawareonline.com",
-      "published": "2026-12-23T05:50:00-05:00"
+      "published": "2026-12-23T10:26:00-05:00"
     },
     {
-      "title": "US House members propose stopgap funding measure with no major policy changes",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemRfOC1jWUNqa3JYenZBMmZPNUx2OUtRSFotY25SZW1uQk1WakxIT1JSVnI3S2VoZGJ1OGNoWjNTa0RHZ1prbjZPWUlaR21zWEN6R1JrYmRxTWxIRU03dFcxZEZaOU4yQ3JRamdUM3VvSmtPc0xCOVhpc2NBMGJzQlM2d2JSRUxxYXVSY0hzaUY1VFEwcFJTLWFVeGF1S0JEal80R2J1eVA?oc=5",
-      "source": "VernonReporter",
-      "published": "2026-12-23T03:52:41-05:00"
-    },
-    {
-      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
-      "source": "VernonReporter",
-      "published": "2026-12-23T01:25:01-05:00"
-    },
-    {
-      "title": "One Runway, Too Many Flights: FAA Steps In to Curb San Diego Airport Congestion",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbENncUFIbHVXdVJyMDg4N0JzdW5hUUUyRHVPWHdJUkRFZ0xjbkUyTFVYX21rbTUtVVhhTGVUUXVEalQ3UDVaWVN5OGNPTFIxSVM0VGZQMWEzRHZvN0o3WGVxU3o1U2NOc1EwYlVMX3IweHdCVWc1NVpCakJacVZnWnM4MG4?oc=5",
-      "source": "Latin Times",
-      "published": "2026-12-22T23:55:07-05:00"
-    },
-    {
-      "title": "Government shutdown: Short-term spending bill vote expected today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
-      "source": "Boston 25 News",
-      "published": "2026-12-22T22:57:10-05:00"
+      "title": "Orange's November Employment Data Released, Here's What The Numbers Reveal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRV96NDdsVFNpOW5BZ29Wa2gyRnR0VFl0UEdydnliOUxLbTVPVEY5REtXb3ZYWlNlbVRqdlJIM1I1czBCbzhpaWo1eW1wV3hpdzZsUl9oTGNWc2ZfMEhtSm9MQkNMbVExX1dlSzE3YnJWLTNZUTJfUnpBaG9HMkEzN0ZDZDZ6MzJzTHRwMTZJREU1d0FxTm03aDdoQ3Y3M1FHTHE5bDNsZjN3M29UamVuVmQtLTFQOExkWlJHUjRR0gG-AUFVX3lxTE1FX3o0N2xUU2k5bkFnb1ZraDJGdHRUWXRQR3J2eWI5TEttNU9URjlES1dvdlhaU2VtVGp2UkgzUjVzMEJvOGlpajV5bXBXeGl3NmxSX2hMY1ZzZl8wSG1Kb0xCQ0xtUTFfV2VLMTdiclYtM1lRMl9SekFob0cyQTM3RkNkNnozMnNMdHAxNklERTV3QXFObTdoN2hDdjczUUdMcTlsM2xmM3czb1RqZW5WZC0tMVA4TGRaUkdSNFE?oc=5",
+      "source": "Patch",
+      "published": "2026-12-23T07:34:38-05:00"
     }
   ],
   "fiscal": {
