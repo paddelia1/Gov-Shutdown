@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-24T06:21:32-05:00",
+  "generatedAt": "2026-12-24T12:21:12-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-21T06:21:32-05:00",
+  "windowEnd": "2027-01-21T12:21:12-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 510794.0,
+      "volume": 510796.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -50,31 +50,31 @@
       "title": "Nearly $1M in Maryland shutdown loan repayments remain outstanding",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmwwbl80eHpZVTdxYmFFSnIyMlB3ZTdNSDlpUHNZV3hoM19fUXNDS0JuVnJMSnlpcDVGdFV5Nkx3dGN0d0lQYUJsLXNmdmxYT3pfODBxZUN3T05TcFgxZ0lKLVNDX1ZjeGRVZFV0aDQxdWh4ajR1OC1yaDBmN1RYM2U1UU0xbTRMUENKOXB3?oc=5",
       "source": "Baltimore Sun",
-      "published": "2026-12-24T05:05:40-05:00"
+      "published": "2026-12-24T10:36:32-05:00"
     },
     {
       "title": "Government shutdown: Short-term spending bill vote expected today",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
       "source": "Boston 25 News",
-      "published": "2026-12-24T00:59:23-05:00"
+      "published": "2026-12-24T10:15:56-05:00"
     },
     {
-      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-23T23:38:34-05:00"
+      "title": "No government shutdown, but federal workers are still wary",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
+      "source": "News From The States",
+      "published": "2026-12-24T09:10:00-05:00"
     },
     {
-      "title": "Chicago facing possible government shutdown amid budget battle",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXFLMTg4Um1jb3ZrYnFpMXBJX0VhX1RVWUdEV3NjLTZod3BYeWxmcDJLQUl0alZOZEM4S3gxN1lQTE4wdFBkSDZMdTZpY2xiWUh2UTlqT3FMMnp1REl0OWVxUXpJdXJBR1VFOGxkVlVQM19vX1Jra3JlV3VMeWFjaGFjeTV0NDU2Yl9hV2kwME16M2xiSGVKNUd6SmlsbUJieEJB?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-23T23:11:00-05:00"
+      "title": "Rand Paul Flags 2 Trillion Dollars in Federal Spending Waste",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1MUJhQjZOQkpvT0h1YXh0OTZFUHpJelpkaWtWVFVFcU44eHpKQTlvN1d0NGtHQ2pKcS10SVhiMjl6ejFqR2xBVEJJd1l0NXFvRFJMMnBMZF96Tzhyc2hRTlB4ZmdUQUZUZW4w?oc=5",
+      "source": "Limapagi",
+      "published": "2026-12-24T08:36:28-05:00"
     },
     {
-      "title": "Chicago developers warn government shutdown could stall construction",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03T01QSFNSUkp1dTlwYmZEanZvallVaDA4bGRwMUZiTVNQZkRzWl9YNUJ1eHFxVEVNU2tRZ0VBS3RLTmpDMVVFaEdrQWpHalBjLXY1RVF6NWJiYW42QldfQ1pBRThOZ9IBa0FVX3lxTFBkb01YdkZUQ0djMnNldjdWaDk3bTRUaXE5WHNEc2taX3VMMUpFMS1MWnpPc0ZIR2ZJUFRjVl9XM0dvYzNUVnJnZ0tFU204X1FkaTQ4d2VjS24wQ05ZTU1HMlhpNnNxS0pwNW1z?oc=5",
-      "source": "FOX 32 Chicago",
-      "published": "2026-12-23T22:24:48-05:00"
+      "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HOHV5VmFpakVfTlJ2dU5ZUWZLYWJJeHhHNUF0Sk1qV0JyNWJoemFlNmxoXy1KQm9laGY2Ri1JOTVPd1hhUHVqVERsdUhpakd0NzJ1eS0xY1Q0RTU5WWdLM012eVdaRHY2QTV4NldON2pWVnlOTUdj?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-24T06:00:00-05:00"
     }
   ],
   "fiscal": {
