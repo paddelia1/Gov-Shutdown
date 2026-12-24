@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-24T12:21:12-05:00",
+  "generatedAt": "2026-12-24T18:21:18-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-21T12:21:12-05:00",
+  "windowEnd": "2027-01-21T18:21:18-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Nearly $1M in Maryland shutdown loan repayments remain outstanding",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmwwbl80eHpZVTdxYmFFSnIyMlB3ZTdNSDlpUHNZV3hoM19fUXNDS0JuVnJMSnlpcDVGdFV5Nkx3dGN0d0lQYUJsLXNmdmxYT3pfODBxZUN3T05TcFgxZ0lKLVNDX1ZjeGRVZFV0aDQxdWh4ajR1OC1yaDBmN1RYM2U1UU0xbTRMUENKOXB3?oc=5",
-      "source": "Baltimore Sun",
-      "published": "2026-12-24T10:36:32-05:00"
-    },
-    {
-      "title": "Government shutdown: Short-term spending bill vote expected today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
-      "source": "Boston 25 News",
-      "published": "2026-12-24T10:15:56-05:00"
+      "title": "USA-TRUMP/FARM BILL",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFpic29WV2djRTlveXhUU1g3TXExZTJrc3R4WG41NUNaOURtLTVTdUplUDdKRXJQQXl5Uk1CNjJTaUVoY2VaTVdVM2VrLUhFdFlmWXFONXRGRTBEWVBsNHVoeS1KUnVIUnZCSUNtU2FUV3BNaU1tY2VWTHF0WDhidlJTcjNhMW1XQ1hGT1ZIeFhXdw?oc=5",
+      "source": "Greensboro News and Record",
+      "published": "2026-12-24T17:25:30-05:00"
     },
     {
       "title": "No government shutdown, but federal workers are still wary",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
       "source": "News From The States",
-      "published": "2026-12-24T09:10:00-05:00"
+      "published": "2026-12-24T14:24:46-05:00"
     },
     {
-      "title": "Rand Paul Flags 2 Trillion Dollars in Federal Spending Waste",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1MUJhQjZOQkpvT0h1YXh0OTZFUHpJelpkaWtWVFVFcU44eHpKQTlvN1d0NGtHQ2pKcS10SVhiMjl6ejFqR2xBVEJJd1l0NXFvRFJMMnBMZF96Tzhyc2hRTlB4ZmdUQUZUZW4w?oc=5",
-      "source": "Limapagi",
-      "published": "2026-12-24T08:36:28-05:00"
+      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
+      "source": "VernonReporter",
+      "published": "2026-12-24T13:23:28-05:00"
     },
     {
-      "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HOHV5VmFpakVfTlJ2dU5ZUWZLYWJJeHhHNUF0Sk1qV0JyNWJoemFlNmxoXy1KQm9laGY2Ri1JOTVPd1hhUHVqVERsdUhpakd0NzJ1eS0xY1Q0RTU5WWdLM012eVdaRHY2QTV4NldON2pWVnlOTUdj?oc=5",
-      "source": "AOL.com",
-      "published": "2026-12-24T06:00:00-05:00"
+      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-12-24T11:34:27-05:00"
+    },
+    {
+      "title": "US court finds FBI violated domestic surveillance rules",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2tnWEVwRUZOYVBXLTBNdllIVjJlb1hZVEU0OGhSb1ZiOE5OV2FRUXJqVXpZOEZXSjNFQmJDU0ZjQ3J6Qllka2ZvN2RUc3RPZjJaYW9hVFUxNERseUZ4UDRwdTBoekVEZ1A0ejNCUkV4a3pCb3Q0ZFV0Q2xyd1ZicXZwbnBfOHZSbkF5ZUFLOXZRd2duVlhlNQ?oc=5",
+      "source": "NY Daily Record",
+      "published": "2026-12-24T11:14:39-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40865066749677.99,
-    "debtDate": "2026-12-22",
+    "debtTotal": 40833934536082.87,
+    "debtDate": "2026-12-23",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40663178000000.0,
-    "headroom": 440818000000.0,
-    "limitDate": "2026-12-22",
-    "cash": 905768000000.0,
-    "cashDate": "2026-12-22"
+    "debtSubjectToLimit": 40632915000000.0,
+    "headroom": 471081000000.0,
+    "limitDate": "2026-12-23",
+    "cash": 872525000000.0,
+    "cashDate": "2026-12-23"
   },
   "skipped": [
     {
