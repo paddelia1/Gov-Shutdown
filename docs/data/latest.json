@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-25T12:21:13-05:00",
+  "generatedAt": "2026-12-25T18:21:15-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-22T12:21:13-05:00",
+  "windowEnd": "2027-01-22T18:21:15-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,6 +47,24 @@
   ],
   "headlines": [
     {
+      "title": "Sold Out Park Passes",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kQkpzNm1EVzhDd25hOVBJMEd3cUtPQ0RJT0pKVjk3MjV5dVQ0Qk5MX21WbTBLdmh2dWZ5OUJZRl93Mk1LUHVacjJuMlVzV2NWTEZza2sxTngtSzY4T3FfbjZ0ell0VWhmR1E?oc=5",
+      "source": "Bar Harbor Story | Carrie Jones | Substack",
+      "published": "2026-12-25T16:58:06-05:00"
+    },
+    {
+      "title": "Frenchboro Municipal Building Open For Shelter",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwaDk4MEt2SVNlX0lESTVzUWg4d0VwLXpuVkJ6T3hWbWJ5czV5dXlpbGVlS3NMb2RhdHF1MHN3VkZKQVlfN1hUbzA0N21SdkpMZW5yVExEbXE3RWxYcGdSajFybFlrQXN3ak5SS2VyNng4RkdMbEwwYlY0RlA?oc=5",
+      "source": "Bar Harbor Story | Carrie Jones | Substack",
+      "published": "2026-12-25T16:55:40-05:00"
+    },
+    {
+      "title": "Mayor Johnson proposes \"final compromise\" in Chicago 2027 budget battle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa2dLSXNsdGtEZUxHUkRpTmRTM19lal9wTXZjcTkwbVRWcXpiekEtSVRsN1FDUTZNc3pRNXZHV2k5YlQxWUoxdGpXV3RKcEhvVEM2YmZlUDdBUklybzlqcmFxZ2ZhdS1EM1pYXzBHa2NsTGRpd3djcmVRZ2hlcXFCd2VYTGhxZ1NIOTV3dGRqcXAxOFdmeXp5aUg3QzRTb0FTeU9iMnlacw?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-25T15:28:00-05:00"
+    },
+    {
       "title": "Katie Britt credits Susan Collins with helping her adjust to the Senate in farewell tribute",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEJIMDZsVHpsbWNBbWZnSWNBMUVUM1IzMGg2YUJzdlpTTW1RMGZPaDZvNUg0RGNBcjlaX2l4NEJrQnBzbDBFeDZTRmVFamhVb25kai1BU1ZNQ1RaMjl1c1FoZFVCREJ0WUY1UGNMN3FVdUJTb1RicWRGNFdJaTVhdGg2Y0xGaHA5Ni1CUVRGM2RPWnloWHREa1VBRTlIc2QzZ1F5NTkydnVxNkpsb1EtSDRVOEtMaXdxelUtREVaUzFiTXF0cUFPazNJVkFJa1M1cG5nanZ3?oc=5",
       "source": "Wonderwall",
@@ -57,24 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
       "source": "Boston 25 News",
       "published": "2026-12-25T07:10:09-05:00"
-    },
-    {
-      "title": "Democrats Should Not Give an Inch to the Lame-Duck Congress",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM25QdFRUVFZPRUtocktucGZPZkpSeVg4TTd2SHd0ejZMQWdnNk5JdW94MzlQNXF2OXNORlp6M04zNDc3VG00S056Y28xZnBBcjZIRUY2WDVxRVpKdktyZVRlamlpVDkwX1ZLcVV3VXhSTThQQ2t3T1NNckt2cDJPZ1NfZnhHWF9uZ213?oc=5",
-      "source": "The Nation",
-      "published": "2026-12-25T05:49:54-05:00"
-    },
-    {
-      "title": "Johnson offers Christmas Eve budget compromise as shutdown looms",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0JKb1RBYjloYnRYYlpGakNrWm9xMmttdjR1dzNhcXJ1UzBjV1p5bzQyQWdZMktTVzcxM25oSE1xQ0c0Ry1WWnQ0UlBEdndzSUc2U1JtUExHcUhtYUtZc2NweTdsLTlCcnhrd0xEZkRMak8zMlBhSEF4WGE1enhwOGViUDlBdkpKSUtwWm1xWWtoMUQzZG5NSkE4YXZnZDBtMTZj?oc=5",
-      "source": "Crain's Chicago Business",
-      "published": "2026-12-25T01:44:58-05:00"
-    },
-    {
-      "title": "Ukrainian soldier welcomes Christmas truce but longs for home",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1hDWmppTDA2Zk51VHNQeE95U2x0ZkozRXlBa25aeVYtNG9MbGtnMnU3cmRtRG9qTm1ieEJTUkJxSzN4aThmbkN1bUc0NzVVdHdaVFlvd0I4NG52MDZCcjRudmdFVmtvS1RpTXlVblRtbmxxbkg0YTUtZVpHSV9EYjNLZkRad2x4SEVkUE5jUmQ0c3NfQ0ZkQ0ZmYTR1YWpsRS1Kak5SSUtfcktvdDgyMklOX0c5TUJvT1NDVmV2MTcyUlU5aTJ5ZVBoTDFyNDdqSnN3UHJFSFVBNHN1MTNMREV3?oc=5",
-      "source": "The Weekly Times",
-      "published": "2026-12-25T01:30:24-05:00"
     }
   ],
   "fiscal": {
