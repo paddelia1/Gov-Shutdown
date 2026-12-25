@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-24T18:21:18-05:00",
+  "generatedAt": "2026-12-25T06:21:15-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-21T18:21:18-05:00",
+  "windowEnd": "2027-01-22T06:21:15-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
+      "title": "Johnson offers Christmas Eve budget compromise as shutdown looms",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0JKb1RBYjloYnRYYlpGakNrWm9xMmttdjR1dzNhcXJ1UzBjV1p5bzQyQWdZMktTVzcxM25oSE1xQ0c0Ry1WWnQ0UlBEdndzSUc2U1JtUExHcUhtYUtZc2NweTdsLTlCcnhrd0xEZkRMak8zMlBhSEF4WGE1enhwOGViUDlBdkpKSUtwWm1xWWtoMUQzZG5NSkE4YXZnZDBtMTZj?oc=5",
+      "source": "Crain's Chicago Business",
+      "published": "2026-12-25T01:44:58-05:00"
+    },
+    {
+      "title": "Ukrainian soldier welcomes Christmas truce but longs for home",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1hDWmppTDA2Zk51VHNQeE95U2x0ZkozRXlBa25aeVYtNG9MbGtnMnU3cmRtRG9qTm1ieEJTUkJxSzN4aThmbkN1bUc0NzVVdHdaVFlvd0I4NG52MDZCcjRudmdFVmtvS1RpTXlVblRtbmxxbkg0YTUtZVpHSV9EYjNLZkRad2x4SEVkUE5jUmQ0c3NfQ0ZkQ0ZmYTR1YWpsRS1Kak5SSUtfcktvdDgyMklOX0c5TUJvT1NDVmV2MTcyUlU5aTJ5ZVBoTDFyNDdqSnN3UHJFSFVBNHN1MTNMREV3?oc=5",
+      "source": "The Weekly Times",
+      "published": "2026-12-25T01:30:24-05:00"
+    },
+    {
+      "title": "Government shutdown: Short-term spending bill vote expected today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXBHQjF0NWRxcldpTUxVQ0o1aWFmREVRTWdQSE5XRUltS1Vua0hQQlJaYTNVZXFvQ3FjT000LWYzb1pWRVptRk9OMGIwN210N1NzWmhOczY1dVRoenlJQVI5cU5MS2JPY1hyR3BBMFFLMjBqeXpoZno5WWRhYTFRNEhFemhjTndwWmU0MW8wU1VHOUo1TjR2MGxUTkNoTzQ5YUJQUzEyb3diTHZTVFlIbW1wMzZiaXJWQ3VTZ2NXTGhyRkhFZHhScjVhMjJqN2FlYkE?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-24T20:49:27-05:00"
+    },
+    {
+      "title": "How a potential government shutdown in Chicago, a first ever, could impact you",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0ROMjg5cWFRUGZQcDRNQUx2WGVDdHljQ0pwSUVVTHBPYU5jYjIyT1Q3LTVTM1FVYndaZk9DMnp1U2VOcXNCNXZNMTFKcjVBdzVzNkJJdFEwck5ORGljQXVlOU5nR2FnOVFvcTJQa3VBc2NhVmNKQmQxLVNYQVdIT1VqdjItcUplUklFQ3htVVd3dG9fOVE3bFdBb2ZtLW1YR1YtZ0VHU2gtdURNc2xPUXYwcXF4WEZFR0ZfYk9GRmRtLXYzd0l5S3lOdnBLc0xGMlVRX3dGY9IB3wFBVV95cUxOWUhJVC1mNTZvQUVuSGFmQ0hvWmlvSkQ4NE5hcDV2TkZ2STVtQUdKWW1iV05aeUhHNG1GRE1peDhJNENlTlM0M1NQTVF2S0ZBOHozVjVBMHh3SmJzdTJiMnkzVEx6T2FNQldEYnRPMjNiNE13ODZVaEJQckUyQjdlXzhIU2c0SDF3LU40TzhFN3RQbkZsWUFaVWlwZmRFbUFZX2VfcHNsMjRNNVV3Q2lSV1Utd0dkTzFpMzlaUHFiUGdRaEtKUElHMXJONW9wWWVFdkVid0ZBdTFwOUV1YlAw?oc=5",
+      "source": "NBC 5 Chicago",
+      "published": "2026-12-24T19:19:38-05:00"
+    },
+    {
       "title": "USA-TRUMP/FARM BILL",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFpic29WV2djRTlveXhUU1g3TXExZTJrc3R4WG41NUNaOURtLTVTdUplUDdKRXJQQXl5Uk1CNjJTaUVoY2VaTVdVM2VrLUhFdFlmWXFONXRGRTBEWVBsNHVoeS1KUnVIUnZCSUNtU2FUV3BNaU1tY2VWTHF0WDhidlJTcjNhMW1XQ1hGT1ZIeFhXdw?oc=5",
-      "source": "Greensboro News and Record",
-      "published": "2026-12-24T17:25:30-05:00"
-    },
-    {
-      "title": "No government shutdown, but federal workers are still wary",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhqYkFkbk1SUjZVbjJ4S0laRFEwZmxUX0NjRngwT1RaNUtPWHhPckJBZkkxUkxUSHYxUVRXeVpoeHpKWlVKS2pDdTZyNVJTWGJhUDh6QTRydWlaNk45QWFBY1Z3bWNiNk5WNDRaRHc1MmpLa1l6X2FnbWo0U1YyYlpha05lYjdkUlcydjFoQWR0ZE1od3BoRXFHNA?oc=5",
-      "source": "News From The States",
-      "published": "2026-12-24T14:24:46-05:00"
-    },
-    {
-      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGd6QTFFQVBWTDhRSDczTXl0eHAxaFNPTGVZQnBfeTc3ZmxtdENmc3VrcHpwa2l1NVdTM1NUVEZ6QUdNZTZoWjBMclhnM2xqMS1rMnVmSmg0aENubWIxN2tDbTlTZVhDbzZqWW4tM3pmZEZKMU1LS1JuV2R0UENNRHFadkxSRmNkdGFITkFrNjdlYUsxdlB2VnpkQWNaV0dnd3libFBycw?oc=5",
-      "source": "VernonReporter",
-      "published": "2026-12-24T13:23:28-05:00"
-    },
-    {
-      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-24T11:34:27-05:00"
-    },
-    {
-      "title": "US court finds FBI violated domestic surveillance rules",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2tnWEVwRUZOYVBXLTBNdllIVjJlb1hZVEU0OGhSb1ZiOE5OV2FRUXJqVXpZOEZXSjNFQmJDU0ZjQ3J6Qllka2ZvN2RUc3RPZjJaYW9hVFUxNERseUZ4UDRwdTBoekVEZ1A0ejNCUkV4a3pCb3Q0ZFV0Q2xyd1ZicXZwbnBfOHZSbkF5ZUFLOXZRd2duVlhlNQ?oc=5",
-      "source": "NY Daily Record",
-      "published": "2026-12-24T11:14:39-05:00"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVBtSkVlMnN4c0hmdFl3YzdJcTM1UTdROFNjdnRXdHd2UjdudEZ5Q21HVW5RVndSRl9xd1U5T19zVGIxR191bDcxRUFxeEdOSkwyQzl1MjF4T2tXSjFYcTRQZ1B1bFRscVJXbFZHNlFFSkR4U0JNRF9CZjJCU0VHLWVMZXMxUFZLVlNEcEJETXAzNFBhbm1z?oc=5",
+      "source": "Fredericksburg.com",
+      "published": "2026-12-24T18:11:23-05:00"
     }
   ],
   "fiscal": {
