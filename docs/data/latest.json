@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-26T12:21:07-05:00",
+  "generatedAt": "2026-12-26T18:21:00-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-23T12:21:07-05:00",
+  "windowEnd": "2027-01-23T18:21:00-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Reid Sturgill named 1st and 10 Coach of the Year",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG82NFpNU1A3eTA1bC1lODZEZ2NyeW8xNzRXa2l6clNac3ZfTko1WWlkYnZndVgzYmZmVTRaanNsV0dFTmFoSlJ3eDR0RVVJR3NIQXQyMUJXVGl6cXRRQVdMYVpDQzJCZGhnT2ltdWtyOVVBazhJSWdJUlpTWnU0VmNla1cxaXFzeTc1dW1rU09WUQ?oc=5",
+      "title": "Baltimore Ravens put Mike Green on injured reserve with a foot injury after 10 sacks in 14 games",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa2xYaVRZQnA1OVQzM2ZydW41dVZ1aUpiYm10NXFLOTV6UnU4ck1IZDNuNkdsbS1WNnlXYjJJRklKekx3aEx4Qmd6Sy1xMk9BV241RXZFWjV4T0pJQ1FCajRfTXZ2NEJsaFVyZDFxXzlZdnhHN3VOeVBhb3ZVbXBSZVF1MWxZalg0Q1NTWHczNXZTbHhFTjVCcXIwaFFMaUtnV0tvU1ZHd25WVm1MY0ZJQ3J4TXhJZEZmX1lORG9zc2ZpWVp0ckpVYm9WX0VXS01LMFE?oc=5",
       "source": "WSLS",
-      "published": "2026-12-26T11:01:01-05:00"
+      "published": "2026-12-26T17:02:23-05:00"
     },
     {
-      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-26T10:46:53-05:00"
+      "title": "In Denial: Minneapolis Needs Bigger Budget Cuts",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQlVNZGdibzR6TUZkaEZha3JDWjliczdBVnAzWEpwX2p1Rkg1SHhwVFh6MXg1aVUxZUtTZGxIaXV5aGlKQXlWTFVubUh6WGJuV0JndmJwcWdhc1Vxd1AzRGtrbTlfejlkZk9USnhJbkhIVnNTa2gtNFA2bGJiTVNXT3BB?oc=5",
+      "source": "Minneapolis Times",
+      "published": "2026-12-26T17:01:37-05:00"
     },
     {
-      "title": "AI is creating fear of job losses, but Congress may have to hire more people to keep up",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2g1UVFKMks2bzctMWxnWmE2UnlxSlRQaFY5WnJKMVBzSHcxRC1idWwyU3U2OXZiQlJPSkFSYVdlRGZRS0tkMjlCd1hERXVvNHBLUmVwSVR0dV9NY1YxbXYwZ3gxeDNlQ1MzU2xVSHR0TmZmQmlFVzlGa2drZHB2WW1XRkVhTDJwTWQtQ0RvV3hQYmd3RDlzQmk0WnRpN2t4cGdIOGtqckxlOE5nckE?oc=5",
-      "source": "MEAWW News",
-      "published": "2026-12-26T10:35:46-05:00"
+      "title": "FENWAY BOWL | JMU leads Pitt at halftime, 21-10",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHFjUnZ3TE5WV0tLNlJyU0JySU5KaTlvZzVUMkhOcmtTNHozMEJWcG9wdnY1dl80UXZuV283ZGkzaW52R1pkUm52UF9YMUlERTBuSTF1cWZaSEhyU3dGeGhQMnR2N3EyTTlSRDM3UlhMTTd3eXhTdjJNbm4wM1prelF3aUFYdDRrVU9GUg?oc=5",
+      "source": "WSLS",
+      "published": "2026-12-26T15:48:27-05:00"
     },
     {
-      "title": "OpGov.news Invites Readers to Submit Pictures for a Weekly Pictorial",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY255QUs2di10eHhlY0tUSEdFTjRZRHlIWEJmV3Z3RF9KTFB1ckE4UkNmcTE3OGpKVVdDeExHeXcxRHpJcTkzZkRESjhMM2xxSjBPVUF2cG1mMmtJWkpzTFRNZ3dTaHZnY3VleTVVaUZSZ1VzV05vamdpcHI2T2plRXNEZHpYZXhlWUlqel9mdGlBQmg3TGc1eHF5Zw?oc=5",
-      "source": "OpGov.News",
-      "published": "2026-12-26T09:40:03-05:00"
+      "title": "Flood Watch Information From National Weather Service for Monday Morning THrough Tuesday Afternoon",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaEdnM0FzMklUaE4zbXJGMDUzZUM2Yk41UVNUb25YUFdXeWtnaDkyMFhqMU9FUFY3TENLOGxHVXVLekdQSGFuTFppWkRnNTVTQ3Q5RUNUaHBycXhVcm9MTEV5ZnlfejAzUlVfdjhJMmNHVmoyZ0ZWS3RvdnNrQlZpVGJHN1JKRjgxRTY3N1JIaHlxQjJzYTNqSURMSjJMbktlb2E1UmI2bmdIYnRraEVnZTlpWmhfT2FLNGktRjdsUHhqLWRvSkluSVlqaVpqSTFqcWdSUVpqbTI5VlE?oc=5",
+      "source": "Bar Harbor Story | Carrie Jones | Substack",
+      "published": "2026-12-26T14:58:02-05:00"
     },
     {
-      "title": "Congressional Oversight Priorities in the 120th",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05Q0xjWC1iZUlQT1d1SDd3UGtWUHE5ZVFVTmlDblBqQVg2M3ZuVjRrNkQ2MEI0OU1OeG1udkRHTWVZQjBoQ0NEbTgzd0oxTDNrbDlweFRtZGlVbDBMMTcwMFpGRmZRcC1fTkNsenViVW1DdWFnRUE?oc=5",
-      "source": "The Contrarian",
-      "published": "2026-12-26T09:00:36-05:00"
+      "title": "Bar Harbor Storm Recovery Update",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVOWk5MFBpbHdVbkN6aUlFSFZKdnhNektSb19zSFE3TC1rTDh0UFpuNGNYY0lOdkhNZHVVakhLcmN1NHBjVXZTTllPVmJXamZTS2N6N0trclg5QVFuaTRuSWRkTFpHSjNXYUo5bC1DOUo4elM5TXRacnh3?oc=5",
+      "source": "Bar Harbor Story | Carrie Jones | Substack",
+      "published": "2026-12-26T14:54:26-05:00"
     }
   ],
   "fiscal": {
