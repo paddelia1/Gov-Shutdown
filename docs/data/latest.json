@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-27T12:20:48-05:00",
+  "generatedAt": "2026-12-27T18:21:05-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-24T12:20:48-05:00",
+  "windowEnd": "2027-01-24T18:21:05-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Why US Congress’ failure to pass defense law matters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTcybUZMNTBBYjEtUVppdldTVmhRTVZPSHZaSktzNDk2TVNrNmxGNi1XY01Od2M1LUxIVmRoVklKcDBrSUJxWjRScVJQTkpWdmhTSGdnaVoyVEZ3TEJuZkxmeHUtaUdHT2Izd0dOV21hRFV4LXVueElEeTZJQ3RYSmJ1anFTUFlFM1VvbFBpX1RlMUh0VEw4?oc=5",
-      "source": "Arab News",
-      "published": "2026-12-27T12:10:47-05:00"
+      "title": "No budget deal: Chicago moves closer to shutdown",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNl9UM1RGSmo4Q0s5UGJNcFd4NFpjSlJkYmJYQXFnVmM0dEFtSm1URFRDdkoteHM5RTNwaElMMDVFejlrNDJUeHM1LXZiSGVqblJENnM2Z0wxbzlROVZ1T1FGS0o3S2JjaVFBcjFRYVB5VS1TaF9iWjhkNkZmekxyMU90X3JOZ3JPTldGWk9n?oc=5",
+      "source": "www.cities929.com",
+      "published": "2026-12-27T17:36:50-05:00"
     },
     {
-      "title": "SkyWest flight from Lynchburg to Chicago diverted to Kentucky airport following windshield issue",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3hCenI3QS1Rc3JscktnaEMyVHVqY1oybmlDTVFscXRWVDdwQnQwU25wZ3RJdk10YTkzYzN2N0NHblVDUFR0NVpubGc0TVBjOUx6aUk4MENrRHBLV2cxbU5BaE56Q0ZwX1NZX2JvZ0NrXzBtbnRhUVN1Q3kzNHFtRkhaRTBSei1HRnhOa3Q0YzV1YW5oTUNqNDFHMDlQbnhVVmNoZG9IWUFaNW1NMEpoRmJFeTRCbDF0WkliLW5pWjgwb3oyblFScXZnMGUyMGQ2UTE4T1BYUQ?oc=5",
-      "source": "WSLS",
-      "published": "2026-12-27T12:01:18-05:00"
+      "title": "Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRS0yUnhLTklKSWhXQWpkMnVTRS0wZEM5MUJVdC1ISFR4QVNrRk1DSTZMTkd0alJPaGYtY2s3ekZSbVBUVHJQQmsxdFhtenV4MVBfelZfOGI3OEVtVnFtX1NKYlpDMjZHQkJ3WWl2d05YMFJQSmlJVTJnU3E3d0RHVW5QRVZaS19uQ0QyM1VDQlFwYThOUHNMWWNVRmZfcUxmSUp1VXo4N3hQZjV1dzBOZXRhZFVESDRYcl8wa0ZwdW9TTmdPNEFydTJ5bERBeGNaLTctc1Vn?oc=5",
+      "source": "Chicago Tribune",
+      "published": "2026-12-27T15:54:44-05:00"
     },
     {
-      "title": "Chicago City Council to meet again in hopes of passing 2027 budget before deadline",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSzY0V1kwdUp6NGJfNkRLU1dtRW5tc0lwTWdEOGJmelBOZ1VLeDE2X3dBR25wb1hSM2V5MndkSV9FQWFMMDJwdUk0WnFWd0NDQ1BGY2VfeXAxT3Qzdkx2b3BoT2laVVphV1lTUFZacGNBNk0zakdBSmRtM3F3X055YUFoOXYtLVlFcHZCNURpR2tSVGM?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-27T10:49:00-05:00"
+      "title": "With shutdown looming, Chicago aldermen seek a third way out of budget impasse",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczZ5dFp2VFFFRERreWs1WUNDbFJvTmJvQi1mTFRfaFVWMWd0VVRjSU5FY1BSdUk1TUM0T3NKR3VOaTRCOC10SE1uQXNxSFVFcUl5MEphRUpOOC1XWWxJTGpEV0tLdkdZaUpvWE5jbllCVDRhRFJzUU5VclhuNkR4TkVhMlUxak1Bc194dGpqSURXM3Y1b2hQb0k5N3VSQQ?oc=5",
+      "source": "Crain's Chicago Business",
+      "published": "2026-12-27T15:53:55-05:00"
     },
     {
-      "title": "Week in review: Test your knowledge of notable news",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTk9yQ3NiUlBIN0JTbERBTVNfdC05bENuVTJGWkQ5MGpLWTFxb25ud1gxWmVFcG0wWEpMVm5LdWl3cjdEcEVIRV9MbjRESlh5U3JLRGFTUjROcWpYc2UwMFlvSTV4UENPWDRsRDF1cGEwUUVUN3lwemlBVlY4cV9iX253S3hRRDV2azNwaEhxRzRuOThEek83M0c4SlFSTnBNMGpCSHJGcXRzbmU2S2VVeE1mN2R4TmpoaHRYbGpWalZfS21aZFZIQ3VLMHJWTGxuR05sM2RB?oc=5",
-      "source": "Lee News Central",
-      "published": "2026-12-27T10:30:00-05:00"
+      "title": "Illinois News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PTHUwZWw2d0E1ZG54dkpDbGZjT2E3bXFfRHZpdmVUakRrbGVsOEVBeTctNnFzVmJsVkR3Q19lTnFYZUZoUFpQeTBTVXhQdlRs?oc=5",
+      "source": "ABC7 Chicago",
+      "published": "2026-12-27T15:49:16-05:00"
     },
     {
-      "title": "TS Lombard: The 2027 Calendar of Market Landmines",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONHZtQXhwMUQ2N1M2aWVVMWIxVlc0aExTb1VnMlBCdmZ2ZVpPZ2xDOEJpQnRBLUpWcEYwWElUSXRsbzJMLTNuR0JVTWpEekhIVlp5UXJySUxzaEdZX0FENno2TWtLckI4ajZYUUdHc0RCSkE2SkVIdDJOMDU1ZXo0OV9IdFVCa2JTYXc?oc=5",
-      "source": "The Dark Side Of The Boom",
-      "published": "2026-12-27T10:02:08-05:00"
+      "title": "City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmQyb2xmTkRCdTBOSm8wNjJWSnBST2dXYVI4WjYyVGVydFBkTzNvZjRodHhLZG5aR2F0SGxicG56bFlsQ0hVSGZZWUJLWEw3QzhvLURkSmNyX3FjRWdDUnB3Szg4YTJXblJTRURGNVRPU0RHcFJjTS1BRlVQdTh4WThtV2VwWE1tbDMxb291SGNqR1dVZmJjRDBCbnE3b294Wm9TV09qTDVycXFxelU1Q1JfS1dXc09NUUJLTXJHWnN3TlBPb1pTclFxejVhZw?oc=5",
+      "source": "Block Club Chicago",
+      "published": "2026-12-27T15:47:16-05:00"
     }
   ],
   "fiscal": {
