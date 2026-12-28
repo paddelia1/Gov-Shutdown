@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-28T06:21:25-05:00",
+  "generatedAt": "2026-12-28T12:21:22-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-25T06:21:25-05:00",
+  "windowEnd": "2027-01-25T12:21:22-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "US Embassy assures continued services amid gov't shutdown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1AxZ1NBUDRMR2l3aVlqWlJDVnpfTFRwdjgzUGxWUHI5My16VzZxWTdqNnBIX0V0M1ZEM0RQbUJqTUx1Z09IN2RfTHlvTk14YXZ3N0ZhSGQ1Mnpaa3VZOGRxQXZ1UWNSM3U4TzJYOWtUODhFd2dwa2xDcUVTTHNLQjJTNjNHLUlLa1ZqU2hULWJYQQ?oc=5",
-      "source": "Manila Standard",
-      "published": "2026-12-28T03:57:11-05:00"
+      "title": "Chicago City Council Remains Deadlocked on 2027 Budget as Shutdown Deadline Nears",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFE5ZkhEd01ZTEJBeElBMDVJSUlkRkpGU0ZkZGxCSWZBNWVZQkhlZTlOM2VjdnBkZU1aMEE0LWhwQ1NCZGl4UGQtQnBfMkdnYUk0bE1GdlRuXzNXSG14b0h1ZXZaX0R0WERMX0FLb0YxZmpjU3VEXy1wa1pXUnlNRTJRQ3JoMkhYYVF2dHpDeTkzZ0VhbDhmSlcyMlNrSlVseFlHMVdoSXdsUGZtUDVr?oc=5",
+      "source": "Chicago Defender",
+      "published": "2026-12-28T10:11:44-05:00"
     },
     {
-      "title": "Coalition falls short of votes to fast-track its Chicago budget as Dec. 29 shutdown deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHFiUklPMzNTTUNzbWdJMzd2cVhtZEVNcFM1NGRXMTRVZ1B0LWpRQVRUdjNqNkpxSFFFRFFNV0NqWjhjZUtPX2wwWlpmZ2FFLUZRQWlsVWdZVGx3cG1sV3VZTHdLdHFfYTRLY2tFUjMxeVJOSldWY0hCRDlsRnMyREtLbWY3Z2ZMQWhUandPejhQWG9hZjUzYS1BdTJuWGhEVEZOamRRWmxTMXViSTV0dEQxSFAtbnhOSVJUX3gxUExkX2h2SmM2a0kzaGJrUWNzb0FSMUhOak9fY1NuVUZHbDZLcw?oc=5",
-      "source": "Southwest Regional Publishing",
-      "published": "2026-12-27T22:52:16-05:00"
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnBfamctdG5LSHRtNlVBU0F0cXhrQnc3ZzQ2empiNXJ2eDRsTndsWGFzS1QtNVliRVcwaG1SQTVTaktodjF1OXJDRGl2bkRCZDdMbTlUMVVfVDlpbDZ3eHhLbkpYc1JmcVI4d2Q3RDRKWDVzOW5RT0tlTFZONDVsN3FTVkgwZHRseXNQSWFIUXdMTm9tbEtHOGg5SVY?oc=5",
+      "source": "Newsweek",
+      "published": "2026-12-28T08:39:00-05:00"
     },
     {
-      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-27T22:18:52-05:00"
+      "title": "Chicago faces government shutdown as budget deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUVrdHlpQmg0bm1ZLXNDWVVGRF9faEIyVGNGcVc4a2pZbWVKeXltY1hUYkkzaWZKQk9iTlgxZDdfUnFEZ2liQTFaLVFVYlZlTlZuNWQxMVYwUFQ3bUVYY2tUTXV0aFZaTktodFZ1N0lEQ1o1SldZZ0tzdzNiNjVpUXlFWUl1bWZCUmdVMmZHSE1NT3Q50gGaAUFVX3lxTE8xLWxodGZVYUxZV2E0bEM3VHkwSWVjSDZ5Z3Jtci1oNlJyd01CRFRXYk1JaTV5NnVSb1lMbzg4TmhKY1ctWnY1RFFsY0F4czctM0JRWGRrMHdWUDJnX3NNOEVjd3oyZ1RCMGZMREtuVmF5NkRDaGwxd2RLZ1h4R2w0cGJsX0dlc2FYMG1KczF0bDJRRnRGUjV0LUE?oc=5",
+      "source": "FOX 32 Chicago",
+      "published": "2026-12-28T08:21:16-05:00"
     },
     {
-      "title": "Will Chicago's city government shut down? The council failed again Sunday, and Tuesday is the deadline",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUUwQ1hYR3NBc0JDRHpIVHI0cmZZWmlIMEN0eEw4UnJ0Mi03VHFzMnZhV3A5UkV1S2ktWk5qMlUzRUp2NnhETWE3SkJlYmNTNHNMOVlNN041ZHN1LUwxTlFfNEhoVXJYMXJKUkNqTENuZEVaUjl2ejNqREVsVHR2aWtPTHRlRWdiMVgwcnpYYlBOSlp1UTBKd0NUR19IblJxU3d5SnYwZEo4RmFRZmlUUWhJN3BrOW9yT3NEYw?oc=5",
-      "source": "Nacionale",
-      "published": "2026-12-27T20:44:03-05:00"
+      "title": "Schumer condemns overnight US strikes on Cuba, calls Trump a 'president of war'",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcExPRXlvdWRwN1lhZVNFS1psX2dtemdIRlB6aGt3cUVkMXRWU2ROXzFhdHFORTlsQzZubGl6MTEzU01RM0hEeVRUWU5lYmVXQV80Si11MHU2aElZWTJNQThYSVVMU05VOFhMLXpOVVZjQTA3aW5IOHktRnZCd3E1MXBOY214NmtXMU1sOUw2N1lVUWtXblRWVXFGTktmOVFDM2NCWFNSY0ctUQ?oc=5",
+      "source": "KMVT",
+      "published": "2026-12-28T08:01:24-05:00"
     },
     {
-      "title": "Chicago fails to pass budget in weekend meeting ahead of deadline",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1naExRUjR6RDQyN0RfdHR0OENvMUJfVm11YjVsV1ZuTVhmdDFLaHZuT0VBWXhnRHg0ZlQ1bXRIR3dmMFMxOVAyakFRam5SVjZuU0dlQlZB?oc=5",
-      "source": "ABC7 Chicago",
-      "published": "2026-12-27T19:45:33-05:00"
+      "title": "FAA Bans U.S. Airlines from Havana Airspace After Strikes",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONk01TDg3V2NQYVUwdTJFOFZyM3VIMGpmejRjODNYU3ZMaWRNMHZhSHRWaktONVZIVmQ4OVE3Q0hzb3FkeGhJUTI3cEdfX0lmMkMyZXA3cUg5Ni0wcTBlR1R3eE81c1hEMDQyRUp4QWVGeWM5RlMtMUdsQzRkd1FqbXRzUU5NbFp3X1p6cTFIbnhnRHM?oc=5",
+      "source": "Tempo.co English",
+      "published": "2026-12-28T07:36:45-05:00"
     }
   ],
   "fiscal": {
