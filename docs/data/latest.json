@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-28T12:21:22-05:00",
+  "generatedAt": "2026-12-28T18:22:00-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-25T12:21:22-05:00",
+  "windowEnd": "2027-01-25T18:22:00-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0015,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 524608.0,
+      "volume": 525169.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Chicago City Council Remains Deadlocked on 2027 Budget as Shutdown Deadline Nears",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFE5ZkhEd01ZTEJBeElBMDVJSUlkRkpGU0ZkZGxCSWZBNWVZQkhlZTlOM2VjdnBkZU1aMEE0LWhwQ1NCZGl4UGQtQnBfMkdnYUk0bE1GdlRuXzNXSG14b0h1ZXZaX0R0WERMX0FLb0YxZmpjU3VEXy1wa1pXUnlNRTJRQ3JoMkhYYVF2dHpDeTkzZ0VhbDhmSlcyMlNrSlVseFlHMVdoSXdsUGZtUDVr?oc=5",
-      "source": "Chicago Defender",
-      "published": "2026-12-28T10:11:44-05:00"
+      "title": "City Council punts budget vote to final day before shutdown deadline",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTUc0ZnZ3UVUzNGY2NGhGZ3lUZXV4WG1nRVdFV2F0UlJEQ2FfYVhEcU9FMEx1WnNzWjZvZndSUU81NEVRWlBLc3REOTEyaDdjaDRIbDhocmgzWTNEN1J2NnJuUVJoZG54aXgtbHlCdnNPYk5WclVnTUtSbm1VOHFBRzZqZXRoNGFIZUdqbHc4ZnEySExReXJXQUdweUdhQQ?oc=5",
+      "source": "Crain's Chicago Business",
+      "published": "2026-12-28T17:38:23-05:00"
     },
     {
-      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnBfamctdG5LSHRtNlVBU0F0cXhrQnc3ZzQ2empiNXJ2eDRsTndsWGFzS1QtNVliRVcwaG1SQTVTaktodjF1OXJDRGl2bkRCZDdMbTlUMVVfVDlpbDZ3eHhLbkpYc1JmcVI4d2Q3RDRKWDVzOW5RT0tlTFZONDVsN3FTVkgwZHRseXNQSWFIUXdMTm9tbEtHOGg5SVY?oc=5",
-      "source": "Newsweek",
-      "published": "2026-12-28T08:39:00-05:00"
-    },
-    {
-      "title": "Chicago faces government shutdown as budget deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUVrdHlpQmg0bm1ZLXNDWVVGRF9faEIyVGNGcVc4a2pZbWVKeXltY1hUYkkzaWZKQk9iTlgxZDdfUnFEZ2liQTFaLVFVYlZlTlZuNWQxMVYwUFQ3bUVYY2tUTXV0aFZaTktodFZ1N0lEQ1o1SldZZ0tzdzNiNjVpUXlFWUl1bWZCUmdVMmZHSE1NT3Q50gGaAUFVX3lxTE8xLWxodGZVYUxZV2E0bEM3VHkwSWVjSDZ5Z3Jtci1oNlJyd01CRFRXYk1JaTV5NnVSb1lMbzg4TmhKY1ctWnY1RFFsY0F4czctM0JRWGRrMHdWUDJnX3NNOEVjd3oyZ1RCMGZMREtuVmF5NkRDaGwxd2RLZ1h4R2w0cGJsX0dlc2FYMG1KczF0bDJRRnRGUjV0LUE?oc=5",
+      "title": "Chicago City Council fails to pass budget with one day left to avoid shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OOVZvM2p5Nm5tOWJvckMtcjJnZHN4VDVaR3o4TGk1TGRTNkVlaEItNkprWTYxSHRSVUowUW9Ic3NXX0Zac0ZMa0hrbVZmOVNZWGo1ZDNLdkNGdGpOSF9zWlRxMTB6d9IBa0FVX3lxTE9wbW96a1cxcW1ZRnVpMFRFLVlvR0FrdGhGZmdaSThiWExnQjRudWxOMFJiaXJqTlA1cU1sNW42UnJfaDBxTGFIS0VHZUJRaDRZRFZCNnZtdkFERXJWUzVUT185SGRmS2JpWmlV?oc=5",
       "source": "FOX 32 Chicago",
-      "published": "2026-12-28T08:21:16-05:00"
+      "published": "2026-12-28T17:31:20-05:00"
     },
     {
-      "title": "Schumer condemns overnight US strikes on Cuba, calls Trump a 'president of war'",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcExPRXlvdWRwN1lhZVNFS1psX2dtemdIRlB6aGt3cUVkMXRWU2ROXzFhdHFORTlsQzZubGl6MTEzU01RM0hEeVRUWU5lYmVXQV80Si11MHU2aElZWTJNQThYSVVMU05VOFhMLXpOVVZjQTA3aW5IOHktRnZCd3E1MXBOY214NmtXMU1sOUw2N1lVUWtXblRWVXFGTktmOVFDM2NCWFNSY0ctUQ?oc=5",
-      "source": "KMVT",
-      "published": "2026-12-28T08:01:24-05:00"
+      "title": "Council’s Budget Stalemate Continues A Day Before Shutdown, But Some See Progress",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGdkOTFuWDZwelRWbXlQMi1SRW1QYkdlc3YxV2k2UXV3OXlEN1hfcEp2NXRRVEhhdnd0NXFaYjVGTjFwVjVUNk5YUjFjMWZlbTJuaEdhZ01GbU1LMXpRNWJLOWU0dHlqaE5uNzhzZF9sXzZKUVNOSUNURVNvU05CR0M5Y2JxTnFZZVY3WENCQk9XbEFlbjJqSWEtR2ZoUUd0OFJMSGoza243RDZFNUdnUXFkLWpGcjF5YjlLMQ?oc=5",
+      "source": "Block Club Chicago",
+      "published": "2026-12-28T17:22:23-05:00"
     },
     {
-      "title": "FAA Bans U.S. Airlines from Havana Airspace After Strikes",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONk01TDg3V2NQYVUwdTJFOFZyM3VIMGpmejRjODNYU3ZMaWRNMHZhSHRWaktONVZIVmQ4OVE3Q0hzb3FkeGhJUTI3cEdfX0lmMkMyZXA3cUg5Ni0wcTBlR1R3eE81c1hEMDQyRUp4QWVGeWM5RlMtMUdsQzRkd1FqbXRzUU5NbFp3X1p6cTFIbnhnRHM?oc=5",
-      "source": "Tempo.co English",
-      "published": "2026-12-28T07:36:45-05:00"
+      "title": "Chicago City Council again fails to pass budget with government shutdown a day away",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUFpHOTBzelZPX2tKMnA1TThKREUzbnhqaHc0a29mUzg4V0VfZ200aURWdmJ3UVlYYWVHWDVwc290NVBYMEppVXNsb1ZDelJhSzQ1WjVPMGtOeFVjVlUyd1dIWm0tSzkxOF9iYTlDYVYyV0t5eU1uUEpuRGNDbEhLNnM0Yi1QZXhGV2xHT2szVGhjOV8zZ3hUOVFwNkNycTRTNnZSQlR1eVlfWEVZSjBacFF2UkR2NTlNVXhCTUlxMA?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-28T17:11:00-05:00"
+    },
+    {
+      "title": "Chicago City Council Adjourns Without Budget Deal; 1 Day Until Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2JCNExYYjVvME5FdmQ5R3VlRmMwUlVRd0ZVNHpCLVo2WkhTNW1HTGkxVmZqbHA5cTd1cVhVY293cDJQZ2w5YWhfVUJQUDZKU3pDUUhRa09tYWItclU4SnFuYkkxcWZLU25yNU9iTzhKX0puUW1HWnpSNGhkQjVYVlR1QnFRZTRjWVVBSlpYOGdNeVp1Q0hzdFVNYVpmdXYycUNqWEtR?oc=5",
+      "source": "WTTW News",
+      "published": "2026-12-28T17:07:30-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40833934536082.87,
-    "debtDate": "2026-12-23",
+    "debtTotal": 40867328461903.86,
+    "debtDate": "2026-12-24",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40632915000000.0,
-    "headroom": 471081000000.0,
-    "limitDate": "2026-12-23",
-    "cash": 872525000000.0,
-    "cashDate": "2026-12-23"
+    "debtSubjectToLimit": 40660860000000.0,
+    "headroom": 443136000000.0,
+    "limitDate": "2026-12-24",
+    "cash": 877329000000.0,
+    "cashDate": "2026-12-24"
   },
   "skipped": [
     {
