@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-29T12:21:27-05:00",
+  "generatedAt": "2026-12-29T18:21:18-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-26T12:21:27-05:00",
+  "windowEnd": "2027-01-26T18:21:18-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -16,9 +16,9 @@
   },
   "consensus": {
     "probability": 0.01,
-    "median": 0.0055,
-    "mean": 0.0055,
-    "spread": 0.009,
+    "median": 0.0052,
+    "mean": 0.0052,
+    "spread": 0.0095,
     "sourceCount": 2,
     "confidence": "Medium",
     "method": "Weighted log-odds pool"
@@ -28,7 +28,7 @@
       "source": "Polymarket",
       "market": "Government shutdown by December 31?",
       "url": "https://polymarket.com/event/government-shutdown-by",
-      "probability": 0.001,
+      "probability": 0.0005,
       "endDate": "2026-12-31T23:59:00-05:00",
       "volume": 525833.0,
       "volumeUnit": "USD",
@@ -47,45 +47,45 @@
   ],
   "headlines": [
     {
-      "title": "Aldermen Propose Budget Compromise Just Hours Before Potential Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWXV0TkhmWVdLR1RlWnczcWRKc043OExfNmxnWndESmdQZWFIUzA2VGdvbHQwRERJeVJONDVxWWtaa1ZXbU5sckJkdmZ5ekJKVHlpYjNkUG14UW1MMm82V1pJcVF1blhrLV8yLWFwVS1SUG1zOGVLZU5zRTN0bmN2SVB0MVpPcHJqN01YOE15NWIteC1oR0VSdC05MWlXRWU2dW5EMHJobk8tQjllUmhpSXFSVWlQeDNNZG05b1hlSWw?oc=5",
-      "source": "Block Club Chicago",
-      "published": "2026-12-29T10:18:25-05:00"
+      "title": "Chicago Council Passes 2027 Budget to Prevent Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56dHJMaXV5OHFSR2JLLWxwT3RpZ1RMaEdUWlVDdUFRY1EwOGl2d1d0T09yR0N5MWxrTTJ2ZXhUSnpwOHEyWnVJcFd4Rk82dFJvLUNubW9DRHowUlBFSkprZFRRcEFqeGVZRzFhaUJHMTk0dDFq?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "published": "2026-12-29T17:37:00-05:00"
     },
     {
-      "title": "Chicago faces first-ever government shutdown ahead of midnight deadline",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVW1XM2p5RVhsd0FOUlBvZWRyekRpd2tYSXdkN0E3Q2xJckpTOFBVVDJvblZoSFA4bXJqSDRTX1Y3V3Fpb3BjTTJ4NVNpRDV2VzNfdGktRDdxUWdJUE1CUDN6VFlfRFducmFXVVo0eURaRWdUQU4yeGtaajVPeHZjdzByU183MEtoczk2MUdCVdIBlAFBVV95cUxOLXVqeDJEMnZEeWFaaEVZOWQxUUdvVjVTdmJITVRJNGdhb0V5dVVDa3REM0RzUFNibC1KU1FMNGpQNkZoRXVuZjlZN1R1YlQ5MVFrMnRQbmhzNjYweDJkb0pSd3h1czFOLXJlNE5fSmh5WmFOZEVLeDBiTHFUVE51MVd1OHA2UUVoQURVRnVLZldMczBO?oc=5",
+      "title": "Chicago City Council approves last-minute compromise budget plan to avoid government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmtiWGVZQS01UVZ5OWhGczc4QjB5VEJtNWVmY3hraTZvZDVzWTJpRkhTM19SWjRLM0NVYWZUZVVPTEhLZ0E0VnFyaTk1UllENE5UQ0RYSk9WUGJCQlNnaGpuSWxIQlRULXF4dF9lUTRJTDNGQ3l4V0hDMzdVR3lQdHJMUkdhYjVDX1R6eFh2T0tqYm8?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-29T17:32:14-05:00"
+    },
+    {
+      "title": "City Council defies Johnson, passes budget to avert shutdown",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2EtOThwcDU0ZWd6eHJBdjIzRjJ0TVgwYWtlTFY1NUxjVTRXcDk1bDNnMGtVRm14THpTSFpXU1ByWnBicjF4bWZ1WUVxNVVxV0tsRS1ZeHZ1VFpSRks1NV93aGhYZ2syMDhnV1hrRWQ1bkNfdHFlWTZvLXktcWxaU0hlNWY4c2ZRSVRQOEdUWm9Pd2J5UzRMRFY1M0hSQQ?oc=5",
+      "source": "Crain's Chicago Business",
+      "published": "2026-12-29T17:30:00-05:00"
+    },
+    {
+      "title": "Chicago avoids government shutdown with last-minute budget deal",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02eUlSbkhqaUJtVmduNHdreWFpRkFYa2pTLUNPQjJQZ2U0MFF3MDVRbWtXbEhsNkFQWmVNWm5XY3EzMTZDNmgxTndDbUpQaEpBQmRTTVBYYk13SngwbXlWNDRVT3ZWQdIBa0FVX3lxTFA1a2pIYmtnT0t1dzI2SmlLVk00R1d6a1B5U0dGSEJWUjJiLWtOU1p0S1R2YVVwSl9ZQXR2YTctNEdxTFNsQjZ3WnZLOTNScXRYOE4tR2V2UVMtX21hcmVtVWZpRWxCcndUcG9j?oc=5",
       "source": "FOX 32 Chicago",
-      "published": "2026-12-29T09:39:38-05:00"
+      "published": "2026-12-29T17:24:53-05:00"
     },
     {
-      "title": "Council members propose last-minute budget compromise on final day before government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
-      "source": "Chicago Sun-Times",
-      "published": "2026-12-29T09:37:00-05:00"
-    },
-    {
-      "title": "Chicago faces government shutdown: What it could mean for your taxes and city services",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bVp2cW9GTFhGZnJiWG10QVFKM0xKQVEzTFFhYnZfYmdPaTZtZ3NpVExZSnJNUXRyR0FOX1FIRnNtVFZDVUp6ZWZkQlJYTTJkS012bVRGdElzanI3WXhORzY0czkwZ9IBa0FVX3lxTE9RdDB5bDVMWlMzbHRKdTA2cnYxbmE3NHYwbmhJSV9lS1cxREIwcE1qNWlybWEzZ2plZUY5NEhMb3RISWpBanRBSlNITDJrcHJNYVlSRjBCM193YWhwTm1zNXhuLWFXcUVUSmY4?oc=5",
-      "source": "FOX 32 Chicago",
-      "published": "2026-12-29T09:30:55-05:00"
-    },
-    {
-      "title": "Chicago faces first ever shutdown over 2027 budget",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREZMd3RhSXZZMnBqOGMwMlF4ellWREdZYWFjb2NVbDBkbUtsUmlzQk9Jb2NPT3pLWkFZYjFzbm5DS1NVc3h5bFNFR00tYURVSS1WV1otSWNVbnJaU01jYVdzUXlrMmluQ1BZdVJpaWlfUU9IYlZlbU1GUGFHSkNQUA?oc=5",
-      "source": "Rolling Out",
-      "published": "2026-12-29T09:22:55-05:00"
+      "title": "Chicago barely avoids government shutdown after last-minute vote",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZZ1N1VkZIZGJPbjZRT1RJbXY2YnNBWWJsanFxRWRWTXQ4ckRSbzJ2MFE5OWFnbkw1SWR3?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-29T17:22:21-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40867328461903.86,
-    "debtDate": "2026-12-24",
+    "debtTotal": 40913914962918.97,
+    "debtDate": "2026-12-28",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40660860000000.0,
-    "headroom": 443136000000.0,
-    "limitDate": "2026-12-24",
-    "cash": 877329000000.0,
-    "cashDate": "2026-12-24"
+    "debtSubjectToLimit": 40710947000000.0,
+    "headroom": 393049000000.0,
+    "limitDate": "2026-12-28",
+    "cash": 947561000000.0,
+    "cashDate": "2026-12-28"
   },
   "skipped": [
     {
