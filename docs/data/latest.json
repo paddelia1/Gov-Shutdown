@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-30T06:21:25-05:00",
+  "generatedAt": "2026-12-30T15:16:34-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-27T06:21:25-05:00",
+  "windowEnd": "2027-01-27T15:16:34-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,34 +47,34 @@
   ],
   "headlines": [
     {
-      "title": "Chicago 2027 Budget Passes: Taxes, Libraries & Youth Jobs",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10N1dzc25NOGltamJYaVp0MGlLVmZTLVRoYWEzQ05vSkdCUVJzT2tzUTlDM0g0TEZ1MHB4YWMxZ0xnU0RqNnkwU0hTa0RrZGlZWW9GSnIxX3o0amNiV3BzSUhrVzlmWnBxX0ZNcnZ4QQ?oc=5",
-      "source": "whatstheword.tv",
-      "published": "2026-12-30T03:42:34-05:00"
+      "title": "AI Model's Viral 2027 Predictions Include Alien Confirmation, Government Shutdown and SpaceX-Tesla Deal",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWJSSzBjM1g5bXhqOHIzVUlPVjZyTld2LXQwcGRXeUNFaVlBaWx2NlB4OC04OTVBa1JWb3FIb0VxOWVqcEZUTXV1emV1bm1qRkltNUdSNTBva2FWdjVjb3FvTXJNTlBvMzRBdjFOMWxOYXJIbDFOM2VPblBBcVdSdQ?oc=5",
+      "source": "International Business Times UK",
+      "published": "2026-12-30T10:37:46-05:00"
     },
     {
-      "title": "Chicago Avoids Shutdown With Budget Passage",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUThiazRtLXNsSm9VbVoxWW9BMmVJQ3BPckhnU0paVVFXaW9KblJ4ek1Pek1pWmQ1Vk9aYlVRc1VIZE9CUGx0QWUyUmQwblViX1NlWU0zMDhmZXppRldIc05UMzVnUnRtU1RrQW43MTNRZEJ2R0ZqMlc3YkZ6U0p5OFFDZHZ5MEV2OWZtcTRTZWo?oc=5",
-      "source": "Newsradio 600 KOGO",
-      "published": "2026-12-29T23:44:00-05:00"
-    },
-    {
-      "title": "Chicago Council passes $17B budget, avoiding government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1hacmJpNGtnX2FRWjVrQUVyMHB3eHZEQTNDS0d2NzhUUkw2RWY4c0ZQQ2hPak9wNk5xb1QxLVJ0eG5OR1NqY1pXVUREaDMwc0pOQl9wbTlILTVNZ01SX2U5LVl6UkNhcHBBNkdwTUh3b2gtQ3VGS3Z6aXd2d3ZQcDFCWnV5NHNQZVNZS3JqZVlyMmhBclhKTzV1enZrbi02cGlHYTRTZjYxdw?oc=5",
-      "source": "ABC7 Chicago",
-      "published": "2026-12-29T23:17:41-05:00"
-    },
-    {
-      "title": "City Council passes budget on last day before government shutdown",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
-      "source": "Chicago Sun-Times",
-      "published": "2026-12-29T21:41:00-05:00"
+      "title": "Chicago Narrowly Avoided A Government Shutdown, But Is Anyone Happy With The Budget?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVM2eUdET3F0RVdzUWFWU0xacWpSRGRRWm0yYUUxcW9aWHFBRXVqaElpZlA2ZWhyWm42RjFqdmVydi1aNHRhTUlGQnRaX2l5NnVuX3pHdDRsVnhNWU52ZFRvQzI4YURTMmFGZE5zbGwyS2dDem4zUW5LTS0xYTdZV25TVmllZEM2WV93Y3czUlBSXzYtbGY3U2RvckpRanB3emJBSWpsU1hjSE1oZ0s3SmFfanBXUE5mUEU3NVRoQm4?oc=5",
+      "source": "Block Club Chicago",
+      "published": "2026-12-30T09:25:00-05:00"
     },
     {
       "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
       "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-29T20:58:52-05:00"
+      "published": "2026-12-30T09:03:55-05:00"
+    },
+    {
+      "title": "Ball in Mayor Johnson's court after Chicago City Council narrowly passes 2027 budget plan",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnhWOWFfaV84bnlSWXcxdlRNdHhBN0N6dU1TbG1EdFZJbENwMllrU1FaTzFNZmxiTXJzZVZsOXRCZHhlWDNKRmItU1N4Mmk1UHVid2Q4LXFlOGYyVlg1UEVlTDJVXzBpbHYyWFVCbHF5VkVjM2JyZjhYOWlUTVg2Z2w0TjhaeUVEdEF2Wk41alhlQ0tfSmZ2Um0zczFEdw?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-30T08:36:24-05:00"
+    },
+    {
+      "title": "Chicago 2027 Budget Passes: Taxes, Libraries & Youth Jobs",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10N1dzc25NOGltamJYaVp0MGlLVmZTLVRoYWEzQ05vSkdCUVJzT2tzUTlDM0g0TEZ1MHB4YWMxZ0xnU0RqNnkwU0hTa0RrZGlZWW9GSnIxX3o0amNiV3BzSUhrVzlmWnBxX0ZNcnZ4QQ?oc=5",
+      "source": "whatstheword.tv",
+      "published": "2026-12-30T03:42:34-05:00"
     }
   ],
   "fiscal": {
