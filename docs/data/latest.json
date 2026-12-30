@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-30T15:16:34-05:00",
+  "generatedAt": "2026-12-30T18:21:31-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-27T15:16:34-05:00",
+  "windowEnd": "2027-01-27T18:21:31-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,6 +47,18 @@
   ],
   "headlines": [
     {
+      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-12-30T16:28:31-05:00"
+    },
+    {
+      "title": "Pima County: 18,000 patients served, nearly 35,000 naloxone kits distributed",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlRfZUNTTDR2SkprRU1SdGU2QlNHTjZlOTA3a2kxckdyb3pEUFd6RmdIYm9YbWItczktckwzNFRoNnc5bXBIZ2VvUVJtenVQdmRkYms1TDBuemZpUHBQSDVnal9HSXBSbkRkTWFsVEJmXzRrbEhVME1pU0hfcElWWjhqbWp0VWRKME0xeXByNG8ySXZGdTBWRWE3QUd0NnB2RVJMTG11R1bSAbwBQVVfeXFMTjZ6WUdjNUxCNWZ0VkRZSmdxUnBWQ1ZGV1EtNjhIMC1mNmswRFV4T2h5OU4tQlpBSHAwbVQtNENqbjFGdGpmRkM1ZVpqam9jM3dwcWxoeTJ1OU9ma3hDZERvd1BZTjAzN0E1ZDF1R1hROVNKeTNVYUNVMkhBa25TTVpFTnlBX1RWLUgyWWJtTHFRNENRQVdNMTdWeVcyLUtlX3R1d3RHOGo5U3lVVzljT2hVM3BtX1dvb2dMdmY?oc=5",
+      "source": "KOLD",
+      "published": "2026-12-30T14:46:00-05:00"
+    },
+    {
       "title": "AI Model's Viral 2027 Predictions Include Alien Confirmation, Government Shutdown and SpaceX-Tesla Deal",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWJSSzBjM1g5bXhqOHIzVUlPVjZyTld2LXQwcGRXeUNFaVlBaWx2NlB4OC04OTVBa1JWb3FIb0VxOWVqcEZUTXV1emV1bm1qRkltNUdSNTBva2FWdjVjb3FvTXJNTlBvMzRBdjFOMWxOYXJIbDFOM2VPblBBcVdSdQ?oc=5",
       "source": "International Business Times UK",
@@ -59,33 +71,21 @@
       "published": "2026-12-30T09:25:00-05:00"
     },
     {
-      "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-30T09:03:55-05:00"
-    },
-    {
       "title": "Ball in Mayor Johnson's court after Chicago City Council narrowly passes 2027 budget plan",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnhWOWFfaV84bnlSWXcxdlRNdHhBN0N6dU1TbG1EdFZJbENwMllrU1FaTzFNZmxiTXJzZVZsOXRCZHhlWDNKRmItU1N4Mmk1UHVid2Q4LXFlOGYyVlg1UEVlTDJVXzBpbHYyWFVCbHF5VkVjM2JyZjhYOWlUTVg2Z2w0TjhaeUVEdEF2Wk41alhlQ0tfSmZ2Um0zczFEdw?oc=5",
       "source": "CBS News",
       "published": "2026-12-30T08:36:24-05:00"
-    },
-    {
-      "title": "Chicago 2027 Budget Passes: Taxes, Libraries & Youth Jobs",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10N1dzc25NOGltamJYaVp0MGlLVmZTLVRoYWEzQ05vSkdCUVJzT2tzUTlDM0g0TEZ1MHB4YWMxZ0xnU0RqNnkwU0hTa0RrZGlZWW9GSnIxX3o0amNiV3BzSUhrVzlmWnBxX0ZNcnZ4QQ?oc=5",
-      "source": "whatstheword.tv",
-      "published": "2026-12-30T03:42:34-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40913914962918.97,
-    "debtDate": "2026-12-28",
+    "debtTotal": 40898974607447.85,
+    "debtDate": "2026-12-29",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40710947000000.0,
-    "headroom": 393049000000.0,
-    "limitDate": "2026-12-28",
-    "cash": 947561000000.0,
-    "cashDate": "2026-12-28"
+    "debtSubjectToLimit": 40694703000000.0,
+    "headroom": 409293000000.0,
+    "limitDate": "2026-12-29",
+    "cash": 913945000000.0,
+    "cashDate": "2026-12-29"
   },
   "skipped": [
     {
