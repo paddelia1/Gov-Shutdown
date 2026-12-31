@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-31T06:21:29-05:00",
+  "generatedAt": "2026-12-31T12:21:14-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-28T06:21:29-05:00",
+  "windowEnd": "2027-01-28T12:21:14-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0005,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 527033.0,
+      "volume": 527043.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -46,6 +46,12 @@
     }
   ],
   "headlines": [
+    {
+      "title": "Chicago City Council Passes $17.6 Billion Budget, Averting Government Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GMWdZWDExLU9jMzdrdFV5N2RrQUhLVS01alJNUW1QMmlJWkhzb0wtQXc5d2NaVzhfWnNFeFd6NHhEZ3EyMWxtbGNqaER5TGh3MkxzNnJIb3pwUF95aEJhbDRWUFJXMmxid0plZ1pWOGFvQlFod19J?oc=5",
+      "source": "Chicago Defender",
+      "published": "2026-12-31T09:26:18-05:00"
+    },
     {
       "title": "Chicago passes $17.6 billion budget 27-23, averting the city’s first-ever government shutdown",
       "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVEF1OThmLU5YTlpXVkdIdU5RS0M5TnBqS19VUnNhQkpSX1V6Q2t2ZkphaURubDI0NlktdTNqZWdUbXpPTjZkTUlQbWRjT1BEUDhJaF9uUXJ3QkN6QVBsWlRXUElZbVpubXRNSFpYYUJlRFBwWHpjX0dSZkFqYjMyei14N01OQW8tdTJiNklhQTkwTWNjVXM1eWlMLS11Si1aU3c3RHc2V0xQT3JLT1RlYjdoamtRdnd3ODVja21jcW5NQlFOY1IwTDc1cGExN1g2S1htWDVoSFg1SVh2d0NKdm1QTGhBcUctWDFiOXNEbXRuRXR6ZDlSeTl1UVF0TWtPNzBOckZiMmg4dnZCWnpLTzBIQWtMU1ZEdGxUa1BQbXd6UVJzTEJLWUw1R1hSaW5Ia3NQVjJYNWlCZ1M0V0dNbWFKOVZvdXJNQVExVVNjRWxibmNNR0VMaDZBSUFESUNFWWJudWFXUnJmd0tVYmFMUGJ4eUFZQXdGN3pz0gH7AkFVX3lxTE9UQXU5OGYtTlhOWldWR0h1TlFLQzlOcGpLX1VSc2FCSlJfVXpDa3ZmSmFpRG5sMjQ2WS11M2plZ1Rtek9ONmRNSVBtZGNPUERQOEloX25RcndCQ3pBUGxaVFdQSVltWm5tdE1IWlhhQmVEUHBYemNfR1JmQWpiMzJ6LXg3TU5Bby11MmI2SWFBOTBNY2NVczV5aUwtLXVKLVpTdzdEdzZXTFBPcktPVGViN2hqa1F2d3c4NWNrbWNxbk1CUU5jUjBMNzVwYTE3WDZLWG1YNWhIWDVJWHZ3Q0p2bVBMaEFxRy1YMWI5c0RtdG5FdHpkOVJ5OXVRUXRNa083ME5yRmIyaDh2dkJaektPMEhBa0xTVkR0bFRrUFBtd3pRUnNMQktZTDVHWFJpbkhrc1BWMlg1aUJnUzRXR01tYUo5Vm91ck1BUTFVU2NFbGJuY01HRUxoNkFJQURJQ0VZYm51YVdScmZ3S1ViYUxQYnh5QVlBd0Y3enM?oc=5",
@@ -69,12 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUDYybE14UVVpclhlYUdVU3BDZmNfMGllNDZ6aDlmSmVOZkNQY3NxeWZxMmZpTHg3LURDLW16OVM2ZnRnRWJwNTd2OUxNSWFTaXNvRzJiZGhuS3NCOGV4QW1Cd0JQSUNWNF84ZXBUXzhLRXZWOXlCR09NemhGOHNBYnA2VkFWdy1renNpX2FYXy1sdU45QUpEOHhGTFpQQ2M3dnZZemNnR1VDREk2bVhsZGlfNllKN1A0TEdVMlNPQ2E4a1k0T1E?oc=5",
       "source": "inkl",
       "published": "2026-12-30T10:37:46-05:00"
-    },
-    {
-      "title": "Chicago Narrowly Avoided A Government Shutdown, But Is Anyone Happy With The Budget?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVM2eUdET3F0RVdzUWFWU0xacWpSRGRRWm0yYUUxcW9aWHFBRXVqaElpZlA2ZWhyWm42RjFqdmVydi1aNHRhTUlGQnRaX2l5NnVuX3pHdDRsVnhNWU52ZFRvQzI4YURTMmFGZE5zbGwyS2dDem4zUW5LTS0xYTdZV25TVmllZEM2WV93Y3czUlBSXzYtbGY3U2RvckpRanB3emJBSWpsU1hjSE1oZ0s3SmFfanBXUE5mUEU3NVRoQm4?oc=5",
-      "source": "Block Club Chicago",
-      "published": "2026-12-30T09:25:00-05:00"
     }
   ],
   "fiscal": {
