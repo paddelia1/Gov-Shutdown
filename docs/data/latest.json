@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-30T18:21:31-05:00",
+  "generatedAt": "2026-12-31T06:21:29-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-27T18:21:31-05:00",
+  "windowEnd": "2027-01-28T06:21:29-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -30,7 +30,7 @@
       "url": "https://polymarket.com/event/government-shutdown-by",
       "probability": 0.0005,
       "endDate": "2026-12-31T23:59:00-05:00",
-      "volume": 525833.0,
+      "volume": 527033.0,
       "volumeUnit": "USD",
       "weight": 1.0
     },
@@ -47,6 +47,12 @@
   ],
   "headlines": [
     {
+      "title": "Chicago passes $17.6 billion budget 27-23, averting the city’s first-ever government shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVEF1OThmLU5YTlpXVkdIdU5RS0M5TnBqS19VUnNhQkpSX1V6Q2t2ZkphaURubDI0NlktdTNqZWdUbXpPTjZkTUlQbWRjT1BEUDhJaF9uUXJ3QkN6QVBsWlRXUElZbVpubXRNSFpYYUJlRFBwWHpjX0dSZkFqYjMyei14N01OQW8tdTJiNklhQTkwTWNjVXM1eWlMLS11Si1aU3c3RHc2V0xQT3JLT1RlYjdoamtRdnd3ODVja21jcW5NQlFOY1IwTDc1cGExN1g2S1htWDVoSFg1SVh2d0NKdm1QTGhBcUctWDFiOXNEbXRuRXR6ZDlSeTl1UVF0TWtPNzBOckZiMmg4dnZCWnpLTzBIQWtMU1ZEdGxUa1BQbXd6UVJzTEJLWUw1R1hSaW5Ia3NQVjJYNWlCZ1M0V0dNbWFKOVZvdXJNQVExVVNjRWxibmNNR0VMaDZBSUFESUNFWWJudWFXUnJmd0tVYmFMUGJ4eUFZQXdGN3pz0gH7AkFVX3lxTE9UQXU5OGYtTlhOWldWR0h1TlFLQzlOcGpLX1VSc2FCSlJfVXpDa3ZmSmFpRG5sMjQ2WS11M2plZ1Rtek9ONmRNSVBtZGNPUERQOEloX25RcndCQ3pBUGxaVFdQSVltWm5tdE1IWlhhQmVEUHBYemNfR1JmQWpiMzJ6LXg3TU5Bby11MmI2SWFBOTBNY2NVczV5aUwtLXVKLVpTdzdEdzZXTFBPcktPVGViN2hqa1F2d3c4NWNrbWNxbk1CUU5jUjBMNzVwYTE3WDZLWG1YNWhIWDVJWHZ3Q0p2bVBMaEFxRy1YMWI5c0RtdG5FdHpkOVJ5OXVRUXRNa083ME5yRmIyaDh2dkJaektPMEhBa0xTVkR0bFRrUFBtd3pRUnNMQktZTDVHWFJpbkhrc1BWMlg1aUJnUzRXR01tYUo5Vm91ck1BUTFVU2NFbGJuY01HRUxoNkFJQURJQ0VZYm51YVdScmZ3S1ViYUxQYnh5QVlBd0Y3enM?oc=5",
+      "source": "Social News XYZ",
+      "published": "2026-12-30T19:41:19-05:00"
+    },
+    {
       "title": "Trump Signs Funding Bill To Avert US Government Shutdown",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
       "source": "LEADERSHIP Newspapers",
@@ -60,8 +66,8 @@
     },
     {
       "title": "AI Model's Viral 2027 Predictions Include Alien Confirmation, Government Shutdown and SpaceX-Tesla Deal",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWJSSzBjM1g5bXhqOHIzVUlPVjZyTld2LXQwcGRXeUNFaVlBaWx2NlB4OC04OTVBa1JWb3FIb0VxOWVqcEZUTXV1emV1bm1qRkltNUdSNTBva2FWdjVjb3FvTXJNTlBvMzRBdjFOMWxOYXJIbDFOM2VPblBBcVdSdQ?oc=5",
-      "source": "International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUDYybE14UVVpclhlYUdVU3BDZmNfMGllNDZ6aDlmSmVOZkNQY3NxeWZxMmZpTHg3LURDLW16OVM2ZnRnRWJwNTd2OUxNSWFTaXNvRzJiZGhuS3NCOGV4QW1Cd0JQSUNWNF84ZXBUXzhLRXZWOXlCR09NemhGOHNBYnA2VkFWdy1renNpX2FYXy1sdU45QUpEOHhGTFpQQ2M3dnZZemNnR1VDREk2bVhsZGlfNllKN1A0TEdVMlNPQ2E4a1k0T1E?oc=5",
+      "source": "inkl",
       "published": "2026-12-30T10:37:46-05:00"
     },
     {
@@ -69,12 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVM2eUdET3F0RVdzUWFWU0xacWpSRGRRWm0yYUUxcW9aWHFBRXVqaElpZlA2ZWhyWm42RjFqdmVydi1aNHRhTUlGQnRaX2l5NnVuX3pHdDRsVnhNWU52ZFRvQzI4YURTMmFGZE5zbGwyS2dDem4zUW5LTS0xYTdZV25TVmllZEM2WV93Y3czUlBSXzYtbGY3U2RvckpRanB3emJBSWpsU1hjSE1oZ0s3SmFfanBXUE5mUEU3NVRoQm4?oc=5",
       "source": "Block Club Chicago",
       "published": "2026-12-30T09:25:00-05:00"
-    },
-    {
-      "title": "Ball in Mayor Johnson's court after Chicago City Council narrowly passes 2027 budget plan",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnhWOWFfaV84bnlSWXcxdlRNdHhBN0N6dU1TbG1EdFZJbENwMllrU1FaTzFNZmxiTXJzZVZsOXRCZHhlWDNKRmItU1N4Mmk1UHVid2Q4LXFlOGYyVlg1UEVlTDJVXzBpbHYyWFVCbHF5VkVjM2JyZjhYOWlUTVg2Z2w0TjhaeUVEdEF2Wk41alhlQ0tfSmZ2Um0zczFEdw?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-30T08:36:24-05:00"
     }
   ],
   "fiscal": {
