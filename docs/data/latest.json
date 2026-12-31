@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2026-12-31T12:21:14-05:00",
+  "generatedAt": "2026-12-31T18:21:18-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-28T12:21:14-05:00",
+  "windowEnd": "2027-01-28T18:21:18-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -47,6 +47,18 @@
   ],
   "headlines": [
     {
+      "title": "Shutdown showdown looms as Democrats take Congress and funding deadline nears",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFd4RjFCZEZnTFVCQ05tX24xajZMSW1HMk5KaktsU1RLQlhWb21CMEgzYUJGbkJobWdnekJ2clhDbk1MSUVLcVEyVWM4MFZFNWE3VGhFa0l5a3lQQUlJQ3BlRjduUFQ4RWVJZWpoOV9pdDhOXzBDRTh6SlVZNnFJNUtoUXRFcGdqaTRyZGI4UzR1TC1zY25SczFUdWVpRXdzbFlYT0RiRkE0VFFKOURhb2Nn?oc=5",
+      "source": "KATU",
+      "published": "2026-12-31T15:38:19-05:00"
+    },
+    {
+      "title": "Biden signs bill to avoid Federal Government shutdown with hours to spare",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOU93STlKVWdOTHJ2LURxUjhJSFZ3NHRZenVKX1BzUG51M1U1MGJnQVl3a2hZWlZaNU4wQXZQX3NyVlNsT3Z4bDlPN3dLY0g4elpHWWtZOVlMVUtSbWhYY0p4NXhsWDNhZ3pqZGVadzlSSmk4alY2VlJDT0MzQlNRTFhfZjZ3NzZ5dVBHMUlIQXNqdnI1OF8wbnh6SWotdW1PRUVj?oc=5",
+      "source": "The Sun",
+      "published": "2026-12-31T15:01:00-05:00"
+    },
+    {
       "title": "Chicago City Council Passes $17.6 Billion Budget, Averting Government Shutdown",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GMWdZWDExLU9jMzdrdFV5N2RrQUhLVS01alJNUW1QMmlJWkhzb0wtQXc5d2NaVzhfWnNFeFd6NHhEZ3EyMWxtbGNqaER5TGh3MkxzNnJIb3pwUF95aEJhbDRWUFJXMmxid0plZ1pWOGFvQlFod19J?oc=5",
       "source": "Chicago Defender",
@@ -63,29 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUllTSjZQYUtoUF9hWDJtMWpIN0RhNkRza3l4QXFsMjh0Z01pTVlXZHZVTDJ2ZGo3NnRtV1ZBUkk1M2pZbnUwVmItdmQ2aUNaX2FlWkYta1Zmbmk4RWJiMDlkUENQeDdza2Iyd1FEWUM5WmVKYzZyOFNpaGlWT25ybGxXX1lXUQ?oc=5",
       "source": "LEADERSHIP Newspapers",
       "published": "2026-12-30T16:28:31-05:00"
-    },
-    {
-      "title": "Pima County: 18,000 patients served, nearly 35,000 naloxone kits distributed",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlRfZUNTTDR2SkprRU1SdGU2QlNHTjZlOTA3a2kxckdyb3pEUFd6RmdIYm9YbWItczktckwzNFRoNnc5bXBIZ2VvUVJtenVQdmRkYms1TDBuemZpUHBQSDVnal9HSXBSbkRkTWFsVEJmXzRrbEhVME1pU0hfcElWWjhqbWp0VWRKME0xeXByNG8ySXZGdTBWRWE3QUd0NnB2RVJMTG11R1bSAbwBQVVfeXFMTjZ6WUdjNUxCNWZ0VkRZSmdxUnBWQ1ZGV1EtNjhIMC1mNmswRFV4T2h5OU4tQlpBSHAwbVQtNENqbjFGdGpmRkM1ZVpqam9jM3dwcWxoeTJ1OU9ma3hDZERvd1BZTjAzN0E1ZDF1R1hROVNKeTNVYUNVMkhBa25TTVpFTnlBX1RWLUgyWWJtTHFRNENRQVdNMTdWeVcyLUtlX3R1d3RHOGo5U3lVVzljT2hVM3BtX1dvb2dMdmY?oc=5",
-      "source": "KOLD",
-      "published": "2026-12-30T14:46:00-05:00"
-    },
-    {
-      "title": "AI Model's Viral 2027 Predictions Include Alien Confirmation, Government Shutdown and SpaceX-Tesla Deal",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUDYybE14UVVpclhlYUdVU3BDZmNfMGllNDZ6aDlmSmVOZkNQY3NxeWZxMmZpTHg3LURDLW16OVM2ZnRnRWJwNTd2OUxNSWFTaXNvRzJiZGhuS3NCOGV4QW1Cd0JQSUNWNF84ZXBUXzhLRXZWOXlCR09NemhGOHNBYnA2VkFWdy1renNpX2FYXy1sdU45QUpEOHhGTFpQQ2M3dnZZemNnR1VDREk2bVhsZGlfNllKN1A0TEdVMlNPQ2E4a1k0T1E?oc=5",
-      "source": "inkl",
-      "published": "2026-12-30T10:37:46-05:00"
     }
   ],
   "fiscal": {
-    "debtTotal": 40898974607447.85,
-    "debtDate": "2026-12-29",
+    "debtTotal": 40902130961921.1,
+    "debtDate": "2026-12-30",
     "debtLimit": 41103996000000.0,
-    "debtSubjectToLimit": 40694703000000.0,
-    "headroom": 409293000000.0,
-    "limitDate": "2026-12-29",
-    "cash": 913945000000.0,
-    "cashDate": "2026-12-29"
+    "debtSubjectToLimit": 40698734000000.0,
+    "headroom": 405262000000.0,
+    "limitDate": "2026-12-30",
+    "cash": 925189000000.0,
+    "cashDate": "2026-12-30"
   },
   "skipped": [
     {
