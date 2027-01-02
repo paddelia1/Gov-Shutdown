@@ -1,9 +1,9 @@
 {
   "version": "1.0.2",
-  "generatedAt": "2027-01-01T18:21:00-05:00",
+  "generatedAt": "2027-01-02T06:21:17-05:00",
   "timeZone": "America/New_York",
   "horizonDays": 28,
-  "windowEnd": "2027-01-29T18:21:00-05:00",
+  "windowEnd": "2027-01-30T06:21:17-05:00",
   "nextDeadline": {
     "date": "2026-12-12",
     "label": "Current continuing resolution lapses"
@@ -37,34 +37,34 @@
   ],
   "headlines": [
     {
+      "title": "Oklahoma Senators Vote to Pass Funding Measure",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDBlODRkNkozTEZENlQ4VWJob2R3Wlo0WE4ycllrWFN3RnVnR2R4WHVkMTB1TGs5clo5U0duWG4zdnd2ekJZSms5bmFIYUhsZDV4VWJOZFI0eUNjODdxekZGSDZHZnZyVVlfTm1YdGVYRFFwUElXVXk4VEF0czFFRU9xWG1MQjJ0b3VlODc4YzFVTGYyVnlqYkYzeFhrdw?oc=5",
+      "source": "Oklahoma Farm Report",
+      "published": "2027-01-01T23:28:50-05:00"
+    },
+    {
+      "title": "Eyes On Washington: Shutdown Briefing – Day 29",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1FqcXU2WnRCVHBMZUhfOXNnZW1JVlBuel9hN2x5ZmhrWndMdkVJd1FVR1J3djRlQ2tHMjJyaE5SeXE5RW1ILTZyUElnRGctaVpNZFlZd0VEem9ETThSQTlvOHh5bV90QngzZFEyXzE1MUtuMUhIcDdYY0JzSlkwUDV6enczMlN0clA2ZjBtVkZvNmF1LXZhVFhnYXVUMnNiOF8zYzNweXVWUDdxYlVCbTc4dWdOdGNWcEJRU0NZZXYxaXhERVZOSm9B?oc=5",
+      "source": "Legal 500",
+      "published": "2027-01-01T23:23:57-05:00"
+    },
+    {
       "title": "Potential government shutdown under proposed Constitution – CDD",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWUhDY01VRkl2ck5wRFI3cEN2SV9kWVNXalpGZjNIYzUycl9HbnN3UGVLNjU3VVF6TE5LX2VJbUZkUk5nUWVKbzdsZncwSXlqX3lZQU4ycnN6UXk0NU5yTUZZZjZBSWlzUFJ1R1lIYmFzVVdZamw2VGtJSGlPMDhpRzB6VTN3QVh4bzBpYVdSY2tSMVk4R3c?oc=5",
       "source": "The Fiji Times",
       "published": "2027-01-01T13:56:28-05:00"
     },
     {
+      "title": "Trump warns shutdown could halt Ukraine funds, says Zelenskyy could get G20 invite if he ends war",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdW51R3FTYVFHRlRiNm9rakptZ3J4NjNCYVZVYkkzZFh0U0ZSck5ad1B3Y3ZBd3lGN0hLUjQ4WU1ESzFBYU5UVlpyUVQxQ25SYWw0VDJyOGticFJ4dlozQzNLZzlwZDVzZ21hRU9PaGFmV1B1LUVpM3VCOXB5SE1wR0x4OEJOeGtZVlQ0bktfc0pUU2tKQ3BYQkppTzVlSzRHN1A3YUViMUdVNk9XNWlON2pOdnE4QWhESzhhNzRFLXJPa2NrUjhtcnRaQmJBeEZ5TG1HbWgxOGFzNERQRkJLbEh1cFJUbUVRRGs0QUptV2dWTnVsbXBYSTFSNFBYT041am4weF9yQ3ROVWd2T3dqT3BBckU?oc=5",
+      "source": "Dailyhunt",
+      "published": "2027-01-01T11:37:33-05:00"
+    },
+    {
       "title": "Back in 2013, Donald Trump said that if there was a government sh",
       "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNaVU4c2Q0VUFXbEU5ZG5PeUNobmgtSUYxR0hHMjgxYkkxMnU0QldPeDFRdU8yX1FQQ2VNcGJyQnVjSk9hX19oWUJqaHFBYUJLVGptcVVLSDVlck4yS0RacjQ3OEhIZVRCakVYcE9Rd3JFTk1uMXdWZUE4T29XYUtuVXJXZ3lISmdQNWg5ekl0TjgxQ1Z0UFZxaXp0ajl1V01aWjZZaG00ZTBUWlZMR0FENW5qZTFPa0treFZ3MjVBWVlrV0Q2QnNhTmxuYmlHTEZmbE4tTUdORFNuZFdHcDQzRV9vb09oWkJ3eXJDZklNU0hfUXhSTzdsQzg3V0p5d2dMaGs4dzZrZDY1X2pVS1hwZmFael9KTjY4QmQzX1BGZHY3ejNqdEFaQXZiSTVxRDI3V2ZCUHQxcDF1OXZ1MnhzT2swX0NqTjVOSkVWYTBweEltNXlXNXB3eXdhMXk3TE5kYlUyeVAzUkdrVk96bFFIWEM2OWhncGRNUXh2TUVzRFNrZkg3eTF0dmh5TXVjVExzWkhyam9IaTVDdWJhclR0YllzeFdvS1BNbkxocFU2NWM?oc=5",
       "source": "NewsBreak: Local News & Alerts",
       "published": "2027-01-01T07:03:36-05:00"
-    },
-    {
-      "title": "Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEZNV0pvdVB2Y0Fuc0ItOC1xeDJXOXgxVXhoX1pPc1VLMlpSY1pTRXg5RUpMMDJHNi1RaUtKeVhLWUtGWklEMHVEdnZfalc5OV9MZDVyQW83MGh6OTlkWVhNQzlnS1NXQlpMckFrLWRLZ2RNajlKajEtMmdVVzMtcGN4RnZybzhlSk1LR21kSDgtREpjWmNMYkZNSWYzdDZSeU5DYUNnQ2fSAa4BQVVfeXFMTVBTSm5WLXFhd1pqZW1XQVl2M29DcmpDbGM4OG5Xa0Y1dUJ2clJQSTNYS19PY2t0V3FyTEwzZ2huYXZZLXRBb0lrN1I1N3dJYjFQOWlZV3lYNE1HZUo4eHlvY0doSHI2R3B0eXRpcE1rUGk0RWNIWmF4NF9LaDhKbnowaTV5YlRZNTdxM1pzck1VU2dtTjZ6LWh5ZEZZZk9WbldoS2NDMnJELU55RTNR?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2027-01-01T05:22:10-05:00"
-    },
-    {
-      "title": "Trump threatens removal of US troops from around the world if government shuts down",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2027-01-01T03:29:12-05:00"
-    },
-    {
-      "title": "Shutdown showdown looms as Democrats take Congress and funding deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVhMYmhNRldiMnhDaElyYzhCRGNCdGd5T2NyV3o4MzAtSk41dXI0enlQWUtEdENYWlhBbGJrQ2lxTHVLOVNiMVc2SHhtNzluVmhLQVdGbXVGSUJNaUo4Ym14YjRkS3h1elNKNE1uTHdHaTFKcU5Dem15TWdaLTBudDBSQ3NveGNtWGZ1ajlPRUlCX2NKbzQxVHYzWE1xdmNrWDBpRWZHUE80VVJvRE0xSjN3?oc=5",
-      "source": "KATV",
-      "published": "2026-12-31T21:37:30-05:00"
     }
   ],
   "fiscal": {
